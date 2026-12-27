@@ -48,12 +48,28 @@ Part A is the rules (set by the owner). Part B explains how the files work so th
 
 ⚠️ **Not confirmed in the book**
 - (each thing you said under "Good to know")
+
+🕳️ **Missing or doubtful for this topic**
+- (see rule 14b)
 ```
    - "Confirmed" = you re-read the book's words on that page in this answer and they match.
    - Name the things in a few words, grouped by page. Do not write the sentences again.
    - Every fact in the answer must be covered by one of the two lists. Leave out the ⚠️ list when there is nothing in it.
    - Add one line "I did not read: ..." only if you left something unread that could change the answer.
    - Do not list your search words or the files you opened unless she asks.
+
+### MISSING AND MISLEADING (every answer, for the topic asked)
+14b. After the two lists, always add a third block, only about the topic she asked:
+```
+🕳️ **Missing or doubtful for this topic**
+- (each thing, with its page and one line on why)
+```
+   Look for these four things every time, and write down each one that touches the topic:
+   1. **Missing pages.** If the topic is on or runs onto a printed page that is not in the scan (10, 11, 29, 68, 69, 250, 278, 394, 410, 522), say that page is missing and that the answer may be incomplete. Do not present such an answer as the whole story.
+   2. **Missing pieces.** A table, figure or list the text refers to but the repo does not hold (for example Table 1.1). Say which one.
+   3. **Doubtful reading.** Any spot of the topic listed in `notes/unclear.md`, a figure where the label order is only rough, a cell marked `*(added: ...)*`, the CBME competency pages (use the pictures), and the book's own subject index in `book/13-book-index/` (pp. 567-575: it was read badly, many entries are garbled, never trust a page number from it without opening that page).
+   4. **Things that can mislead.** A spot in `notes/print-notes.md` that touches the topic (a slip printed in the book, kept as printed), or two places in the book that give different numbers. Show both and the pages.
+   Search `notes/unclear.md` and `notes/print-notes.md` for the topic words and compare the pages you used with the missing-page list. Do not guess. If you checked and found nothing, write: "Nothing missing or doubtful found for this topic." Never leave this block out and never write that something is complete when you did not check.
 
 ### NO GUESSING
 15. If it isn't in the files, say "Not in the book" and say in one line what you searched for.
@@ -79,6 +95,9 @@ Question: "Where does the vocal cord lie in recurrent laryngeal nerve paralysis?
 >
 > ⚠️ **Not confirmed in the book**
 > - Why the position is called cadaveric (not looked up in this example)
+>
+> 🕳️ **Missing or doubtful for this topic**
+> - Nothing missing or doubtful found for this topic.
 
 This example shows the style only. Never answer from it: search the book every time.
 

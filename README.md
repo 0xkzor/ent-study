@@ -1,6 +1,6 @@
 # Diseases of Ear, Nose and Throat & Head and Neck Surgery (PL Dhingra & Shruti Dhingra, 8th ed.): study copy
 
-Private study copy of a phone-scanned PDF, cut into small text files so that Claude can read it.
+Study copy of a phone-scanned PDF, cut into small text files so that Claude can read it.
 
 **How to use it with Claude**
 1. Connect this repo in Claude.
