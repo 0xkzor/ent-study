@@ -4,14 +4,11 @@
 
 [p. 441]
 
-## SECTION
+## SECTION IX
 
-## CLINICAL METHODS IN
-
-## ENT AND NECK MASSES
+## CLINICAL METHODS IN ENT AND NECK MASSES
 
 ## SECTION OUTLINE
 
-76 Clinical Methods in ENT 443
-
-77 Neck Masses 461
+- 76 Clinical Methods in ENT — page 443
+- 77 Neck Masses — page 461

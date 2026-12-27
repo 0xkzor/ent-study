@@ -4,7 +4,7 @@
 
 [p. 222]
 
-0 Acute Rhinosinusitis
+Acute Rhinosinusitis
 
 Competencies covered EN 4.29, EN 4.33, AN 37.3
 
@@ -18,25 +18,21 @@ Rhinosinusitis Task Force (2007) gave the clinical classification as:
 
 - Acute RS: Symptoms lasting for less than 4 weeks with complete resolution.
 
-Subacute RS: Duration 4—12 weeks.
-
-- Chronic RS: Duration 212 weeks.
-
-Recurrent RS: Four or more episodes of RS per year; each lasting for 7—10 days or more with complete resolution in between the episodes.
+- Subacute RS: Duration 4–12 weeks.
+- Chronic RS: Duration ≥12 weeks.
+- Recurrent RS: Four or more episodes of RS per year; each lasting for 7–10 days or more with complete resolution in between the episodes.
 
 Acute exacerbation of chronic RS is the sudden worsening of chronic RS with return to baseline after treatment. Symptoms associated with RS include:
 
-Nasal obstruction/congestion.
-
-Nasal discharge/anteriorly or posteriorly in the form of postnasal drip.
-
-Facial pain or pressure.
-
-Alteration in the sense of smell, hyposmia or anosmia. Other symptoms include cough, fever, halitosis, fatigue, dental pain, pharyngitis, headache or ear fullness.
+- Nasal obstruction/congestion.
+- Nasal discharge/anteriorly or posteriorly in the form of postnasal drip.
+- Facial pain or pressure.
+- Alteration in the sense of smell, hyposmia or anosmia.
+- Other symptoms include cough, fever, halitosis, fatigue, dental pain, pharyngitis, headache or ear fullness.
 
 ## ACUTE VIRAL RHINOSINUSITIS
 
-It is caused by respiratory viruses, usually the common cold viruses such as rhinoviruses, influenza and parainfluenza. They spread by aerosolized droplets through coughing and sneezing. Incubation period is 1—4 days. Pathophysiology is depicted in Fig. 36.1.
+It is caused by respiratory viruses, usually the common cold viruses such as rhinoviruses, influenza and parainfluenza. They spread by aerosolized droplets through coughing and sneezing. Incubation period is 1–4 days. Pathophysiology is depicted in Fig. 36.1.
 
 Clinical features include nasal congestion (blockage), rhinorrhoea, sneezing and low-grade fever. Unless complicated by bacterial infection, the patient improves within a week or 10 days. It is a self-limiting disease.
 
@@ -44,7 +40,7 @@ Clinical features include nasal congestion (blockage), rhinorrhoea, sneezing and
 
 **Fig. 36.1 Pathophysiology of acute viral rhinosinusitis.**
 
-Labels in the figure: Viral infection; Common cold; viruses; Normal mucosa; Release of; cytokines and; recruitment of; Resolution of; eosinophils,; oedema and; neutrophils and; recovery of cilia; T cells; Mucosal oedema; Good host; immunity; and sinu ostial; obstruction; Hypoxia of; Damage; sinus cavity; to cilia; with lowering; of pH.
+Labels in the figure: Viral infection; Common cold viruses; Normal mucosa; Release of cytokines and recruitment of eosinophils, neutrophils and T cells; Resolution of oedema and recovery of cilia; Mucosal oedema and sinu ostial obstruction; Good host immunity; Hypoxia of sinus cavity with lowering of pH; Damage to cilia.
 
 Treatment is symptomatic with use of topical nasal decongestants and antihistamines. Analgesics are useful to relieve headache, fever and myalgia. Aspirin should be avoided, as it causes increased shedding of the virus. Plenty of fluid intake should be encouraged. Nasal saline sprays are useful. Antibiotics are not needed.
 
@@ -136,7 +132,7 @@ Medical
 
 2. Nasal decongestant drops: One per cent ephedrine or 0.1% xylo- or oxymetazoline is used as nasal drops or sprays to decongest sinus ostium and encourage drainage.
 
-3. Steam inhalation: Steam alone or medicated with menthol or Tr. Benzoin Co. provides symptomatic relief and encourages sinus drainage. Inhalation should be given 15—20 min after nasal decongestion for better penetration.
+3. Steam inhalation: Steam alone or medicated with menthol or Tr. Benzoin Co. provides symptomatic relief and encourages sinus drainage. Inhalation should be given 15–20 min after nasal decongestion for better penetration.
 
 4. Analgesics: Paracetamol or any other suitable analgesic should be given for relief of pain and headache.
 

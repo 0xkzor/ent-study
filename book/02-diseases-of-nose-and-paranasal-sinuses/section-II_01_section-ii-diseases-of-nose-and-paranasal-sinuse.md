@@ -4,48 +4,28 @@
 
 [p. 153]
 
-## SECTION
+## SECTION II
 
-## DISEASES OF NOSE AND
-
-## PARANASAL SINUSES
+## DISEASES OF NOSE AND PARANASAL SINUSES
 
 ## SECTION OUTLINE
 
-Anatomy of Nose 155 Nasal Polypi 200
-
-23 32
-
-Physiology of Nose 162
-
-24 33 Epistaxis 205
-
-Diseases of External Nose Trauma to the Face 21 1 34
-
-25 and Nasal Vestibule 165 Anatomy and Physiology of Paranasal 35
-
-Nasal Septum and Its Sinuses 218
-
-26
-
-Diseases 170 Acute Rhinosinusitis 222 36
-
-Acute and Chronic Rhinitis 176
-
-27 Chronic Rhinosinusitis 226 37
-
-Granulomatous Diseases of
-
-28 Complications of Sinusitis 231 38
-
-Nose 1 81 Benign and Malignant Neoplasms 39
-
-Miscellaneous Disorders of Nasal 29 of Nasal Cavity 236 cavity 189 Neoplasms of Paranasal Sinuses 240 40
-
-Allergic Rhinitis 1 94
-
-30 Proptosis 246 41
-
-Vasomotor and Other Forms
-
-31 of Nonallergic Rhinitis 1 98
+- 23 Anatomy of Nose — page 155
+- 24 Physiology of Nose — page 162
+- 25 Diseases of External Nose and Nasal Vestibule — page 165
+- 26 Nasal Septum and Its Diseases — page 170
+- 27 Acute and Chronic Rhinitis — page 176
+- 28 Granulomatous Diseases of Nose — page 181
+- 29 Miscellaneous Disorders of Nasal Cavity — page 189
+- 30 Allergic Rhinitis — page 194
+- 31 Vasomotor and Other Forms of Nonallergic Rhinitis — page 198
+- 32 Nasal Polypi — page 200
+- 33 Epistaxis — page 205
+- 34 Trauma to the Face — page 211
+- 35 Anatomy and Physiology of Paranasal Sinuses — page 218
+- 36 Acute Rhinosinusitis — page 222
+- 37 Chronic Rhinosinusitis — page 226
+- 38 Complications of Sinusitis — page 231
+- 39 Benign and Malignant Neoplasms of Nasal Cavity — page 236
+- 40 Neoplasms of Paranasal Sinuses — page 240
+- 41 Proptosis — page 246

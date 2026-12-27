@@ -56,7 +56,7 @@ Speech therapy and reeducation in voice production are essential to prevent thei
 
 2. Vocal Polyp
 
-It is also the result of vocal abuse or misuse. Other con-tributing factors are allergy and smoking. Mostly, it affects men in the age group of 30—50 years. Typically, a vocal polyp is unilateral arising from the same position as vocal nodule (Fig. 61.4). It is soft, smooth and often pedunculated. It may flop up and down the glottis during respiration or phonation. Hoarseness is a common symptom. Large polyp may cause dyspnoea, stridor or intermittent choking. Some patients complain of diplophonia (double voice) due to different vibratory frequencies of the two vocal cords.
+It is also the result of vocal abuse or misuse. Other con-tributing factors are allergy and smoking. Mostly, it affects men in the age group of 30–50 years. Typically, a vocal polyp is unilateral arising from the same position as vocal nodule (Fig. 61.4). It is soft, smooth and often pedunculated. It may flop up and down the glottis during respiration or phonation. Hoarseness is a common symptom. Large polyp may cause dyspnoea, stridor or intermittent choking. Some patients complain of diplophonia (double voice) due to different vibratory frequencies of the two vocal cords.
 
 Vocal polyp is caused by sudden shouting resulting in haemorrhage in the vocal cord and subsequent submucosal oedema. Treatment is surgical excision under operating microscope followed by speech therapy.
 

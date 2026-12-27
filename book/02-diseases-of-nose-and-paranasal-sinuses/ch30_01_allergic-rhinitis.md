@@ -32,9 +32,9 @@ Depending on the tissues involved, there may be vasodilation, mucosal oedema, in
 
 ## CLINICAL FEATURES
 
-There is no age or sex predilection. It may start in infants as young as 6 months or older people. Usually the onset is at 12—16 years of age.
+There is no age or sex predilection. It may start in infants as young as 6 months or older people. Usually the onset is at 12–16 years of age.
 
-The cardinal symptoms of seasonal nasal allergy include paroxysmal sneezing, 10—20 sneezes at a time, nasal 0b-struction, watery nasal discharge and itching in the nose• Itching may also involve eyes, palate or pharynx. Some may get bronchospasm. The duration and severity of symptoms may vary with the season.
+The cardinal symptoms of seasonal nasal allergy include paroxysmal sneezing, 10–20 sneezes at a time, nasal 0b-struction, watery nasal discharge and itching in the nose• Itching may also involve eyes, palate or pharynx. Some may get bronchospasm. The duration and severity of symptoms may vary with the season.
 
 Symptoms of perennial allergy are not so severe as that of the seasonal type. They include frequent colds, persistently stuffy nose, loss of sense of smell due to mucosal oedema' postnasal drip, chronic cough and hearing impairment due to Eustachian tube blockage or fluid in the middle ear.
 
@@ -92,7 +92,7 @@ A detailed history and physical examination are helpful, and also give clues to 
 
 3. Skin Tests: These tests help to identify specific allergen. They are prick, scratch and intradermal tests.
 
-a. Skin prick test: This is an excellent method to demonstrate the allergen. A drop of concentrated allergen solution is placed on the volar surface of the forearm or the back and a sharp needle pricked into the dermis through the drop. It introduces the allergen into the dermis. A positive reaction is manifested by the formation of a central wheal and a surrounding zone of erythema (flare) within 10—15 min.
+a. Skin prick test: This is an excellent method to demonstrate the allergen. A drop of concentrated allergen solution is placed on the volar surface of the forearm or the back and a sharp needle pricked into the dermis through the drop. It introduces the allergen into the dermis. A positive reaction is manifested by the formation of a central wheal and a surrounding zone of erythema (flare) within 10–15 min.
 
 Simultaneously a control test is performed with histamine and the diluent used in allergen solution.
 
@@ -165,7 +165,7 @@ Treatment can be divided into:
 
 3. Immunotherapy Immunotherapy or hyposensitization is used when drug treatment fails to control symptoms or produces intolerable side effects. Allergen is given in gradually increasing doses till the maintenance dose is reached. Immunotherapy suppresses the formation of IgE. It also raises the titre of specific IgG antibody Immunotherapy has to be given for a year or so before significant improvement of symptoms can be noticed. It is discontinued if uninterrupted treatment for 3 years shows no clinical improvement.
 
-Subcutaneous immunotherapy is often used but now sublingual and nasal routes are also being employed. The latter can be used with doses 20—100 times greater than used by the subcutaneous route.
+Subcutaneous immunotherapy is often used but now sublingual and nasal routes are also being employed. The latter can be used with doses 20–100 times greater than used by the subcutaneous route.
 
 A step-care approach is recommended by ARIA for allergic rhinitis treatment.
 

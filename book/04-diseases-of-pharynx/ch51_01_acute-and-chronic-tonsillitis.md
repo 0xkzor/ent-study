@@ -12,7 +12,7 @@ Competencies covered AN 36.1,AN 36.4, EN 2.1, EN 4.39, PE 28.2, PE 28.3
 
 AN 36.1 e AN 3674
 
-Palatine tonsils are two in number. Each tonsil is an ovoid mass of lymphoid tissue situated in the lateral wall of oropharynx between the anterior and posterior pillars. Actual size of the tonsil is bigger than the one that appears from its surface as parts of tonsil extend upwards into the soft palate, downwards into the base of tongue and anteriorly into palatoglossal arch. A tonsil presents two surfaces—a medial and a lateral, and two poles—an upper and a lower. ledial surface of the tonsil is covered with nonkeratinizing stratified squamous epithelium which dips into the substance of tonsil in the form of crypts. Openings of 12—15 crypts can be seen on the medial surface of the tonsil. One of the crypts, situated near the upper part of tonsil is very large and deep and is called crypta magna or intratonsillar cleft (Fig. 51.1). It represents the ventral part of second pharyngeal pouch. From the lilain crypts arise the secondary crypts, within the substance of tonsil. Crypts may be filled with cheesy material consisting of epithelial cells, bacteria and food debris which can be expressed by pressure over the anterior pillar.
+Palatine tonsils are two in number. Each tonsil is an ovoid mass of lymphoid tissue situated in the lateral wall of oropharynx between the anterior and posterior pillars. Actual size of the tonsil is bigger than the one that appears from its surface as parts of tonsil extend upwards into the soft palate, downwards into the base of tongue and anteriorly into palatoglossal arch. A tonsil presents two surfaces—a medial and a lateral, and two poles—an upper and a lower. ledial surface of the tonsil is covered with nonkeratinizing stratified squamous epithelium which dips into the substance of tonsil in the form of crypts. Openings of 12–15 crypts can be seen on the medial surface of the tonsil. One of the crypts, situated near the upper part of tonsil is very large and deep and is called crypta magna or intratonsillar cleft (Fig. 51.1). It represents the ventral part of second pharyngeal pouch. From the lilain crypts arise the secondary crypts, within the substance of tonsil. Crypts may be filled with cheesy material consisting of epithelial cells, bacteria and food debris which can be expressed by pressure over the anterior pillar.
 
 Lateral surface of the tonsil presents a well-defined fibrous capsule. Between the capsule and the bed of tonsil is the loose areolar tissue which makes it easy to dissect the tonsil in the plane during tonsillectomy. It is also the site for collection of pus in peritonsillar abscess. Some fibres of palatoglossus and palatopharyngeus muscles are attached to the capsule of the tonsil.
 
@@ -72,19 +72,19 @@ Labels in the figure: Secondary crypts; Crypta magna; Primary crypt.
 
 **Fig. 51.2 Relations of tonsil. Tonsil is related laterally to its capsule (1), loose areolar tissue containing paratonsillar vein (2), superior constrictor muscle (3), styloglossus (4), glossopharyngeal nerve (5), facial artery (6), medial pterygoid muscle (7), angle of mandible (8) and submandibular salivary gland (9), pharyngobasilar fascia (10), buccopharyngeal fascia (11).**
 
-Labels in the figure: 3 10; 11; 8; 7; 5; 4; 6; 9.
+Labels in the figure: 3; 10; 11; 8; 7; 2; 1; 5; 4; 6; 9.
 
 ![FIGURE 51.3](../../images/04-diseases-of-pharynx/ch51_p304_fig51-3.jpg)
 
 **Fig. 51.3 Arterial supply of tonsil.**
 
-Labels in the figure: Maxillary artery; Descending; palatine artery; Tonsillar branches; of ascending; pharyngeal artery; Ascending; pharyngeal; Ascending; artery; palantine artery; Tonsillar artery; Facial artery; Dorsal linguae; Lingual artery; branches; External carotid; artery.
+Labels in the figure: Maxillary artery; Descending palatine artery; Tonsillar branches of ascending pharyngeal artery; Ascending pharyngeal artery; Ascending palantine artery; Tonsillar artery; Facial artery; Dorsal linguae branches; Lingual artery; External carotid artery.
 
-This epithelium is specialized and contains M cells, antigen-processing cells and micropores. Through them, anti-genic material is brought into contact with subepithelially situated lymphoid follicles. Follicles have a germinal centre rich in B cells and a mantel zone rich in large lymphocytes.
+This epithelium is specialized and contains M cells, antigen-processing cells and micropores. Through them, antigenic material is brought into contact with subepithelially situated lymphoid follicles. Follicles have a germinal centre rich in B cells and a mantel zone rich in large lymphocytes.
 
 B cells when stimulated change to plasma cells and produce antibodies. Bacteria and viruses are also phagocytosed by the macrophages and destroyed. Low-dose antigens and chronic infections are dealt with in this manner.
 
-2. Surveillance Mechanism It identifies the intruder and alerts the body for wider response. If the dose of antigen is high, B cells of the germinal centre proliferate and undergo hyperplasia and also enter the blood stream. Complex immune system comes into play with antigen processing cells, memory cells, dendritic cells, macrophages, T-helper and T-suppressor cells. Antibodies produced by the plasma cells prepare the antigen to be phagocytosed by neutrophils and other phagocytes. The antibodies also get attached to macrophages and give them enhanced ability to catch the antigens. Tonsils are most active from 4 to 10 years of age. Invo-lution begins after puberty resulting in decrease of B-cell production and relative increase in ratio of T to B cells. There has been a common notion that removal of tonsils and adenoids will impair the integrity of immune system and make the patient susceptible to poliovirus or increase the incidence of Hodgkin disease in them. This has not been substantiated by clinical and epidemiological observations. Removal of tonsil and adenoid has also not affected general immune surveillance function. Tonsil and adenoid, however, should only be removed on specific indications.
+2. Surveillance Mechanism It identifies the intruder and alerts the body for wider response. If the dose of antigen is high, B cells of the germinal centre proliferate and undergo hyperplasia and also enter the blood stream. Complex immune system comes into play with antigen processing cells, memory cells, dendritic cells, macrophages, T-helper and T-suppressor cells. Antibodies produced by the plasma cells prepare the antigen to be phagocytosed by neutrophils and other phagocytes. The antibodies also get attached to macrophages and give them enhanced ability to catch the antigens. Tonsils are most active from 4 to 10 years of age. Involution begins after puberty resulting in decrease of B-cell production and relative increase in ratio of T to B cells. There has been a common notion that removal of tonsils and adenoids will impair the integrity of immune system and make the patient susceptible to poliovirus or increase the incidence of Hodgkin disease in them. This has not been substantiated by clinical and epidemiological observations. Removal of tonsil and adenoid has also not affected general immune surveillance function. Tonsil and adenoid, however, should only be removed on specific indications.
 
 ## ACUTE TONSILLITIS EN 2.1, EN 4.39
 
@@ -92,9 +92,9 @@ Primarily, the tonsil consists of (i) surface epithelium which is continuous wit
 
 1. Acute catarrhal or superficial tonsillitis: Here tonsillitis is a part of generalized pharyngitis and is mostly seen in viral infections.
 
-2. Acute follicular tonsillitis: Infection spreads into the crypts which become filled with purulent material' presenting at the openings of crypts as yellowish spots (Fig. 51.4).
+2. Acute follicular tonsillitis: Infection spreads into the crypts which become filled with purulent material, presenting at the openings of crypts as yellowish spots (Fig. 51.4).
 
-3. Acute parenchymatous tonsillitis: Here tonsil substance is affected. Tonsil is uniformly enlarged and red'
+3. Acute parenchymatous tonsillitis: Here tonsil substance is affected. Tonsil is uniformly enlarged and red.
 
 4. Acute membranous tonsillitis. It is a stage ahead of the acute follicular tonsillitis when exudation from crypts coalesces to form a membrane on the surface of tonsil (Fig. 51.5).
 
@@ -172,7 +172,7 @@ Chronic infection may persist in lymphoid follicles of the tonsil in the form of
 
 7. Acute glomerulonephritis: Rare these days.
 
-8. Subacute bacterial endocarditis: Acute tonsillitis in a patient with valvular heart disease may be complicated by endocarditis. It is usually due to Streptococcus viri-dans infection.
+8. Subacute bacterial endocarditis: Acute tonsillitis in a patient with valvular heart disease may be complicated by endocarditis. It is usually due to Streptococcus viridans infection.
 
 ## DIFFERENTIAL DIAGNOSIS OF MEMBRANE OVER THE TONSIL
 
@@ -184,7 +184,7 @@ Chronic infection may persist in lymphoid follicles of the tonsil in the form of
 
 4. Infectious mononucleosis: This often affects young adults. Both tonsils are very much enlarged, congested and covered with membrane. Local discomfort is marked. Lymph nodes are enlarged in the posterior triangle of neck along with splenomegaly. Attention to disease is attracted because of failure of the antibiotic treatment. Blood smear may show more than 50% lymphocytes, of which about 10% are atypical. White cell count may be normal in the first week but rises in the second week. Paul—Bunnell test (mono test) will show high titre of heterophil antibody.
 
-5. Agranulocytosis: It presents with ulcerative necrotic lesions not only on the tonsils but also elsewhere in the oropharynx. The patient is severely ill. In acute fulminant form, total leucocytic count is decreased to <2000/mm3 or even as low as 50/mm3 and poly-morph neutrophils may be reduced to 5% or less. In chronic or recurrent form, total count is reduced to
+5. Agranulocytosis: It presents with ulcerative necrotic lesions not only on the tonsils but also elsewhere in the oropharynx. The patient is severely ill. In acute fulminant form, total leucocytic count is decreased to <2000/mm3 or even as low as 50/mm3 and polymorph neutrophils may be reduced to 5% or less. In chronic or recurrent form, total count is reduced to
 
 2000/mm3 with less marked granulocytopaenia.
 

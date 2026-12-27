@@ -116,7 +116,7 @@ Early glomus tympanicum tumour should be differentiated from other pathologies s
 
 In addition to thorough history and physical examination, the patient is checked up to find out the extent of tumour, other associated glomus tumours and serum levels of catecholamines or their breakdown products in urine (vanillylmandelic acid, metanephrine, etc.). Investigations include:
 
-1. CT Head Using bone window, I-mm thin sections are cut. It helps to distinguish glomus tympanicum from the glomus jugulare tumour by identification of caroticojugu-lar spine which is eroded in the latter. CT scan also helps to differentiate the tumour from the aberrant carotid artery, high or dehiscent jugular bulb.
+1. CT Head Using bone window, I-mm thin sections are cut. It helps to distinguish glomus tympanicum from the glomus jugulare tumour by identification of caroticojugular spine which is eroded in the latter. CT scan also helps to differentiate the tumour from the aberrant carotid artery, high or dehiscent jugular bulb.
 
 2. MRI It shows soft tissue extent of tumour. Magnetic resonance angiography and venography further help to delineate invasion of jugular bulb and vein or compression of the carotid artery.
 
@@ -168,13 +168,13 @@ It is a rare condition, there being one case in 20,000 new patients examined, bu
 
 ## AETIOLOGY
 
-It affects the age group of 40—60 years and is slightly more common in females. Most cases (75%) have associated long-standing ear discharge. Chronic irritation may be the causative factor in such cases. Some cases are seen in radical mastoid cavities. Primary carcinoma of mastoid air cells is also seen in radium dial painters.
+It affects the age group of 40–60 years and is slightly more common in females. Most cases (75%) have associated long-standing ear discharge. Chronic irritation may be the causative factor in such cases. Some cases are seen in radical mastoid cavities. Primary carcinoma of mastoid air cells is also seen in radium dial painters.
 
 ## PATHOLOGY
 
 Tumour may arise primarily from middle ear or be an extension of carcinoma of the deep meatus. Squamous cell variety is by far the most common. Adenocarcinoma may occasionally be seen; it arises from the glandular elements of middle ear.
 
-Spread of Tumour To begin with, carcinoma destroys II ossicles, facial canal, internal ear, jugular bulb, carotid canal or deep bony meatus and mastoid. It may spread in petrous pyramid towards its apex. Dura is usually resistant. It may spread to the parotid gland, temporomandibular joint, infratemporal fossa and down the eustachian tube to nasopharynx. Lymph node enlargement occurs late.
+Spread of Tumour To begin with, carcinoma destroys ossicles, facial canal, internal ear, jugular bulb, carotid canal or deep bony meatus and mastoid. It may spread in petrous pyramid towards its apex. Dura is usually resistant. It may spread to the parotid gland, temporomandibular joint, infratemporal fossa and down the eustachian tube to nasopharynx. Lymph node enlargement occurs late.
 
 ## CLINICAL FEATURES
 
@@ -196,7 +196,7 @@ Definitive diagnosis is made only on biopsy. The extent of disease is judged by 
 
 ## TREATMENT
 
-A combination of surgery and radiotherapy gives better results. Surgery consists of radical mastoidectomy, subtotal Or total petrosectomy depending on the extent of tumour.
+A combination of surgery and radiotherapy gives better results. Surgery consists of radical mastoidectomy, subtotal or total petrosectomy depending on the extent of tumour.
 
 Radiotherapy alone is given as a palliative measure when tumour involves cranial nerves (IXth-XIIth) or spreads into the cranial cavity or the nasopharynx.
 
@@ -204,4 +204,4 @@ Radiotherapy alone is given as a palliative measure when tumour involves cranial
 
 Rhabdomyosarcoma It is a rare tumour, mostly affecting children. It arises from the embryonic muscles tissue or the pluripotential mesenchyme. In early stages, it mimics chronic suppurative otitis media with ear discharge, polyp or granulations. Facial palsy occurs early (Fig. 17.2). Diagnosis is made only on biopsy. Prognosis is poor. A combination of radiation and chemotherapy is the treatment of choice. Surgery is done in selected localized lesions.
 
-Other Sarcomas Osteosarcoma, lymphoma, fibrosar-coma and chondrosarcoma are rare. Distant metastases are seen in the lungs or bone. Prognosis is poor.
+Other Sarcomas Osteosarcoma, lymphoma, fibrosarcoma and chondrosarcoma are rare. Distant metastases are seen in the lungs or bone. Prognosis is poor.

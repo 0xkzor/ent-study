@@ -36,7 +36,7 @@ It is an exenteration of all accessible mastoid air cells preserving the posteri
 
 Modified Radical Mastoidectomy
 
-It is an operation to eradicate disease of the attic and mastoid, both of which are exteriorized into the external auditory canal by removal of the posterior meatal and lateral attic walls. Tympanic membrane remnant, functioning and the reversible mucosa and function of the ustachian tube are preserved. These structures are neces-to reconstruct hearing mechanism at the time of surgery or in a second- stage operation.
+It is an operation to eradicate disease of the attic and mastoid, both of which are exteriorized into the external auditory canal by removal of the posterior meatal and lateral attic walls. Tympanic membrane remnant, functioning and the reversible mucosa and function of the ustachian tube are preserved. These structures are neces-to reconstruct hearing mechanism at the time of surgery or in a second-stage operation.
 
 mastoidectomy Operation to eradicate disease of the middle ear - in which mastoid. middle ear, allic and the are exteriorized into the external ear by removal Approaches of posterior meatal wall. All remnants of the tympanic membrane, ossicles (including malleus and incus but not the stapes), chorda tympani and the mucoperiosteal lining are removed, and the opening of the eustachian tube is closed by packing a piece of muscle or cartilage into it.
 

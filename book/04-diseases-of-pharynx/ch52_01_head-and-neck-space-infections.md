@@ -52,7 +52,7 @@ Most common organism is Staphylococcus aureus but Streptococci, anaerobic organi
 
 ## CLINICAL FEATURES
 
-Usually follows 5—7 days after an operation. There is swelling, redness, indurations and tenderness in the parotid area and at the angle of mandible.
+Usually follows 5–7 days after an operation. There is swelling, redness, indurations and tenderness in the parotid area and at the angle of mandible.
 
 Parotid abscess is usually unilateral, but bilateral abscesses may occur. Fluctuation is difficult to elicit due to thick capsule. Opening of the Stenson's duct becomes congested and may exude pus on pressure over the parotid. The patient is toxic, running high fever and dehydrated.
 
@@ -210,7 +210,7 @@ litis. above conservative measures may cure peritonsillitis. If a frank abscess 
 
 scess is opened at the point of maximum bulge above the upper pole of tonsil or just lateral to the point of junction of anterior pillar with a line drawn through the base of uvula (Fig. 52.5). With the help of a guarded knife, a small stab incision is made and then a sinus forceps inserted to open the abscess. Putting the sinus forceps the following day may also be necessary to drain any reaccumulation. Horizontal line through base of uvula Line along anterior pillar.
 
-Interval tonsillectomy: Tonsils are removed 4—6 weeks following an attack of quinsy.
+Interval tonsillectomy: Tonsils are removed 4–6 weeks following an attack of quinsy.
 
 - Abscess or hot tonsillectomy: Some people prefer to do "hot" tonsillectomy instead of incision and drainage.
 
@@ -236,7 +236,7 @@ Rare with modern therapy.
 
 ## APPLIED ANATOMY
 
-- Retropharyngeal space: It lies behind the pharynx between the buccopharyngeal fascia covering pharyngeal constrictor muscles and the prevertebral fascia. It extends from the base of skull to the bifurcation of trachea. The space is divided into two lateral compartments (spaces of Gillette) by a fibrous raphe (Fig. 52.6). Each lateral space contains retropharyngeal nodes which usually disappear at 3—4 years of age. Parapharyngeal space communicates with the retropharyngeal space. Infection o
+- Retropharyngeal space: It lies behind the pharynx between the buccopharyngeal fascia covering pharyngeal constrictor muscles and the prevertebral fascia. It extends from the base of skull to the bifurcation of trachea. The space is divided into two lateral compartments (spaces of Gillette) by a fibrous raphe (Fig. 52.6). Each lateral space contains retropharyngeal nodes which usually disappear at 3–4 years of age. Parapharyngeal space communicates with the retropharyngeal space. Infection o
 
 O Prevertebral fascia Alar fascia Danger space Buccopharyngeal fascia Retropharyngeal space Peritonsillar space
 

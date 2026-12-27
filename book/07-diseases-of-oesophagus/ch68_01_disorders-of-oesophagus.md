@@ -80,13 +80,13 @@ Evaluate the patient and determine the type of caustic ingested, signs and sympt
 
 5. Neutralization of the corrosive by appropriate weak acid or alkali, given by mouth, can be done but is effective only if done within first 6 h.
 
-6. Parenteral antibiotics should be started immediately and continued for 3—6 weeks depending on the degree of burns.
+6. Parenteral antibiotics should be started immediately and continued for 3–6 weeks depending on the degree of burns.
 
 7. Pass a nasogastric tube. It is useful to feed the patient and to maintain oesophageal lumen.
 
 8. Oesophagoscopy: Some advocate an early oesophagoscopy within 2 days to know if burns in the oesophagus have occurred and if so, their degree and extent so as to plan further treatment. Oesophagoscope is not passed beyond the first severe circumferential burn.
 
-9. Steroids should be started within 48—96 h and continued for 4—6 weeks to prevent stricture.
+9. Steroids should be started within 48–96 h and continued for 4–6 weeks to prevent stricture.
 
 10. Follow the patient with oesophagogram and oesophagoscopy every 2 weeks, till healing is complete, for the development of any stricture.
 
@@ -130,7 +130,7 @@ Barium swallow establishes the diagnosis. Oesophagoscopy is required to exclude 
 
 2. Gastrostomy It helps to feed the patients and give rest to the inflamed area above the strictures. After a few days, when inflammation subsides, lumen may become visible and prograde dilatation can be restored. Patient can be given a thread to swallow, which is recovered from the stomach, and prograde or retrograde bouginage can be done.
 
-3. Surgery Excision of strictured segment and reconstruction of food passage using stomach, colon or jeju-num.
+3. Surgery Excision of strictured segment and reconstruction of food passage using stomach, colon or jejunum.
 
 ## HIATUS HERNIA
 
@@ -158,7 +158,7 @@ About 10% of the cases with this syndrome will develop postcricoid carcinoma. It
 
 2. Dilatation of the webbed area by oesophageal bougies.
 
-## GLOBUS (HYSTERICUS PHARYNGEUS
+## GLOBUS (HYSTERICUS PHARYNGEUS)
 
 It is a functional disorder where the patient complains of "lump" in the throat. There is no true dysphagia. In fact, feeling of lump is more marked between the meals rather than during a meal. Such a patient may have fear of cancer in the throat. Clinical examination of the pharynx, larynx and base of tongue is normal.
 

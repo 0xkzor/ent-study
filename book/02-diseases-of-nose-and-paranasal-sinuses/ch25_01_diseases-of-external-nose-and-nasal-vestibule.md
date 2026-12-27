@@ -86,7 +86,7 @@ allowed to re-epithelialize. Sometimes, tumour is com-pjetely excised and the ra
 
 3. Malignant Tumours
 
-'d) Basal Cell Carcinoma (Rodent Ulcer) (Fig. 25.6) This the most common malignant tumour involving skin of nose (87%), equally affecting males and females in the age group of 40—60 years. Common sites on the nose are the tip and the ala. It may present as a cyst or papulo-pearly nodule or an ulcer with rolled edges. It is very slow growing remains confined to the skin for a long time. Underlying cartilage or bone may get invaded. Nodal metastases extremely rare. Treatment depends on the size, loca-and depth of the tumour. Early lesion can be cured by 'surgery, irradiation or surgical excision with 3-5 mm healthy skin around the palpable borders of the tumour. lesions which are recurrent, extensive or with involve-of cartilage or bone are excised and the surgical defect closed by local or distant flaps or a prosthesis.
+'d) Basal Cell Carcinoma (Rodent Ulcer) (Fig. 25.6) This the most common malignant tumour involving skin of nose (87%), equally affecting males and females in the age group of 40–60 years. Common sites on the nose are the tip and the ala. It may present as a cyst or papulo-pearly nodule or an ulcer with rolled edges. It is very slow growing remains confined to the skin for a long time. Underlying cartilage or bone may get invaded. Nodal metastases extremely rare. Treatment depends on the size, loca-and depth of the tumour. Early lesion can be cured by 'surgery, irradiation or surgical excision with 3-5 mm healthy skin around the palpable borders of the tumour. lesions which are recurrent, extensive or with involve-of cartilage or bone are excised and the surgical defect closed by local or distant flaps or a prosthesis.
 
 ![FIGURE 25.5](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch25_p167_fig25-5.jpg)
 
@@ -96,7 +96,7 @@ allowed to re-epithelialize. Sometimes, tumour is com-pjetely excised and the ra
 
 **Fig. 25.6 Basal cell carcinoma of the nose.**
 
-(b) Squamous Cell Carcinoma (Epithelioma) This is the second most common malignant tumour (11%), equally affecting both sexes in the age group of 40—60 years. It occurs as an infiltrating nodule or an ulcer with rolled out edges affecting side of nose or columella (Figs 25.7 and 25.8). Nodal metastases are seen in 20% of cases.
+(b) Squamous Cell Carcinoma (Epithelioma) This is the second most common malignant tumour (11%), equally affecting both sexes in the age group of 40–60 years. It occurs as an infiltrating nodule or an ulcer with rolled out edges affecting side of nose or columella (Figs 25.7 and 25.8). Nodal metastases are seen in 20% of cases.
 
 Early lesions respond to radiotherapy; more advanced lesions or those with exposure of bone or cartilage require wide surgical excision and plastic repair of the defect. Enlarged regional lymph nodes will require block dissection.
 
@@ -163,6 +163,10 @@ Congenital atresia of anterior nares due to noncanalization of epithelial plug i
 3. Squamous cell carcinoma arises from the lateral wall of the vestibule and may extend into nasal floor, columella and upper lip. It can metastasize to the parotid and submandibular nodes. Treatment is surgical excision or irradiation.
 
 **Fig. 25.12 Nasoalveolar cyst as seen during operation (arrow).**
+
+*(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*
 
 
 *(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*

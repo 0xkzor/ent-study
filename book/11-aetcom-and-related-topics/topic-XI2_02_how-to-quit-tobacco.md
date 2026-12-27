@@ -10,7 +10,7 @@ The Senior Author usually asks such patients, if they are willing to stop smokin
 
 ii. Have support from the family and friends. If the patient announces to his or her friends that he or she has quit smoking, they will not force him or her to [p. 531] smoke. Family members should encourage from time to time.
 
-iii. Avoid smoking triggers. The patient has to be careful and suppress the urge and stay busy and divert attention to other things. They should avoid situa-lions which triggers their urge to smoke.
+iii. Avoid smoking triggers. The patient has to be careful and suppress the urge and stay busy and divert attention to other things. They should avoid situations which triggers their urge to smoke.
 
 iv. Nicotine patches. Some patients may use nicotine patches or nicotine chewing gum. It may be temporarily useful when shifting from inhalation of smoke to chewing but nicotine is equally addictive and further effort will be required to stop it.
 

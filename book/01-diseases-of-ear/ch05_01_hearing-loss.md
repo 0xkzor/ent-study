@@ -54,13 +54,13 @@ AVERAGE HEARING Loss SEEN IN DIFFERENT
 
 1. Complete obstruction of ear canal: 30 dB
 
-2. Perforation of tympanic membrane: 10—40 dB (it varies and is directly proportional to the size of perforation)
+2. Perforation of tympanic membrane: 10–40 dB (it varies and is directly proportional to the size of perforation)
 
 3. Ossicular interruption with intact drum: 54 dB
 
 4. Ossicular interruption with perforation: 38 dB
 
-5. Malleus fixation: 10—25 dB
+5. Malleus fixation: 10–25 dB
 
 6. Closure of oval window: 60 dB Note here that ossicular interruption with intact drum causes more loss than ossicular interruption with perforated drum.
 
@@ -237,8 +237,6 @@ Labels in the figure: Frequency (in Hz); 125; 250; 500 1000 2000 4000 8000; 10; 
 
 [p. 38]
 
-## SECT!ON I - DISEASES OF
-
 ## AETIOLOGY
 
 Congenital It is present at birth and is the result of anomalies of the inner ear or damage to the hearing apparatus by prenatal or perinatal factors (see p. 137).
@@ -255,7 +253,7 @@ Acquired It appears later in life. The cause may be genetic or nongenetic. The g
 
 5. Presbycusis
 
-6. Méniére's disease
+6. Ménière's disease
 
 7. Acoustic neuroma
 

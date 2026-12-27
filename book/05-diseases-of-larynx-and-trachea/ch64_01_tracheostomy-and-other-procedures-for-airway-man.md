@@ -157,7 +157,7 @@ too low near suprasternal notch.
 
 5. Trachea is simply incised, without excising a circular piece of tracheal wall.
 
-6. Avoid infolding of anterior tracheal wall when insert- ing the tracheostomy tube.
+6. Avoid infolding of anterior tracheal wall when inserting the tracheostomy tube.
 
 7. Selection of tube is important. It should be of proper diameter, length and curvature. A long tube impinges on the carina or right bronchus. With high curvature, lower end of tube impinges on anterior tracheal wall while upper part compresses the tracheal rings or cricoid (see Appendix II, p. 509).
 

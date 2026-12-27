@@ -74,9 +74,9 @@ This is an important cause of nasal obstruction.
 
 Trauma and errors of development form the two important factors in the causation of deviated septum.
 
-1. Trauma A lateral blow on the nose may cause displacement of septal cartilage from the vomerine groove and maxillary crest, while a crushing blow from the front may cause buckling, twisting, fractures and duplication of nasal septum with tele-scoping of its fragments. Injuries to the nose commonly occur in childhood but are often overlooked. Even the history may not be forthcoming. Trauma may also be inflicted at birth during difficult labour when nose is pressed during its passage through the bit-th canal. Birth injuries should be immediately attended to as they result in septal deviation later in life.
+1. Trauma A lateral blow on the nose may cause displacement of septal cartilage from the vomerine groove and maxillary crest, while a crushing blow from the front may cause buckling, twisting, fractures and duplication of nasal septum with telescoping of its fragments. Injuries to the nose commonly occur in childhood but are often overlooked. Even the history may not be forthcoming. Trauma may also be inflicted at birth during difficult labour when nose is pressed during its passage through the bit-th canal. Birth injuries should be immediately attended to as they result in septal deviation later in life.
 
-2. Developmental Error Nasal septum is formed by the tec-toseptal process which descends to meet the two halves of the developing palate in the midline. During the primary and secondary dentition, further development takes place in the palate, which descends and widens to accommodate the teeth. Unequal growth between the palate and the base of skull may cause buckling of the nasal septum. In mouth breathers, as in adenoid hypertrophy, the palate is often highly arched and the septum is deviated (Fig. 26.3). Similarly, DNS may be seen in cases of cleft lip and palate and in those with dental abnormalities.
+2. Developmental Error Nasal septum is formed by the tectoseptal process which descends to meet the two halves of the developing palate in the midline. During the primary and secondary dentition, further development takes place in the palate, which descends and widens to accommodate the teeth. Unequal growth between the palate and the base of skull may cause buckling of the nasal septum. In mouth breathers, as in adenoid hypertrophy, the palate is often highly arched and the septum is deviated (Fig. 26.3). Similarly, DNS may be seen in cases of cleft lip and palate and in those with dental abnormalities.
 
 3. Racial Factors Caucasians are affected more than black Americans.
 
@@ -132,7 +132,7 @@ When examining a case of nasal obstruction, one should ascertain the site of obs
 
 (i) Vestibular (caudal septal dislocation, synechiae or stenosis).
 
-(ii) At the nasal valve (synechiae, usually postrhino-plasty).
+(ii) At the nasal valve (synechiae, usually postrhinoplasty).
 
 (iii) Attic (along the upper part of nasal septum due to high septal deviation.
 

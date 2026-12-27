@@ -4,24 +4,16 @@
 
 [p. 523]
 
-## SECTION
+## SECTION XI
 
-## AETCOM AND OTHER
-
-## RELATED TOPICS TO
-
-## QUALIFY AS INDIAN
-
-## MEDICAL GRADUATE
+## AETCOM AND OTHER RELATED TOPICS TO QUALIFY AS INDIAN MEDICAL GRADUATE
 
 ## SECTION OUTLINE
 
-Noise Pollution 537
-
-## AETCOM 525
-
-Ageing and Hearing Loss (Presbycusis) 539 Control of Cancer 527 Therapeutics in ENT 541
-
-### Air Pollution 532
-
-National Programme for Prevention and Control of Deafness 535
+- AETCOM — page 525
+- Control of Cancer — page 527
+- Air Pollution — page 532
+- National Programme for Prevention and Control of Deafness — page 535
+- Noise Pollution — page 537
+- Ageing and Hearing Loss (Presbycusis) — page 539
+- Therapeutics in ENT — page 541

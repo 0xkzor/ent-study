@@ -18,7 +18,7 @@ Some of the common ulcers are described in this chapter. The causes of the ulcer
 
 Viral
 
-1. Herpangina It is a coxsackie viral infection mostly affecting children. To begin with, multiple small vesicles appear on the faucial pillars, tonsils, soft palate and uvula. They rupture to form ulcers which are usually 2—4 mm in size, have a yellow base and red areola around them. They seldom persist beyond 1 week.
+1. Herpangina It is a coxsackie viral infection mostly affecting children. To begin with, multiple small vesicles appear on the faucial pillars, tonsils, soft palate and uvula. They rupture to form ulcers which are usually 2–4 mm in size, have a yellow base and red areola around them. They seldom persist beyond 1 week.
 
 2. Herpetic Gingivostomatitis Also known as orolabial herpes. It is caused by herpes simplex virus and is of two types: primary and secondary.
 
@@ -66,7 +66,7 @@ Thrush can be treated by topical application of nystatin or clotrimazole. Hypert
 
 ## B. IMMUNE DISORDERS
 
-1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed bv another ulcer.
+1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed by another ulcer.
 
 ![FIGURE 43.1](../../images/03-diseases-of-oral-cavity-and-salivary-glands/ch43_p255_fig43-1.jpg)
 
@@ -76,11 +76,9 @@ Aetiology of aphthous ulcers is unknown. It may be an autoimmune process, nutrit
 
 Aphthous ulcers can be differentiated from viral ulcers by their frequent recurrence, involvement of movable mucosa as on the soft palate or cheek, and the absence of constitutional symptoms like fever, malaise and enlargement of cervical nodes.
 
-Treatment consists of topical application of steroids and cauterization with 10% silver nitrate. In severe cases, 250 rug of tetracycline dissolved in 50 mL of water is given as mouth rinse and then to be swallowed, four tinies a day. Local pain can be relieved with lignocaine
+Treatment consists of topical application of steroids and cauterization with 10% silver nitrate. In severe cases, 250 mg of tetracycline dissolved in 50 mL of water is given as mouth rinse and then to be swallowed, four times a day. Local pain can be relieved with lignocaine viscous.
 
-43.1 Multiple aphthous ulcers on the uvula and faucial pillars (arrow heads).
-
-2. Behqet Syndrome (Oculo-Oro-Genital Syndrome) It is characterized by a triad of (i) aphthous-like ulcers in the oral cavity, (ii) genital ulcerations and (iii) uveitis. The edge of the ulcer is characteristically punched out. There may also be lesions of the skin, joints and central nervous system.
+2. Behçet Syndrome (Oculo-Oro-Genital Syndrome) It is characterized by a triad of (i) aphthous-like ulcers in the oral cavity, (ii) genital ulcerations and (iii) uveitis. The edge of the ulcer is characteristically punched out. There may also be lesions of the skin, joints and central nervous system.
 
 ## C. TRAUMA
 
@@ -100,7 +98,7 @@ Malignancies of the oral cavity or oropharynx may present as chronic ulcers. Tho
 
 ## E. SKIN DISORDERS
 
-1. Erythema Multiforme It is a disease of rapid onset involving the skin and mucous membranes, either of which may be involved alone. The aetiology is unknown but may be associated with drug allergy (sulphonamides) or recent herpes simplex infection. Oral mucosal lesions consist of vesicles or bullae which soon rupture to form ulcers covered with pseudomembrane. Any area of oral tobacco and "pan" (black arrow). It was due to sharp ragged teeth
+1. Erythema Multiforme It is a disease of rapid onset involving the skin and mucous membranes, either of which may be involved alone. The aetiology is unknown but may be associated with drug allergy (sulphonamides) or recent herpes simplex infection. Oral mucosal lesions consist of vesicles or bullae which soon rupture to form ulcers covered with pseudomembrane. Any area of oral
 
 [p. 256]
 
@@ -110,7 +108,7 @@ Malignancies of the oral cavity or oropharynx may present as chronic ulcers. Tho
 
 mucosa is involved but the common sites are lips, buccal mucosa and tongue. The lesions bleed easily. The dis-tinctive feature is to form haemorrhagic crusts on the lips. Skin lesions consist of erythematous patches on the palms, soles and extensor surfaces of the extremities. Oral lesions may occur without skin involvement in 25% of patients. The disease is self-limiting and management is mainly supportive. Steroids are used to treat the severe form.
 
-2. Pemphigus Vulgaris It is an autoimmune disorder affecting older age group (50—70 years). Oral lesions are seen in 50% of the cases and may precede skin lesions. Oral ulcerations are superficial and involve palate, buccal mucosa and tongue. Treatment consists of systemic steroids and cytotoxic drugs.
+2. Pemphigus Vulgaris It is an autoimmune disorder affecting older age group (50–70 years). Oral lesions are seen in 50% of the cases and may precede skin lesions. Oral ulcerations are superficial and involve palate, buccal mucosa and tongue. Treatment consists of systemic steroids and cytotoxic drugs.
 
 3. Benign Mucous Membrane Pemphigoid (BMMP) It is also an autoimmune disorder. Mucosal lesions involve cheek, gingivae and palate. Conjunctiva is the next important site. Lesion starts as a bulla filled with clear or haemorrhagic fluid which ruptures to form superficial ulceration covered with shaggy collapsed mucosa. Skin lesions may be absent. Treatment consists of steroids.
 
@@ -124,7 +122,7 @@ mucosa is involved but the common sites are lips, buccal mucosa and tongue. The 
 
 ## F. BLOOD DISORDERS
 
-Blood dyscrasias cause ulcerations in the oral cavity and pharynx. Due to lack of defence mechanism, e.g. granulo-cytes, infections quickly supervene causing ulcers. Acute leukaemia is mainly of two types—acute lymphoblastic type, which occurs in young children and acute myeloid type, occurring in the middle aged or the elderly. Both cause hypertrophy of gums with ulceration and bleeding. Agranulocytosis is characterized by ulcerations in throat with severe neutropenia (Fig. 43.4). Cyclical neutropenia
+Blood dyscrasias cause ulcerations in the oral cavity and pharynx. Due to lack of defence mechanism, e.g. granulocytes, infections quickly supervene causing ulcers. Acute leukaemia is mainly of two types—acute lymphoblastic type, which occurs in young children and acute myeloid type, occurring in the middle aged or the elderly. Both cause hypertrophy of gums with ulceration and bleeding. Agranulocytosis is characterized by ulcerations in throat with severe neutropenia (Fig. 43.4). Cyclical neutropenia
 
 ![FIGURE 43.4](../../images/03-diseases-of-oral-cavity-and-salivary-glands/ch43_p256_fig43-4.jpg)
 

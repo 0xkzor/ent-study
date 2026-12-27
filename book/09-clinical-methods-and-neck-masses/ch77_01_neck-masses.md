@@ -64,7 +64,7 @@ Labels in the figure: Occipital triangle; • Lymph nodes:; • Inflammatory; �
 
 **Fig. 77.4 Sites of thyroglossal duct cysts. 1. Base of tongue. 2. Suprahyoid. 3. Subhyold (most common). 4. On the thyroid cartilage. 5. in front of cricoid.**
 
-Labels in the figure: Foramen cecum; Thyroglossal; cysts (1—5); Hyoid bone; Thyroid gland.
+Labels in the figure: Foramen cecum; Thyroglossal; cysts (1–5); Hyoid bone; Thyroid gland.
 
 [p. 463]
 
@@ -94,7 +94,7 @@ Third branchial cleft sinus is uncommon. Its external opening is at the same pla
 
 ## PLUNGING RANULA
 
-is a pseudocyst caused by extravasation of mucus from Obstruction to sublingual salivary gland. It presents as an isolated swelling in the submandibular area and is transil- luminant. Sometimes plunging ranula coexists with a ranula in the floor of mouth. Treatment is total excision of the ranula along with removal of sublingual salivary gland. Not removing the latter causes recurrence of the ranula.
+is a pseudocyst caused by extravasation of mucus from Obstruction to sublingual salivary gland. It presents as an isolated swelling in the submandibular area and is transilluminant. Sometimes plunging ranula coexists with a ranula in the floor of mouth. Treatment is total excision of the ranula along with removal of sublingual salivary gland. Not removing the latter causes recurrence of the ranula.
 
 ## CAROTID BODY TUMOUR
 
@@ -124,6 +124,10 @@ Balls of cells (Zellballen of Chiet cellS)
 
 *(no picture cut out for this figure: see the page picture [pages/p464.jpg](../../pages/p464.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p464.jpg](../../pages/p464.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p464.jpg](../../pages/p464.jpg))*
+
 It may be seen in the neonate, early infancy or childhood. Ninety per cent are seen before 2 years of age. When present at birth, they cause difficulty in labour.
 
 Most commonly cystic hygroma is seen in the supraclavicular region and may extend to involve the whole of posterior triangle or extend into the axilla and mediastinum. Other common sites are axilla and groin. It may occur in the tongue and floor of mouth.
@@ -142,7 +146,7 @@ Injection of sclerosing agents is not favoured as it makes later dissection more
 
 ## TUBERCULAR LYMPH NODES
 
-Mass due to tubercular lymph nodes in the neck is very common in India. Any lymph node group can be in- It can Occur in any age or sex. Involved lymph may be single, multiple or matted due to periadeni-tis Tubercular abscess may form when node(s) caseate. It become adherent to the skin and underlying
+Mass due to tubercular lymph nodes in the neck is very common in India. Any lymph node group can be in- It can Occur in any age or sex. Involved lymph may be single, multiple or matted due to periadenitis Tubercular abscess may form when node(s) caseate. It become adherent to the skin and underlying
 
 ![FIGURE 77.8](../../images/09-clinical-methods-and-neck-masses/ch77_p465_fig77-8.jpg)
 
@@ -152,7 +156,7 @@ structures or a draining tubercular sinus may develop (Figs 77.8 and 77.9).
 
 Diagnosis is usually made by FNAC or lymph node biopsy which reveals a granulomatous lesion. Sometimes acid fast bacilli (AFB) can be demonstrated. AFB from the aspirated or biopsy material can be cultured and sensitivity established, to be prepared for multidrug resistant lesions. X-ray chest, skin test and work-up for other nodal group involvement should be done. Tuberculosis is also becoming more common due to AIDS.
 
-Treatment consists of an initial 2-month course of four drugs (rifampicin, isoniazid, pyrazinamide and eth-ambutol) followed by 4 months course of rifampicin and isoniazid. Nodes may initially increase in size during treatment before they finally subside. Surgical excision of lymph node mass or abscess is occasionally required when drug treatment fails.
+Treatment consists of an initial 2-month course of four drugs (rifampicin, isoniazid, pyrazinamide and ethambutol) followed by 4 months course of rifampicin and isoniazid. Nodes may initially increase in size during treatment before they finally subside. Surgical excision of lymph node mass or abscess is occasionally required when drug treatment fails.
 
 ## METASTATIC LYMPH NODES
 
@@ -170,4 +174,4 @@ Both Hodgkin and non-Hodgkin lymphomas may present with cervical lymphadenopathy
 
 Occasionally an extra rib may arise from the seventh cervical vertebra and end anteriorly by attaching to the first rib. This rib may produce a bony hard lump in the supraclavicular region. Most often it is seen on the right but may be present on the left or bilaterally.
 
-Subclavian artery and brachial plexus which normally pass between anterior and middle scalene muscles over the first rib have now to pass over the cervical rib (a vertebral space higher) and thus get compressed. It produces neurological or vascular symptoms. The patient may complain of tingling sensation or numbness along the upper side of forearm and hand due to compression of the lower part of brachial plexus. When subclavian artery is compressed, hand becomes cold and numb with intermittent clau-dication of upper limb. Due to arterial compression an aneurysm may develop and form a mural thrombus which may shoot emboli to the distal arterial system of the upper limb. Cervical rib, if asymptomatic, does not require treatment but the symptomatic ones are excised by supraclavicular or transaxillary approach.
+Subclavian artery and brachial plexus which normally pass between anterior and middle scalene muscles over the first rib have now to pass over the cervical rib (a vertebral space higher) and thus get compressed. It produces neurological or vascular symptoms. The patient may complain of tingling sensation or numbness along the upper side of forearm and hand due to compression of the lower part of brachial plexus. When subclavian artery is compressed, hand becomes cold and numb with intermittent claudication of upper limb. Due to arterial compression an aneurysm may develop and form a mural thrombus which may shoot emboli to the distal arterial system of the upper limb. Cervical rib, if asymptomatic, does not require treatment but the symptomatic ones are excised by supraclavicular or transaxillary approach.

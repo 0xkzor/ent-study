@@ -44,7 +44,7 @@ It is a premalignant condition and malignant transformation has been seen in 3%â
 
 ## CLINICAL FEATURES
 
-1. Age and Sex No age or sex is immune but the disease mostly affects age group of 20â€”40 years.
+1. Age and Sex No age or sex is immune but the disease mostly affects age group of 20â€“40 years.
 
 2. Symptoms Patient often presents with:
 
@@ -58,7 +58,7 @@ It is a premalignant condition and malignant transformation has been seen in 3%â
 
 3. Findings Changes of submucous fibrosis are most marked over (i) soft palate, (ii) faucial pillars and (iii) buccal mucosa (Fig. 43.8). In initial stages, there is patchy redness of mucous membrane with formation of vesicles which rupture to form superficial ulcers.
 
-In later stages, when fibrosis develops in the submucosal layers, there is blanching of mucosa with loss of sup-pleness. Fibrotic bands can be seen and felt in the affected areas. Fibrosis and scarring has also been demonstrated in the underlying muscle leading to further restrictive mobility of soft palate, tongue and jaw. Trismus is progres-so much so that patient may not be able to put his finger in the mouth or brush his teeth. Orodental hygiene is affected badly and teeth become carious. Examination of oral cavity is difficult particularly to rule out other associated premalignant lesions or malignancy.
+In later stages, when fibrosis develops in the submucosal layers, there is blanching of mucosa with loss of suppleness. Fibrotic bands can be seen and felt in the affected areas. Fibrosis and scarring has also been demonstrated in the underlying muscle leading to further restrictive mobility of soft palate, tongue and jaw. Trismus is progres-so much so that patient may not be able to put his finger in the mouth or brush his teeth. Orodental hygiene is affected badly and teeth become carious. Examination of oral cavity is difficult particularly to rule out other associated premalignant lesions or malignancy.
 
 ## TREATMENT
 

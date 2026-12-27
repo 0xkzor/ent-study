@@ -56,7 +56,7 @@ Functional type of ventricular dysphonia occurs in normal larynx. Here cause is 
 
 ## FUNCTIONAL APHONIA (HYSTERICAL APHONIA)
 
-It is a functional disorder mostly seen in emotionally la-bile females in the age group of 15—30 years. Aphonia is usually sudden and unaccompanied by other laryngeal symptoms. Patient communicates with whisper. On examination, vocal cords are seen in abducted position and fail to adduct on phonation; however, adduction of vocal cords can be seen on coughing, indicating normal adductor function. Even though patient is aphonic, sound of cough is good. Treatment given is to reassure the patient of normal laryngeal function and psychotherapy.
+It is a functional disorder mostly seen in emotionally la-bile females in the age group of 15–30 years. Aphonia is usually sudden and unaccompanied by other laryngeal symptoms. Patient communicates with whisper. On examination, vocal cords are seen in abducted position and fail to adduct on phonation; however, adduction of vocal cords can be seen on coughing, indicating normal adductor function. Even though patient is aphonic, sound of cough is good. Treatment given is to reassure the patient of normal laryngeal function and psychotherapy.
 
 [p. 367]
 
@@ -80,11 +80,11 @@ It is a functional disorder mostly seen in emotionally la-bile females in the ag
 | **7. Congenital** | Laryngeal web, cyst, laryngocoele, paralysis, vocal sulcus |
 | **8. Systemic disorders** | Hypothyroidism, sarcoidosis, Wegener's granulomatosis, amyloidosis, myasthenia gravis |
 
-## PUBERPHONIA (MUTATIONAL FALSETTO
+## PUBERPHONIA (MUTATIONAL FALSETTO)
 
 VOICE)
 
-Normally, childhood voice has a higher pitch. When the larynx matures at puberty, vocal cords lengthen and the voice changes to one of lower pitch. This is a feature exclu-sive to males. Failure of this change leads to persistence of childhood high-pitched voice and is called puberphonia. It is seen in boys who are emotionally immature, feel in-secure and show excessive fixation to their mother. Psy-chologically, they shun to assume male responsibilities though their physical and sexual development is normal. Treatment is training the body to produce low-pitched voice. Pressing the thyroid prominence in a backward and direction relaxes the overstretched cords and low tone voice can be produced (Gutzmann's pressure test). The patient pressing on his larynx learns to produce low tone voice and then trains himself to produce sylla-bles, words and numbers. Prognosis is good.
+Normally, childhood voice has a higher pitch. When the larynx matures at puberty, vocal cords lengthen and the voice changes to one of lower pitch. This is a feature exclusive to males. Failure of this change leads to persistence of childhood high-pitched voice and is called puberphonia. It is seen in boys who are emotionally immature, feel in-secure and show excessive fixation to their mother. Psychologically, they shun to assume male responsibilities though their physical and sexual development is normal. Treatment is training the body to produce low-pitched voice. Pressing the thyroid prominence in a backward and direction relaxes the overstretched cords and low tone voice can be produced (Gutzmann's pressure test). The patient pressing on his larynx learns to produce low tone voice and then trains himself to produce syllables, words and numbers. Prognosis is good.
 
 ## PHONASTHENIA
 
@@ -110,7 +110,7 @@ The adductor muscles of larynx go into spasm causing vocal cords to go into addu
 
 [p. 368]
 
-leading to voice breaks. Larynx is however morphologi-cally normal. Severity of the condition differs from mild and intermittent symptoms to those with moderate or severe dysphonia. Flexible fibreoptic laryngoscopy is useful during which patient's speech, sustained phonation and respiratory activities are studied. Patient may have tremors of larynx, palate and pharynx.
+leading to voice breaks. Larynx is however morphologically normal. Severity of the condition differs from mild and intermittent symptoms to those with moderate or severe dysphonia. Flexible fibreoptic laryngoscopy is useful during which patient's speech, sustained phonation and respiratory activities are studied. Patient may have tremors of larynx, palate and pharynx.
 
 Aetiology of the condition is uncertain but one should exclude neurological conditions such as Parkinsonism, myoclonus, pseudobulbar palsy, multiple sclerosis, cerebellar disorders, tardive dyskinesia and amyotrophic lateral sclerosis. CT scan and MRI are not useful but help to rule out neurological conditions.
 
@@ -140,16 +140,16 @@ Speech therapy should be combined with injection treatment, as speech therapy al
 
 It is more complex, both the adductor and abductor functions may be affected.
 
-## [HYPONASALITY (RHINOLALIA CLAUSA
+## HYPONASALITY (RHINOLALIA CLAUSA)
 
 It is lack of nasal resonance for words which are resonated in the nasal cavity, e.g. m, n, ng.
 
 It is due to the blockage of the nose or nasopharynx. Important causes are listed in Table 63.2.
 
-## HYPERNASALITY (RHINOLALIA APERTA
+## HYPERNASALITY (RHINOLALIA APERTA)
 
 It is seen when certain words which have little nasal resonance are resonated through nose. The defect is in failure of the nasopharynx to cut off from oropharynx or abnormal communication between the oral and nasal cavities. The causes are listed in Table 63.2.
 
 ## STUTTERING
 
-It is a disorder of fluency of speech and consists of hesitation to start, repetitions, prolongations or blocks in the flow of speech. When well established, a stutterer may develop secondary mannerisms such as facial grimacing, eye blink and abnormal head movements. Normally, most of the children have dysfluency of speech between 2 and 4 years. If too much attention is given or child repri-manded by parents and peers, this behaviour pattern may become fixed and the child may develop into an adult stutterer. Stuttering can be prevented by proper education of the parents, not to overreact to the child's dysfluency in early stages of speech development. Treatment of an established stutterer is speech therapy and psychotherapy to improve his image as a speaker and reduce his fear of dysfluency.
+It is a disorder of fluency of speech and consists of hesitation to start, repetitions, prolongations or blocks in the flow of speech. When well established, a stutterer may develop secondary mannerisms such as facial grimacing, eye blink and abnormal head movements. Normally, most of the children have dysfluency of speech between 2 and 4 years. If too much attention is given or child reprimanded by parents and peers, this behaviour pattern may become fixed and the child may develop into an adult stutterer. Stuttering can be prevented by proper education of the parents, not to overreact to the child's dysfluency in early stages of speech development. Treatment of an established stutterer is speech therapy and psychotherapy to improve his image as a speaker and reduce his fear of dysfluency.

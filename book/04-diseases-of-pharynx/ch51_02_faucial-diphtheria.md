@@ -6,7 +6,7 @@
 
 ## AETIOLOGY
 
-It is an acute specific infection caused by the Gram-positive bacillus, C. diphtheriae. It spreads by droplet infection. Incubation period is 2—6 days. Some persons are "carriers" of this disease, i.e. they harbour organisms in their throat but have no symptoms.
+It is an acute specific infection caused by the Gram-positive bacillus, C. diphtheriae. It spreads by droplet infection. Incubation period is 2–6 days. Some persons are "carriers" of this disease, i.e. they harbour organisms in their throat but have no symptoms.
 
 ## CLINICAL FEATURES
 
@@ -26,7 +26,7 @@ In the larynx, diphtheritic membrane may cause airway obstruction.
 
 ## TREATMENT
 
-Treatment of diphtheria is started on clinical suspicion waiting for the culture report. Aim is to neutralize the free exotoxin still circulating in the blood and to kill the organisms producing this exotoxin. Toxin already fixed to issue cannot be neutralized. Dose of antitoxin is based on the site involved and the duration and severity of disease. It is 20,000—40,000 units for diphtheria in less than 48 h, or when the membrane is confined to the tonsils only; and 80,000-120,000 units, if disease has lasted longer than 48 h, or the membrane is more extensive. Antitoxin is given by i.v. infusion in saline in about 60 min. Sensitivity to horse serum should be tested by conjunctival or intra-cutaneous test with diluted antitoxin and adrenaline should be at hand for any immediate hypersensitivity. In the presence of hypersensitivity reaction, desensitization should be done.
+Treatment of diphtheria is started on clinical suspicion waiting for the culture report. Aim is to neutralize the free exotoxin still circulating in the blood and to kill the organisms producing this exotoxin. Toxin already fixed to issue cannot be neutralized. Dose of antitoxin is based on the site involved and the duration and severity of disease. It is 20,000–40,000 units for diphtheria in less than 48 h, or when the membrane is confined to the tonsils only; and 80,000-120,000 units, if disease has lasted longer than 48 h, or the membrane is more extensive. Antitoxin is given by i.v. infusion in saline in about 60 min. Sensitivity to horse serum should be tested by conjunctival or intra-cutaneous test with diluted antitoxin and adrenaline should be at hand for any immediate hypersensitivity. In the presence of hypersensitivity reaction, desensitization should be done.
 
 While administering antitoxin, anaphylactic reaction can occur and is treated by immediate injection of adrenaline 0.5-1 ml, 1:1000, I/M and an injection of antihistamine. Other measures taken are:
 

@@ -44,7 +44,7 @@ Syndromes commonly associated with hearing loss are given in Table 19.1.
 
 (d) Other factors.
 
-(a) Infections during pregnancy: Infections which affect the developing fetus are toxoplasmosis, rubella, cyto-megaloviruses, herpes types I and 2 and syphilis. Remember mnemonic, TORCHES.
+(a) Infections during pregnancy: Infections which affect the developing fetus are toxoplasmosis, rubella, cytomegaloviruses, herpes types I and 2 and syphilis. Remember mnemonic, TORCHES.
 
 (b) Drugs during pregnancy: Streptomycin, gentamicin, tobramycin, amikacin, quinine or chloroquine, when given to the pregnant mother, cross the placental barrier and damage the cochlea. Thalidomide not only affects ears but also causes abnormalities of limbs, heart, face, lip and palate.
 
@@ -84,7 +84,7 @@ SNHL, sensorineural hearing loss; AD, autosomal dominant; AR, autosomal recessiv
 
 (c) Radiation to mother in the first trimester.
 
-(d) Other factors: Nutritional deficiency, diabetes, toxae-mias of pregnancy and thyroid deficiency. Maternal alcoholism is also teratogenic to the developing auditory system.
+(d) Other factors: Nutritional deficiency, diabetes, toxaemias of pregnancy and thyroid deficiency. Maternal alcoholism is also teratogenic to the developing auditory system.
 
 ## B. PERINATAL CAUSES
 
@@ -138,7 +138,7 @@ They relate to causes during birth or in early neonatal period. They are as foll
 
 This may require a detailed history of prenatal, perinatal or postnatal causes, family history, physical examination and certain investigations depending on the cause suspected.
 
-1. Suspicion of hearing loss: Hearing loss is suspected if (i) the child sleeps through loud noises unperturbed or fails to startle to loud sounds and (ii) fails to develop speech at 1—2 years. A partially hearing child may have a defective speech and perform poorly in school and be labelled mentally retarded. It is essential that all children at risk for hearing loss should be screened and followed.
+1. Suspicion of hearing loss: Hearing loss is suspected if (i) the child sleeps through loud noises unperturbed or fails to startle to loud sounds and (ii) fails to develop speech at 1–2 years. A partially hearing child may have a defective speech and perform poorly in school and be labelled mentally retarded. It is essential that all children at risk for hearing loss should be screened and followed.
 
 2. Risk factors for hearing loss in children (Recommendations of Joint Committee on Infant Hearing— updated to 1994).
 
@@ -170,7 +170,7 @@ Assessment of auditory function in neonates, infants and children demands specia
 
 Two important tests are to study otoacoustic emissions (OAEs) and auditory brainstem responses (ABRs).
 
-(a) OAEs are generated at outer hair cells and can be picked up from the external ear as the energy produced by them travels in reverse direction from outer hair cells → ossicles → tympanic membrane → ear canal where it is picked up. OAEs are absent if outer hair cells in the cochlea are nonfunctional or there is middle ear effusion or canal debris due to meconium which may persist for 3—4 days. They are normal even when the VIIIth nerve is nonfunctional. Thus, they can be used in the diagnosis of neuropathy of the VIIIth nerve.
+(a) OAEs are generated at outer hair cells and can be picked up from the external ear as the energy produced by them travels in reverse direction from outer hair cells → ossicles → tympanic membrane → ear canal where it is picked up. OAEs are absent if outer hair cells in the cochlea are nonfunctional or there is middle ear effusion or canal debris due to meconium which may persist for 3–4 days. They are normal even when the VIIIth nerve is nonfunctional. Thus, they can be used in the diagnosis of neuropathy of the VIIIth nerve.
 
 (b) ABRs are generated in response to sound stimulus presented to the ear and picked up from the scalp. With a
 
@@ -197,21 +197,21 @@ Two important tests are to study otoacoustic emissions (OAEs) and auditory brain
 
 [p. 139]
 
-response of 30—35 dB nHL, the infant who passes the test and the hearing is considered normal. Infants who fail these tests are followed up with repeat tests.
+response of 30–35 dB nHL, the infant who passes the test and the hearing is considered normal. Infants who fail these tests are followed up with repeat tests.
 
 Arousal test: A high-frequency narrow band noise is presented for 2 s to the infant when he is in light sleep. A normal hearing infant can be aroused twice when three such stimuli are presented to him.
 
 Auditory response cradle is a screening device for newborns, where the baby is placed in a cradle and his behaviour (trunk and limb laaovement, head jerk and respiration) in response to auditory stimulation is monitored by transducers. It can screen babies with moderate, severe or profound hearing loss.
 
-2. Behaviour Observation Audiometry Auditory signal presented to an infant produces a change in behaviour, e.g. alerting, cessation of an activity, widening of eyes or facial grimacing. Moro's reflex is one of them and consists of sudden movement of limbs and extension of head in response to sound of 80—90 dB. In cochleopalpebral reflex, the child responds by a blink to a loud sound. In cessation reflex, an infant stops activity or starts crying in response to a sound of 90 dB.
+2. Behaviour Observation Audiometry Auditory signal presented to an infant produces a change in behaviour, e.g. alerting, cessation of an activity, widening of eyes or facial grimacing. Moro's reflex is one of them and consists of sudden movement of limbs and extension of head in response to sound of 80–90 dB. In cochleopalpebral reflex, the child responds by a blink to a loud sound. In cessation reflex, an infant stops activity or starts crying in response to a sound of 90 dB.
 
-3. Distraction Techniques These techniques are used in children 6—7 months old. The child at this age turns his head to locate the source of sound. In this test, the child is seated in his mother's lap, an assistant distracts the child's attention while the examiner produces a sound from behind or from one side to see if the child tries to locate it. Sounds used are high-frequency rattle (8 kHz), low-frequency hum, whispered sound as "S, S, S", xylophone, warbled tones or narrow band noise (500—4000 Hz).
+3. Distraction Techniques These techniques are used in children 6–7 months old. The child at this age turns his head to locate the source of sound. In this test, the child is seated in his mother's lap, an assistant distracts the child's attention while the examiner produces a sound from behind or from one side to see if the child tries to locate it. Sounds used are high-frequency rattle (8 kHz), low-frequency hum, whispered sound as "S, S, S", xylophone, warbled tones or narrow band noise (500–4000 Hz).
 
 4. Conditioning Techniques
 
 (a) Visual reinforcement audiometry (VRA): It is a conditioning technique in which the child is trained to look for an auditory stimulus by turning his head. This behaviour is reinforced by a flashing light or an animated toy. This test helps to determine the hearing threshold using standard audiometric techniques. The auditory stimulus is delivered by headphones or better still by inserting earphones which are accepted better and are also lightweight. The test is well suited between the developmental age of 6 months and 2 years.
 
-(b) Play audiometry. The child is conditioned to perform an act such as placing a marble in a box, putting a ring on a post or putting a plastic block in a bucket each time he hears a sound signal. Each correct performance of the act is reinforced with praise, encouragement or reward. Ear specific thresholds can be determined by standard audiometric techniques. This test can be used in children with developmental age of 2—4 or 5 years.
+(b) Play audiometry. The child is conditioned to perform an act such as placing a marble in a box, putting a ring on a post or putting a plastic block in a bucket each time he hears a sound signal. Each correct performance of the act is reinforced with praise, encouragement or reward. Ear specific thresholds can be determined by standard audiometric techniques. This test can be used in children with developmental age of 2–4 or 5 years.
 
 (c) Speech audiometry: The child is asked to repeat the names of certain objects or to point them out on the pictures. The voice can be gradually lowered. In this way, hearing level and speech discrimination can be tested. The test can also be used to examine the child's expressive ability when he is asked to name the toys like horse, duck or objects like cup, plate, etc.
 
@@ -221,7 +221,7 @@ Auditory response cradle is a screening device for newborns, where the baby is p
 
 (i) Electrocochleography: It can measure auditory sensitivity to within 20 dB. But it is an invasive procedure requiring placement of electrodes through the tympanic membrane.
 
-(ii) ABR. It is not a direct test of hearing but correlates highly with the pure-tone thresholds. Identifiable waveforms in ABR are generally present 10—20 dB above behavioural threshold. ABR provides an ear-specific information as sound stimulus can be presented t) each ear separately by headphones or ear inserts. It is an objective test and can be done under sedation as the latter has no effect on ABR. ABR is used both as a screening test and as a definitive hearing assessment test in children. In a screening test, a response to a click stimulus of less than 40 dB nHL or less is the criterion of passing the test. To find hearing threshold in an infant, ABR tracing is obtained first at higher sound stimulus and then gradually lowered till wave V is just identifiable but repeatable.
+(ii) ABR. It is not a direct test of hearing but correlates highly with the pure-tone thresholds. Identifiable waveforms in ABR are generally present 10–20 dB above behavioural threshold. ABR provides an ear-specific information as sound stimulus can be presented t) each ear separately by headphones or ear inserts. It is an objective test and can be done under sedation as the latter has no effect on ABR. ABR is used both as a screening test and as a definitive hearing assessment test in children. In a screening test, a response to a click stimulus of less than 40 dB nHL or less is the criterion of passing the test. To find hearing threshold in an infant, ABR tracing is obtained first at higher sound stimulus and then gradually lowered till wave V is just identifiable but repeatable.
 
 (b) OAEs (see p. 32): Transient-evoked emissions (TEO- AEs) are absent in ears where hearing loss exceeds 30 dB. Distortion product emissions (DPOAEs) are absent when hearing loss exceeds 50 dB.
 

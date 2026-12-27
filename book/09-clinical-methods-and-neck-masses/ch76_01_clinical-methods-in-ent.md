@@ -74,7 +74,7 @@ diabetes, hypertension, coronary artery disease, liver or kidney disease, or a b
 
 3. Personal history: Inquire about the patient's profession and nature of job, personal habits (smoking, chewing pan or tobacco, use of alcohol) and food habits (excessive use of tea or coffee). It is also important to know about his activities, exercise, or sedentary habits.
 
-4. Family history: Some diseases have a genetic basis, e.g. otospongiosis, certain types of sensorineural hearing loss and autoimmune disorders while others are the result of close contact between different members of the family, e.g. tuberculosis, syphilis, pediculosis, sca-bies, etc.
+4. Family history: Some diseases have a genetic basis, e.g. otospongiosis, certain types of sensorineural hearing loss and autoimmune disorders while others are the result of close contact between different members of the family, e.g. tuberculosis, syphilis, pediculosis, scabies, etc.
 
 [p. 445]
 
@@ -308,6 +308,10 @@ Structures normally seen on posterior rhinoscopy are shown in Fig. 76.9. Look fo
 (b) Hypertrophy of posterior ends of inferior turbinates.
 
 **Fig. 76.8 Technique of posterior rhinoscopy.**
+
+*(no picture cut out for this figure: see the page picture [pages/p448.jpg](../../pages/p448.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p448.jpg](../../pages/p448.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p448.jpg](../../pages/p448.jpg))*
 

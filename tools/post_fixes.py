@@ -42,7 +42,13 @@ if os.path.exists(P):
             hits=[f for f in glob.glob('book/**/*.md',recursive=True) if open(f,encoding='utf-8').read().count(fx['old'])==1]
             if len(hits)==1:
                 s2=open(hits[0],encoding='utf-8').read();open(hits[0],'w',encoding='utf-8',newline='').write(s2.replace(fx['old'],fx['new']));done=True
-        if not done and not any(fx['new'] in open(f,encoding='utf-8').read() for f in glob.glob('book/**/*.md',recursive=True)) and os.environ.get('PF_LAST'):print('NOT APPLIED',fx['file'],fx['old'][:50])
+        if not done and '- ' in fx['old']:   # the hyphen-join block may already have closed an "X- Y" split that this entry still spells out
+            _pat = re.compile(re.escape(fx['old']).replace('\\-\\ ', '(?:-\\ |)'))
+            for f in fs:
+                s=open(f,encoding='utf-8').read(); _m = _pat.findall(s)
+                if len(_m)==1:
+                    open(f,'w',encoding='utf-8',newline='').write(_pat.sub(lambda m: fx['new'], s, count=1));done=True;break
+        if not done and not fx.get('quiet') and not any(fx['new'][:70].strip() in (_s:=open(f,encoding='utf-8').read()) and fx['new'][-60:].strip() in _s for f in glob.glob('book/**/*.md',recursive=True)) and os.environ.get('PF_LAST'):print('NOT APPLIED',fx['file'],fx['old'][:50])
 # a lone full stop that the scan program cut off a sentence or bullet (the words are in the line before)
 for f in [f for f in glob.glob('book/*/*.md') if '13-book-index' not in f.replace(chr(92),'/')]:
     t=open(f,encoding='utf-8').read();o=t
@@ -325,11 +331,12 @@ for _f in [f for f in _FS if 'appendix-II_' in f.replace('\\', '/')]:
 if os.environ.get('PF_LAST'): print('Appendix II page pictures linked:', _n)
 
 # hand-typed whole pages (tools/hand/pNNN.md): replace the page's text from its first heading to the next page marker
-for _hp, _chap, _start in [(372, 'ch64_01', '## POSTOPERATIVE CARE\n')]:
+for _hp, _chap, _start in [(372, 'ch64_01', '## POSTOPERATIVE CARE\n'), (118, 'ch14_03', '**Fig. 14.13 Hemifacial'), (145, 'ch20_01', '[p. 145]\n')]:
     _new = open('tools/hand/p%d.md' % _hp, encoding='utf-8').read().rstrip('\n')
     for _f in [f for f in _FS if _chap in f]:
         _t = open(_f, encoding='utf-8').read()
         _i = _t.find(_start); _j = _t.find('\n\n[p. %d]' % (_hp + 1), _i)
+        if _j < 0 and _i >= 0 and _hp == 118: _j = len(_t.rstrip('\n'))  # last page of its chapter file
         if _i < 0 or _j < 0:
             if os.environ.get('PF_LAST'): print('HAND PAGE NOT PLACED', _hp)
             continue
@@ -352,3 +359,89 @@ for _f in _FS:
         _out.append(_para)
     if _ch: open(_f, 'w', encoding='utf-8', newline='').write('\n\n'.join(_out))
 if os.environ.get('PF_LAST'): print('captions pointed to page pictures:', _n)
+
+# "primar- ily" (split word with a space after the hyphen) -> "primarily" when the joined word is in the book
+_vl = set()
+for _f in _FS: _vl.update(w.lower() for w in _r.findall(r"[A-Za-z]{3,}", open(_f, encoding='utf-8').read()))
+_n = 0
+for _f in _FS:
+    _t = open(_f, encoding='utf-8').read()
+    def _hj(m):
+        a, b = m.group(1), m.group(2)
+        if len(a) < 2 or (a + b).lower() not in _vl: return m.group(0)
+        return a + b
+    _t2, _k = _r.subn(r"\b([A-Za-z]+)- ([a-z]+)\b", _hj, _t)
+    _t2 = _t2.replace('two- dimensional', 'two-dimensional').replace('second- stage', 'second-stage')
+    if _t2 != _t: _n += _k; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+if os.environ.get('PF_LAST'): print('"primar- ily" joins:', _n)
+
+# nuggets appendix (pp. 545-550) typed again by hand from the page pictures: replaces everything from [p. 545] to the end
+for _f in [f for f in _FS if 'appendix-I_' in f.replace('\\', '/')]:
+    _new = open('tools/hand/appendix-I.md', encoding='utf-8').read().rstrip('\n') + '\n'
+    _t = open(_f, encoding='utf-8').read(); _i = _t.find('[p. 545]')
+    if _i < 0:
+        if os.environ.get('PF_LAST'): print('HAND PAGE NOT PLACED appendix-I')
+        continue
+    if _t[_i:] != _new: open(_f, 'w', encoding='utf-8', newline='').write(_t[:_i] + _new)
+
+# roman numerals read with a small L: "Vlth" -> "VIth", "CN Xl" -> "CN XI"
+if os.environ.get('PF_LAST'):
+    _n = 0
+    for _f in _FS:
+        _t = open(_f, encoding='utf-8').read()
+        _t2, _k = _r.subn(r'\bVlth\b', 'VIth', _t); _t2, _k2 = _r.subn(r'\bXl\b', 'XI', _t2)
+        if _t2 != _t: _n += _k + _k2; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    if os.environ.get('PF_LAST'): print('Vlth / Xl fixed:', _n)
+
+# "Ménière" is printed with the accent on the first e and a grave on the second; the readers gave "Méniére"
+if os.environ.get('PF_LAST'):
+    _n = 0
+    for _f in _FS:
+        _t = open(_f, encoding='utf-8').read()
+        _t2 = _t.replace('Méniére', 'Ménière').replace('Méniöre', 'Ménière').replace('Mé-niére', 'Ménière')
+        if _t2 != _t: _n += 1; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    if os.environ.get('PF_LAST'): print('Meniere spelling fixed in files:', _n)
+
+# page running heads that were read as headings ("DISEASES OF NOSE AND PARANASAL SINUSES" etc.): delete those lines
+if os.environ.get('PF_LAST'):
+    _RH = {'## SECT!ON I - DISEASES OF', '## DISEASES OF EAR', '## I ION I — DISEASES OF EAR', '## DISEASES OF NOSE AND PARANASAL SINUSES',
+           '## AND PARANASAL SINUSES', '## NOSE AND PARANASAL SINUSES', '## 488 SECT!ON -'}
+    _n = 0
+    for _f in _FS:
+        if '00-front-matter' in _f.replace('\\', '/') or 'back_' in _f: continue
+        _t = open(_f, encoding='utf-8').read()
+        _ls = _t.split('\n'); _o = [l for l in _ls if l.strip() not in _RH]
+        if len(_o) != len(_ls):
+            _n += len(_ls) - len(_o); _t2 = _r.sub(r'\n{3,}', '\n\n', '\n'.join(_o)); open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    if os.environ.get('PF_LAST'): print('running-head headings removed:', _n)
+
+# number ranges: the readers gave an em dash ("40—60"), the book prints an en dash ("40–60")
+if os.environ.get('PF_LAST'):
+    _n = 0
+    for _f in _FS:
+        _t = open(_f, encoding='utf-8').read()
+        _t2, _k = _r.subn(r'(?<=\d)—(?=\d)', '–', _t)
+        if _t2 != _t: _n += _k; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    if os.environ.get('PF_LAST'): print('em dash in number ranges -> en dash:', _n)
+
+# word-internal end-of-line hyphens still left (checked one by one against the photos / book vocabulary)
+if os.environ.get('PF_LAST'):
+    _HJ = json.load(open('tools/hyphen_joins.json', encoding='utf-8'))
+    _n = 0
+    for _f in _FS:
+        _t = open(_f, encoding='utf-8').read(); _t2 = _t
+        for _a, _b in _HJ: _t2 = _t2.replace(_a, _b)
+        if _t2 != _t: _n += 1; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    if os.environ.get('PF_LAST'): print('hyphen list joined in files:', _n)
+
+
+# section title pages: the "SECTION OUTLINE" lists (two or three columns read in a jumble) typed again by hand from the photos
+_SO = json.load(open('tools/hand/section_outlines.json', encoding='utf-8'))
+for _key, _v in _SO.items():
+    for _f in [f for f in _FS if '/' + _key in f.replace('\\', '/')]:
+        _t = open(_f, encoding='utf-8').read(); _m = '[p. %d]\n\n' % _v['page']; _i = _t.find(_m)
+        if _i < 0:
+            if os.environ.get('PF_LAST'): print('HAND PAGE NOT PLACED section', _key)
+            continue
+        _new = _t[:_i + len(_m)] + _v['text']
+        if _new != _t: open(_f, 'w', encoding='utf-8', newline='').write(_new)

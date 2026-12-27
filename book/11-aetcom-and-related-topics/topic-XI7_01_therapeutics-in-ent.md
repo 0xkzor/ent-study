@@ -74,7 +74,7 @@ Silver nitrate crystals: It is used for cauterization of granulation tissue. Cl 
 
 Excess silver nitrate is neutralized by application of normal saline. Repeated applications can cause septal perforation.
 
-Phenol: The phenol can also be used to cauterize mastoid granulations or edges of a tympanic membrane perforation like trichloroacetic acid. Use a pledget of cotton on Jobson-Horne probe. In the latter case take precaution that pledget does not touch the middle ear mucosa. BIPP: It is a paste made by mixing bismuth subnitrate and iodoform with liquid paraffin. Ribbon gauze soaked with this paste is kept in the mastoid cavity. It helps to heal large cavities and earlier epithelialization and prevents smell in infected cavity. The patch can be kept for 6—7 days. Iodoform is antiseptic. Ask for any allergy to iodine before using BIPP.
+Phenol: The phenol can also be used to cauterize mastoid granulations or edges of a tympanic membrane perforation like trichloroacetic acid. Use a pledget of cotton on Jobson-Horne probe. In the latter case take precaution that pledget does not touch the middle ear mucosa. BIPP: It is a paste made by mixing bismuth subnitrate and iodoform with liquid paraffin. Ribbon gauze soaked with this paste is kept in the mastoid cavity. It helps to heal large cavities and earlier epithelialization and prevents smell in infected cavity. The patch can be kept for 6–7 days. Iodoform is antiseptic. Ask for any allergy to iodine before using BIPP.
 
 ### Use of ear wicks
 

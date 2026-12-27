@@ -16,7 +16,7 @@ Symptoms
 
 1. Severe headache, sometimes intermittent, is the presenting feature. It may be accompanied by nausea and vomiting.
 
-2. Diplopia due to paralysis of Vlth cranial nerve.
+2. Diplopia due to paralysis of VIth cranial nerve.
 
 3. Blurring of vision due to papilloedema or optic atrophy.
 
@@ -30,6 +30,6 @@ Signs
 
 ### Treatment
 
-The aim is to reduce CSF pressure to prevent optic atrophy and blindness. This is achieved medically by acet-azolamide and corticosteroids and repeated lumbar puncture or placement of a lumbar drain. Sometimes, draining CSF into the peritoneal cavity (lumboperitoneal shunt) is necessary.
+The aim is to reduce CSF pressure to prevent optic atrophy and blindness. This is achieved medically by acetazolamide and corticosteroids and repeated lumbar puncture or placement of a lumbar drain. Sometimes, draining CSF into the peritoneal cavity (lumboperitoneal shunt) is necessary.
 
 Middle ear infection may require antibiotic therapy and mastoid exploration to deal with sinus thrombosis. Brain herniation and blindness are the main complications. Consultation with neurosurgeon is essential.

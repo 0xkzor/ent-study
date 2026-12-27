@@ -90,6 +90,10 @@ It is also observed that 75% of tumours show androgen receptors accounting for g
 
 *(no picture cut out for this figure: see the page picture [pages/p291.jpg](../../pages/p291.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p291.jpg](../../pages/p291.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p291.jpg](../../pages/p291.jpg))*
+
 [p. 292]
 
 Extensions of Nasopharyngeal Fibroma
@@ -158,9 +162,13 @@ Embolization of vessels can be done at this time to decrease bleeding at operati
 
 *(no picture cut out for this figure: see the page picture [pages/p293.jpg](../../pages/p293.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p293.jpg](../../pages/p293.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p293.jpg](../../pages/p293.jpg))*
+
 Animation 19: Nasopharyngeal fibroma. (Available online at www.medenact.com)
 
-4. Grouping and matching the blood: Though blood may not be required during surgery if successful embolization has been done, 2—3 units of blood or packed RBC should be available and kept in reserve after grouping and cross-matching.
+4. Grouping and matching the blood: Though blood may not be required during surgery if successful embolization has been done, 2–3 units of blood or packed RBC should be available and kept in reserve after grouping and cross-matching.
 
 Staging of Juvenile Nasopharyngeal angiofibroma (JNA)
 
@@ -168,7 +176,7 @@ Different surgeons have given different staging systems. The first one was of Se
 
 'Sessions et al. Radiographic Staging of Juvenile Angiofibroma. Head Neck surgery, 1981;
 
-Fisch U. The infratemporal fossa approach for nasopharyngeal tumours. Laryngoscope, 1983; 93:36—44.
+Fisch U. The infratemporal fossa approach for nasopharyngeal tumours. Laryngoscope, 1983; 93:36–44.
 
 (Chandler et al. Nasopharyngeal Angiofibromas: Staging and Management. Ann otol. Rhinol. Laryngol. 1984; 93: 322-29.
 

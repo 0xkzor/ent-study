@@ -10,7 +10,7 @@ Ageing and Hearing Loss
 
 Competency covered 1M 24.17
 
-Population of the elderly people is increasing and so are the challenges being faced to rehabilitate them. Ageing affects all the systems and organs of the body, be it visual, auditory, vestibular, cardiovascular, musculoskele-tal or central nervous system. Depending on age, about people suffer from hearing loss. This affects them on social interaction leading them to isolation, withdrawal and later depression. Even the persons who communicate with them get frustrated and try to avoid them.
+Population of the elderly people is increasing and so are the challenges being faced to rehabilitate them. Ageing affects all the systems and organs of the body, be it visual, auditory, vestibular, cardiovascular, musculoskeletal or central nervous system. Depending on age, about people suffer from hearing loss. This affects them on social interaction leading them to isolation, withdrawal and later depression. Even the persons who communicate with them get frustrated and try to avoid them.
 
 ## PATHOLOGY
 
@@ -32,7 +32,7 @@ It is not just the age-related changes in the cochlea but an elderly person is p
 
 A thorough history and physical examination is essential. Diagnosis of presbycusis is by exclusion. Examination should exclude diseases of external and middle ear and other causes of sensorineural hearing loss as listed earlier.
 
-Incidence of impacted wax in the canal is very common in the elderly due to atrophic changes in the secre-tary activity of the ceruminous and modified sweat glands leading to drying of wax. Normal mechanism of migration of wax is also disturbed. Growth of tragal hair in the elderly males further impairs expulsion of wax from the canal.
+Incidence of impacted wax in the canal is very common in the elderly due to atrophic changes in the secretary activity of the ceruminous and modified sweat glands leading to drying of wax. Normal mechanism of migration of wax is also disturbed. Growth of tragal hair in the elderly males further impairs expulsion of wax from the canal.
 
 ## INVESTIGATIONS
 
@@ -56,4 +56,4 @@ Unfortunately, many elderly persons stop using hearing aids after some time; onl
 
 sound bridge. For conducive hearing losses and unilateral hearing loss.
 
-5. Assistive and alerting devices (see Chapter 20: Reha-bililalion of the Hearing Impaired).
+5. Assistive and alerting devices (see Chapter 20: Rehabilitation of the Hearing Impaired).

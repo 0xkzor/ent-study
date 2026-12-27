@@ -136,7 +136,7 @@ X-rays should include Waters' view, right and left lateral views and occlusal vi
 
 ### Treatment
 
-Simple fractures without displacement need no treatment; others may require closed or open reduction. Presence of oedema interferes with accurate reduction by closed methods. Therefore, the best time to reduce a fracture is before the appearance of oedema, or after it has subsided, which is usually in 5—7 days. It is difficult to reduce a nasal fracture after 2 weeks because it heals by that time. Healing is faster in children and therefore earlier reduction is imperative.
+Simple fractures without displacement need no treatment; others may require closed or open reduction. Presence of oedema interferes with accurate reduction by closed methods. Therefore, the best time to reduce a fracture is before the appearance of oedema, or after it has subsided, which is usually in 5–7 days. It is difficult to reduce a nasal fracture after 2 weeks because it heals by that time. Healing is faster in children and therefore earlier reduction is imperative.
 
 ![FIGURE 34.3](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch34_p213_fig34-3.jpg)
 

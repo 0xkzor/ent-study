@@ -345,11 +345,6 @@
   "new": "Fig. 96.13 Soft tissue radiograph lateral neck showing tracheal compression due to thyroid mass (arrow)."
  },
  {
-  "file": "ch96_02",
-  "old": "Fig. *.30 CT scan showtng torejgn body in oesophagus (white ar-",
-  "new": "Fig. 96.30 CT scan showing foreign body in oesophagus (white ar-"
- },
- {
   "file": "ch88_01",
   "old": "2. Septdl haemat01na and abscess.",
   "new": "2. Septal haematoma and abscess."
@@ -377,7 +372,7 @@
  {
   "file": "ch71_02",
   "old": "human tissue. As a result, with NBI, capillaries on the\n\n",
-  "new": "human tissue. As a result, with NBI, capillaries on the mucosal surface are displayed in brown and veins in the submucosa are displayed in cyan on the monitor (Fig. 71.7).\n\nNBI has distinct clinical advantages in diagnosing lesions that may look clinically suspicious and helps to differentiate nonmalignant from malignant, based on the pattern of intraepithelial papillary capillary loops (IPCL), as described by Ni et al.\n\nThis technology has various advantages.\n\n1. The use of NBI enables early detection of cancer (<1 cm) in comparison to conventional white light imaging. It has a high level of accuracy with a greater than 90% sensitivity and positive predictive values.\n\n2. The improved visualization of capillary networks enables analysis of tumour progression.\n\n3. It can be used both in the office and under general anaesthesia, to take targeted biopsy from suspicious lesions. NBI guided biopsy with the help of flexible biopsy forceps, is particularly useful in patients who have decreased mouth opening and are difficult to intubate, for biopsy under general anaesthesia.\n\n4. It helps in intraoperative tumour assessment and determining the margins of resection.\n\n5. It helps to assess persistence of lesion or recurrences after chemoradiation.\n\nThis technology may not be very accurate in proliferative, deep seated or obscured lesions. Excessive secretions, or bleeding in the area also limits accurate detection.\n\n"
+  "new": "human tissue. As a result, with NBI, capillaries on the mucosal surface are displayed in brown and veins in the submucosa are displayed in cyan on the monitor (Fig. 71.7).\n\nNBI has distinct clinical advantages in diagnosing lesions that may look clinically suspicious and helps to differentiate nonmalignant from malignant, based on the pattern of intraepithelial papillary capillary loops (IPCL), as described by Ni et al.\n\nThis technology has various advantages.\n\n1. The use of NBI enables early detection of cancer (<1 cm) in comparison to conventional white light imaging. It has a high level of accuracy with a greater than 90% sensitivity and positive predictive values.\n\n2. The improved visualization of capillary networks enables analysis of tumour progression.\n\n3. It can be used both in the office and under general anaesthesia, to take targeted biopsy from suspicious lesions. NBI guided biopsy with the help of flexible biopsy forceps, is particularly useful in patients who have decreased mouth opening and are difficult to intubate, for biopsy under general anaesthesia.\n\n"
  },
  {
   "file": "ch71_02",
@@ -387,7 +382,7 @@
  {
   "file": "ch71_02",
   "old": "cHApTER71 — IASER SURGERY, RADIOFREQUENCY SURGERY, HYPERBARIC OXYGEN THERAPY, IMAGING 421 biopsy forceps, is particularly useful in patients who 5. It helps to assess persistence of lesion or recurrences have decreased mouth opening and are difficult to intubate, for biopsy under general anaesthesia.\n\nafter chemoradiation.\n\nThis technology may not be very accurate in prolifera-\n\n4. It helps in intraoperative tumour assessment and de- tive, deep seated or obscured lesions. Excessive secretions, termining the margins of resection.\n\n(\\'i He S, xu et al. Endoscopic diagnosis of laryngeal cancer and\n\nPrecancerous lesions by narrow band imaging. J Laryngol Otol. 2011, or bleeding in the area also limits accurate detection.",
-  "new": "*(added: the text of p. 421 is placed above, with the rest of the narrow band imaging list from p. 420.)*\n\n… He S, Xu et al. *(added: the first author name is not readable in the photo)* Endoscopic diagnosis of laryngeal cancer and precancerous lesions by narrow band imaging. J Laryngol Otol. 2011."
+  "new": "4. It helps in intraoperative tumour assessment and determining the margins of resection.\n\n5. It helps to assess persistence of lesion or recurrences after chemoradiation.\n\nThis technology may not be very accurate in proliferative, deep seated or obscured lesions. Excessive secretions, or bleeding in the area also limits accurate detection.\n\n(Ni XG, He S, Xu ZG, et al. Endoscopic diagnosis of laryngeal cancer and precancerous lesions by narrow band imaging. *J Laryngol Otol.* 2011, Mar;125(3):288–96.)"
  },
  {
   "file": "ch15_01",
@@ -403,11 +398,6 @@
   "file": "ch83_01",
   "old": "It is placed ma4k)Ü3 handle to prevent lateralization.",
   "new": "It is placed under the handle to prevent lateralization."
- },
- {
-  "file": "appendix-I_01",
-  "old": "better the evader is advised refer rejo•rv• book,",
-  "new": "*Note: For details and better understanding, the reader is advised to refer the relevant sections of the book."
  },
  {
   "file": "ch15_02",
@@ -437,7 +427,7 @@
  {
   "file": "ch04_01",
   "old": "A nega_ tive Rinne indicates a minimum air—bone gap Of 15—20 dB A prediction",
-  "new": "A negative Rinne indicates a minimum air—bone gap of 15—20 dB. A prediction"
+  "new": "A negative Rinne indicates a minimum air—bone gap of 15–20 dB. A prediction"
  },
  {
   "file": "ch04_01",
@@ -587,7 +577,7 @@
  {
   "file": "ch76_02",
   "old": "Fig. Testing for tenderness of maxillary stnus by pressure on the canine fossa.",
-  "new": "**Fig. 76.11 Testing for tenderness of maxillary sinus by pressure on the canine fossa.** *(added: the figure number is not readable in the scan; 76.11 is the figure the text points to here)*"
+  "new": "![FIGURE 76.11](../../images/09-clinical-methods-and-neck-masses/ch76_p449_fig76-11.jpg)\n\n**Fig. 76.11 Testing for tenderness of maxillary sinus by pressure on the canine fossa.**"
  },
  {
   "file": "ch76_02",
@@ -887,7 +877,7 @@
  {
   "file": "ch71_01",
   "old": "Argon Laser It lies in the visible spectrum, wavelength\n\n488—514 nm",
-  "new": "Argon Laser It lies in the visible spectrum, wavelength 488—514 nm"
+  "new": "Argon Laser It lies in the visible spectrum, wavelength 488–514 nm"
  },
  {
   "file": "ch71_01",
@@ -1052,7 +1042,7 @@
  {
   "file": "ch15_01_m-ni-re-s-disease",
   "old": "The main pathology in Méniére's disease is distension of endolymphatic system due to increased volume of endolymph. This can result either from increased production of endolymph or its faulty absorption or both. Normally, endolymph is secreted by stria vascularis, fills the membranous labyrinth and is absorbed through the endolymphatic sac (see p. 13 for formation and circulation of inner ear fluids). The exact cause of Méniére's disease is not yet known. Various theories have been postulated (Fig. 15.2).",
-  "new": "The main pathology in Méniére's disease is distension of endolymphatic system due to increased volume of endolymph. This can result either from increased production of endolymph or its faulty absorption or both. Normally, endolymph is secreted by stria vascularis, fills the membranous labyrinth and is absorbed through the endolymphatic sac (see p. 13 for formation and circulation of inner ear fluids). The exact cause of Méniére's disease is not yet known. Various theories have been postulated (Fig. 15.2).\n\n![FIGURE 15.2](../../images/01-diseases-of-ear/ch15_p120_fig15-2.jpg)\n\n**Fig. 15.2 Aetiologic factors and symptomatology of Ménière's disease (endolymphatic hydrops).**"
+  "new": "The main pathology in Ménière's disease is distension of endolymphatic system due to increased volume of endolymph. This can result either from increased production of endolymph or its faulty absorption or both. Normally, endolymph is secreted by stria vascularis, fills the membranous labyrinth and is absorbed through the endolymphatic sac (see p. 13 for formation and circulation of inner ear fluids). The exact cause of Ménière's disease is not yet known. Various theories have been postulated (Fig. 15.2).\n\n![FIGURE 15.2](../../images/01-diseases-of-ear/ch15_p120_fig15-2.jpg)\n\n**Fig. 15.2 Aetiologic factors and symptomatology of Ménière's disease (endolymphatic hydrops).**"
  },
  {
   "file": "ch15_01",
@@ -1061,8 +1051,15 @@
  },
  {
   "file": "ch43_01_common-disorders-of-oral-cavity",
+  "old": "1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed by another ulcer.",
+  "new": "1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed by another ulcer.\n\n![FIGURE 43.1](../../images/03-diseases-of-oral-cavity-and-salivary-glands/ch43_p255_fig43-1.jpg)\n\n**Fig. 43.1 Multiple aphthous ulcers on the uvula and faucial pillars (arrow heads).**",
+  "quiet": true
+ },
+ {
+  "file": "ch43_01_common-disorders-of-oral-cavity",
   "old": "1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed bv another ulcer.",
-  "new": "1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed bv another ulcer.\n\n![FIGURE 43.1](../../images/03-diseases-of-oral-cavity-and-salivary-glands/ch43_p255_fig43-1.jpg)\n\n**Fig. 43.1 Multiple aphthous ulcers on the uvula and faucial pillars (arrow heads).**"
+  "new": "1. Aphthous Ulcers They are recurrent and superficial, usually involving movable mucosa, i.e. inner surfaces of lips, buccal mucosa, tongue, floor of mouth and soft palate, while sparing mucosa of the hard palate and gingivae. In the minor form, which is more common, ulcers are 2-10 mm in size and multiple with a central necrotic area and a red halo (Fig. 43.1). They heal in about 2 weeks without leaving a scar. In the major form, ulcer is very big, 2-4 cm in size and heals with a scar but is soon followed by another ulcer.\n\n![FIGURE 43.1](../../images/03-diseases-of-oral-cavity-and-salivary-glands/ch43_p255_fig43-1.jpg)\n\n**Fig. 43.1 Multiple aphthous ulcers on the uvula and faucial pillars (arrow heads).**",
+  "quiet": true
  },
  {
   "file": "ch43_01_common-disorders-of-oral-cavity",
@@ -1087,7 +1084,7 @@
  {
   "file": "ch67_01",
   "old": "**Fig. 67.1 Anatomy of oesophagus and levels of normal constrictions from the upper incisors.**",
-  "new": "**Fig. 67.1 Anatomy of oesophagus and levels of normal constrictions from the upper incisors.**\n\nLabels in the figure: Pharynx; Vertebral level; Distance from incisors; Pharyngo-oesophageal junction; C6—15 cm; Trachea; T4; Arch of aorta; 25 cm; T5; Left bronchus; Oesophagus; Right crus of diaphragm; T10—40 cm; T11; Gastro-oesophageal junction."
+  "new": "**Fig. 67.1 Anatomy of oesophagus and levels of normal constrictions from the upper incisors.**\n\nLabels in the figure: Pharynx; Vertebral level; Distance from incisors; Pharyngo-oesophageal junction; C6–15 cm; Trachea; T4; Arch of aorta; 25 cm; T5; Left bronchus; Oesophagus; Right crus of diaphragm; T10–40 cm; T11; Gastro-oesophageal junction."
  },
  {
   "file": "ch73_01_radiotherapy-in-head-and-neck-cancers",
@@ -1103,11 +1100,6 @@
   "file": "ch73_01",
   "old": "\nNovalis-Tx linear accelerator. Dual with Photon and electron beam and robotic couch. It is used for both cancerous and 3D CRT—3D conformal radiotherapy radiotherapy —Image-guided radiotherapy\n\n### SFT—Stereotactic radiotherapy\n\nS Rs—stereotactic radiosurgery (single session), e.g. acoustic neuroma and trigeminal neuralgia —Stereotactic body radiotherapy, e.g. to spine, liver, lung, prostate, etc.\n\nDr GK Jadhav and Dr Sapna Manocha Verma, Indraprastha Apollo Hospital, New Delhi).",
   "new": ""
- },
- {
-  "file": "ch76_02",
-  "old": "**Fig. 76.11 Testing for tenderness of maxillary sinus by pressure on the canine fossa.** *(added: the figure number is not readable in the scan; 76.11 is the figure the text points to here)*",
-  "new": "![FIGURE 76.11](../../images/09-clinical-methods-and-neck-masses/ch76_p449_fig76-11.jpg)\n\n**Fig. 76.11 Testing for tenderness of maxillary sinus by pressure on the canine fossa.**"
  },
  {
   "file": "ch76_04_examination-of-neck-nodes",
@@ -1432,12 +1424,12 @@
  {
   "file": "ch71_01",
   "old": "Invisible Lasers Lasers in ultraviolet zone (1—380 nm) and infrared zone (>760 nm) are not visible. Infrared Ia-sers are further divided into near-infrared lasers",
-  "new": "**Invisible Lasers** Lasers in ultraviolet zone (1—380 nm) and infrared zone (>760 nm) are not visible. Infrared lasers are further divided into *near-infrared lasers*"
+  "new": "**Invisible Lasers** Lasers in ultraviolet zone (1–380 nm) and infrared zone (>760 nm) are not visible. Infrared lasers are further divided into *near-infrared lasers*"
  },
  {
   "file": "ch71_01",
   "old": "and mid-infrared lasers (2500—50,000 nm). There are no far-infrared lasers (50,000—1,000,000 nm). Lasers which can be transmitted through optical fibres:\n\nArgon",
-  "new": "and *mid-infrared lasers* (2500—50,000 nm). There are no far-infrared lasers (50,000—1,000,000 nm).\n\n**Lasers which can be transmitted through optical fibres:**\n\n- Argon"
+  "new": "and *mid-infrared lasers* (2500–50,000 nm). There are no far-infrared lasers (50,000–1,000,000 nm).\n\n**Lasers which can be transmitted through optical fibres:**\n\n- Argon"
  },
  {
   "file": "ch71_01",
@@ -1447,7 +1439,7 @@
  {
   "file": "ch71_01",
   "old": "Lasers approved by FDA for otological work include: Argon—514 nm\n\n- KTP—532 nm\n\nOtologic lasers",
-  "new": "Lasers approved by FDA for otological work include:\n\n- Argon—514 nm\n\n- KTP—532 nm\n\n- CO2—10,600\n\n- Er:YAG—2960\n\nOtologic lasers"
+  "new": "Lasers approved by FDA for otological work include:\n\n- Argon—514 nm\n\n- KTP—532 nm\n\n- CO2–10,600\n\n- Er:YAG—2960\n\nOtologic lasers"
  },
  {
   "file": "ch71_01",
@@ -1833,5 +1825,475 @@
   "file": "appendix-II_01",
   "old": "' Used (diagnostic or therapeutic). It has a singleora light carrier which can be connected to a cold-light source through flexible cable. older models have a small electric bulb which works on or a transformer, There are several models",
   "new": "Laryngoscope. Used for direct laryngoscopy (diagnostic or therapeutic). It has a single or a twin light carrier which can be connected to a cold-light source through a flexible cable. Older models have a small electric bulb which works on batteries or a transformer. There are several models"
+ },
+ {
+  "file": "ch53_01",
+  "old": "grades of dif- and is the most common variety.",
+  "new": "grades of differentiation (well, moderately or poorly differentiated) and is the most common variety."
+ },
+ {
+  "file": "ch62_02",
+  "old": "called polite yawning can be taught, whereby lowering the jaw",
+  "new": "called polite yawning can be taught, whereby some air passes through the nose. Manoeuvre consists of lowering the jaw"
+ },
+ {
+  "file": "ch62_02",
+  "old": "oral cavity and oropharynx. The pa- inflow of air through nose.",
+  "new": "oral cavity and oropharynx. The patient has to preform the technique several times to induce inflow of air through nose."
+ },
+ {
+  "file": "ch74_01",
+  "old": "2. Biopsy of lesion Haematological tests 3.\n\nAs a baseline, as many\n\n- Haemoglobin\n\n- Total and differential count of the drugs are myelosuppressive Platelet count\n\n4. Urine exam\n\n5. Biochemistry\n\n- Blood urea nitrogen Methotrexate and cisplatin are nephrotoxic Creatinine\n\n- Liver function tests",
+  "new": "2. Biopsy of lesion\n\n3. Haematological tests (as a baseline, as many of the drugs are myelosuppressive)\n- Haemoglobin\n- Total and differential count\n- Platelet count\n\n4. Urine exam\n\n5. Biochemistry (methotrexate and cisplatin are nephrotoxic)\n- Blood urea nitrogen\n- Creatinine\n- Liver function tests"
+ },
+ {
+  "file": "ch74_01",
+  "old": "- X-ray chest (Bleomycin causes interstitial pulmonary fibrosis) or CT lung PET-CT for distant metastases",
+  "new": "- X-ray chest (Bleomycin causes interstitial pulmonary fibrosis) or CT lung\n- PET-CT for distant metastases"
+ },
+ {
+  "file": "ch74_01",
+  "old": "10. Nutritional status of the patient CT scan of primary groups",
+  "new": "10. Nutritional status of the patient\n- CT scan of primary groups"
+ },
+ {
+  "file": "ch74_01",
+  "old": "causing alopecia, stomatitis, thrombocytopenia. Some drugs have selective action on kid- tin), heart",
+  "new": "causing alopecia, stomatitis, nausea, vomiting, diarrhoea, anaemia, leukopenia and thrombocytopenia. Some drugs have selective action on kidney (methotrexate, cisplatin), nerves (vincristine and cisplatin), heart"
+ },
+ {
+  "file": "ch03_01",
+  "old": "above the threshold of hear- If someone is tested at ing for an individual.\n\n40 dB SL, it means",
+  "new": "above the threshold of hearing for an individual. If someone is tested at 40 dB SL, it means"
+ },
+ {
+  "file": "ch10_01",
+  "old": "Illin leash of blood vessels",
+  "new": "Thin leash of blood vessels"
+ },
+ {
+  "file": "ch05_02",
+  "old": "receiving high dose• of ototoxic",
+  "new": "receiving high doses of ototoxic"
+ },
+ {
+  "file": "ch07_01",
+  "old": "a complication ofCSOM.",
+  "new": "a complication of CSOM."
+ },
+ {
+  "file": "ch03_01",
+  "old": "It is 1110th of a bel",
+  "new": "It is 1/10th of a bel"
+ },
+ {
+  "file": "ch02_01",
+  "old": "3.2 mrn2",
+  "new": "3.2 mm2"
+ },
+ {
+  "file": "ch05_02",
+  "old": "Paiients particularly at risk are those (a) impaired renal",
+  "new": "Patients particularly at risk are those (a) having impaired renal"
+ },
+ {
+  "file": "ch02_02",
+  "old": "[p. 21]\n\nOtoliths\n\nGelatinous substance o mesh work Type II hair cell\n\nSupporting cell Basement membrane\n\n![FIGURE 2.9]",
+  "new": "[p. 21]\n\n![FIGURE 2.9]"
+ },
+ {
+  "file": "ch02_02",
+  "old": "Labels in the figure: Type I; hair cell.",
+  "new": "Labels in the figure: Otoliths; Gelatinous substance; Subcupular mesh work; Otolithic membrane; Type I hair cell; Type II hair cell; Supporting cell; Basement membrane."
+ },
+ {
+  "file": "ch02_02",
+  "old": "2. Motor part of spinal cord (vestibulospinal fibres).\n\ncoordinates the movements",
+  "new": "2. Motor part of spinal cord (vestibulospinal fibres). This coordinates the movements"
+ },
+ {
+  "file": "ch02_02",
+  "old": "5. Contralateral vestibular nuclei Thus, information received",
+  "new": "5. Contralateral vestibular nuclei\n\nThus, information received"
+ },
+ {
+  "file": "ch12_02",
+  "old": "1. patient is put to bed, his head",
+  "new": "1. Patient is put to bed, his head"
+ },
+ {
+  "file": "ch12_02",
+  "old": "\nDiffuse Suppurative Labyrinthitis\n",
+  "new": "\n### Diffuse Suppurative Labyrinthitis\n"
+ },
+ {
+  "file": "ch17_01",
+  "old": "carcinoma destroys II ossicles",
+  "new": "carcinoma destroys ossicles"
+ },
+ {
+  "file": "ch17_01",
+  "old": "subtotal Or total petrosectomy",
+  "new": "subtotal or total petrosectomy"
+ },
+ {
+  "file": "ch17_01",
+  "old": "age group of 40—60 years",
+  "new": "age group of 40–60 years"
+ },
+ {
+  "file": "ch17_01",
+  "old": "fibrosar-coma",
+  "new": "fibrosarcoma"
+ },
+ {
+  "file": "ch23_01",
+  "old": "EN 1.2,AN 37.1",
+  "new": "EN 1.2, AN 37.1"
+ },
+ {
+  "file": "ch23_01",
+  "old": "Cartilaginous Part\n\nIt consists of:\n\nUpper lateral cartilages: They",
+  "new": "### Cartilaginous Part\n\nIt consists of:\n\n1. Upper lateral cartilages: They"
+ },
+ {
+  "file": "ch23_01",
+  "old": "anteriorly. The lower free edge",
+  "new": "anteriorly. The lower free edge"
+ },
+ {
+  "file": "ch23_01",
+  "old": "-They fuse",
+  "new": "They fuse"
+ },
+ {
+  "file": "ch23_01",
+  "old": "Physi-ologicallv, it",
+  "new": "Physiologically, it"
+ },
+ {
+  "file": "ch23_01",
+  "old": "Labels in the figure: Middle; turbinate; Hiatus; 9'; semilunaris; Bulla; Septum; ethmoidalis; Inferior; Infundibulum turbinate; Uncinate; process; B; Cribriform plate; Suprabullar recess; Bulla ethmoidalis; Lamina papyracea; Middle turbinate; Uncinate process; Max. sinus.",
+  "new": "Labels in the figure: Middle turbinate; Hiatus semilunaris; Bulla ethmoidalis; Septum; Inferior turbinate; Infundibulum; Uncinate process; A; B; Cribriform plate; Suprabullar recess; Bulla ethmoidalis; Lamina papyracea; Middle turbinate; Uncinate process; Max. sinus."
+ },
+ {
+  "file": "ch23_01",
+  "old": "Labels in the figure: Nasolacrimal duct; Hiatus; semilunaris; Uncinate; process; Middle; Infundibulum; turbinate; Bulla; ethmoidalis; Retrobullar; recess; (or sinus lateralis).",
+  "new": "Labels in the figure: Nasolacrimal duct; Hiatus semilunaris; Middle turbinate; Uncinate process; Infundibulum; Bulla ethmoidalis; Retrobullar recess (or sinus lateralis)."
+ },
+ {
+  "file": "ch23_01",
+  "old": "varies from I to 5",
+  "new": "varies from 1 to 5"
+ },
+ {
+  "file": "ch23_01",
+  "old": "may encroach On frontal",
+  "new": "may encroach on frontal"
+ },
+ {
+  "file": "ch23_02",
+  "old": "## LINING MEMBRANE OF INTERNAL NOSE\n\nL_\n",
+  "new": "## LINING MEMBRANE OF INTERNAL NOSE\n"
+ },
+ {
+  "file": "ch23_02",
+  "old": "arranged into 12—20 nerves",
+  "new": "arranged into 12–20 nerves"
+ },
+ {
+  "file": "ch23_02",
+  "old": "Labels in the figure: Olfactory bulb; Olfactory nerves; Ant. ethmoidal; nerve; 2; Branches of; Infraorbital; sphenopalatine; nerve; ganglion; Olfactory nerves; Ant. ethmoidal; nerve; Nasopalatine; nerve; Infraorbital; nerve; Greater palatine; nerve.",
+  "new": "Labels in the figure: Olfactory bulb; Olfactory nerves; Ant. ethmoidal nerve; Infraorbital nerve; A; Branches of sphenopalatine ganglion; Olfactory nerves; Ant. ethmoidal nerve; Infraorbital nerve; B; Nasopalatine nerve; Greater palatine nerve."
+ },
+ {
+  "file": "ch28_02",
+  "old": "for CD—56+ marker",
+  "new": "for CD–56+ marker"
+ },
+ {
+  "file": "ch28_02",
+  "old": "cases of TINK cell lymphomas",
+  "new": "cases of T/NK cell lymphomas"
+ },
+ {
+  "file": "ch29_01",
+  "old": "gently drag-ging it",
+  "new": "gently dragging it"
+ },
+ {
+  "file": "ch29_01",
+  "old": "endoscope of Proper size",
+  "new": "endoscope of proper size"
+ },
+ {
+  "file": "ch32_01",
+  "old": "Labels in the figure: nose.; SYMPTOMS; 1. Multiple polypi can occur at any age but are mostly.\n",
+  "new": ""
+ },
+ {
+  "file": "ch32_01",
+  "old": "the septum or the floor of seen in adults.",
+  "new": "the septum or the floor of nose.\n\n## SYMPTOMS\n\n1. Multiple polypi can occur at any age but are mostly seen in adults."
+ },
+ {
+  "file": "ch36_01",
+  "old": "0 Acute Rhinosinusitis",
+  "new": "Acute Rhinosinusitis"
+ },
+ {
+  "file": "ch36_01",
+  "old": "Subacute RS: Duration 4—12 weeks.\n\n- Chronic RS: Duration 212 weeks.\n\nRecurrent RS: Four or more episodes of RS per year; each lasting for 7—10 days or more with complete resolution in between the episodes.",
+  "new": "- Subacute RS: Duration 4–12 weeks.\n- Chronic RS: Duration ≥12 weeks.\n- Recurrent RS: Four or more episodes of RS per year; each lasting for 7–10 days or more with complete resolution in between the episodes."
+ },
+ {
+  "file": "ch36_01",
+  "old": "Nasal obstruction/congestion.\n\nNasal discharge/anteriorly or posteriorly in the form of postnasal drip.\n\nFacial pain or pressure.\n\nAlteration in the sense of smell, hyposmia or anosmia. Other symptoms include",
+  "new": "- Nasal obstruction/congestion.\n- Nasal discharge/anteriorly or posteriorly in the form of postnasal drip.\n- Facial pain or pressure.\n- Alteration in the sense of smell, hyposmia or anosmia.\n- Other symptoms include"
+ },
+ {
+  "file": "ch36_01",
+  "old": "Incubation period is 1—4 days.",
+  "new": "Incubation period is 1–4 days."
+ },
+ {
+  "file": "ch36_01",
+  "old": "Labels in the figure: Viral infection; Common cold; viruses; Normal mucosa; Release of; cytokines and; recruitment of; Resolution of; eosinophils,; oedema and; neutrophils and; recovery of cilia; T cells; Mucosal oedema; Good host; immunity; and sinu ostial; obstruction; Hypoxia of; Damage; sinus cavity; to cilia; with lowering; of pH.",
+  "new": "Labels in the figure: Viral infection; Common cold viruses; Normal mucosa; Release of cytokines and recruitment of eosinophils, neutrophils and T cells; Resolution of oedema and recovery of cilia; Mucosal oedema and sinu ostial obstruction; Good host immunity; Hypoxia of sinus cavity with lowering of pH; Damage to cilia."
+ },
+ {
+  "file": "ch43_01",
+  "old": "250 rug of tetracycline",
+  "new": "250 mg of tetracycline"
+ },
+ {
+  "file": "ch43_01",
+  "old": "four tinies a day. Local pain can be relieved with lignocaine\n\n43.1 Multiple aphthous ulcers on the uvula and faucial pillars (arrow heads).\n\n2. Behqet",
+  "new": "four times a day. Local pain can be relieved with lignocaine viscous.\n\n2. Behçet"
+ },
+ {
+  "file": "ch43_01",
+  "old": "Any area of oral tobacco and \"pan\" (black arrow). It was due to sharp ragged teeth",
+  "new": "Any area of oral"
+ },
+ {
+  "file": "ch44_01",
+  "old": "l, Mucocoele Most common",
+  "new": "1. Mucocoele Most common"
+ },
+ {
+  "file": "ch44_01",
+  "old": "**Fig. 44.6 A ranula. Note a translucent swelling under the tongue.**\n\n44•6 A ranula. Note a translucent swelling under the tongue.\n\nsalivary gland",
+  "new": "**Fig. 44.6 A ranula. Note a translucent swelling under the tongue.**\n\nsalivary gland"
+ },
+ {
+  "file": "ch44_01",
+  "old": "## II. PREMALIGNANT LESIONS DE 4.1, DE 4.2, DE 4.3",
+  "new": "## II. PREMALIGNANT LESIONS\n\nDE 4.1, DE 4.2, DE 4.3"
+ },
+ {
+  "file": "ch45_01",
+  "old": "by Sia _ lography.",
+  "new": "by sialography."
+ },
+ {
+  "file": "ch45_01",
+  "old": "discharge sulphur granules Diagnosis",
+  "new": "discharge sulphur granules. Diagnosis"
+ },
+ {
+  "file": "ch45_01",
+  "old": "erythro • mycin",
+  "new": "erythromycin"
+ },
+ {
+  "file": "ch51_01",
+  "old": "anti-genic material is brought",
+  "new": "antigenic material is brought"
+ },
+ {
+  "file": "ch51_01",
+  "old": "Invo-lution begins",
+  "new": "Involution begins"
+ },
+ {
+  "file": "ch51_01",
+  "old": "purulent material' presenting",
+  "new": "purulent material, presenting"
+ },
+ {
+  "file": "ch51_01",
+  "old": "enlarged and red'",
+  "new": "enlarged and red."
+ },
+ {
+  "file": "ch51_01",
+  "old": "Labels in the figure: 3 10; 11; 8; 7; 5; 4; 6; 9.",
+  "new": "Labels in the figure: 3; 10; 11; 8; 7; 2; 1; 5; 4; 6; 9."
+ },
+ {
+  "file": "ch51_01",
+  "old": "Labels in the figure: Maxillary artery; Descending; palatine artery; Tonsillar branches; of ascending; pharyngeal artery; Ascending; pharyngeal; Ascending; artery; palantine artery; Tonsillar artery; Facial artery; Dorsal linguae; Lingual artery; branches; External carotid; artery.",
+  "new": "Labels in the figure: Maxillary artery; Descending palatine artery; Tonsillar branches of ascending pharyngeal artery; Ascending pharyngeal artery; Ascending palantine artery; Tonsillar artery; Facial artery; Dorsal linguae branches; Lingual artery; External carotid artery."
+ },
+ {
+  "file": "ch52_02",
+  "old": "Acute and chronic infections of tonsil and adenoid, bursting of peritonsillar abscess.\n\n2. Teeth• Dental infection",
+  "new": "1. Pharynx: Acute and chronic infections of tonsil and adenoid, bursting of peritonsillar abscess.\n\n2. Teeth: Dental infection"
+ },
+ {
+  "file": "ch52_02",
+  "old": "3. Ear. Bezold abscess and petrositis.\n\nL Other spaces: Infections",
+  "new": "3. Ear: Bezold abscess and petrositis.\n\n4. Other spaces: Infections"
+ },
+ {
+  "file": "ch58_01",
+  "old": "It inflammatory condition",
+  "new": "It is an inflammatory condition"
+ },
+ {
+  "file": "ch58_01",
+  "old": "fever of 39—40°C",
+  "new": "fever of 39–40°C"
+ },
+ {
+  "file": "ch62_01",
+  "old": "O Cancer Larynx",
+  "new": "Cancer Larynx"
+ },
+ {
+  "file": "ch62_01",
+  "old": "Tumours arising from these sites are further classified\n\nT—indicates tumour and its extent, e.g. T l, T 2, T 3, etc. N—indicates regional lymph node enlargement and its size, e.g. NO, Nl, N2, etc.\n\nM—indicates distant metastasis. The absence of metastasis is Mo while the presence of metastasis is MI. Depending",
+  "new": "Tumours arising from these sites are further classified by TNM system where:\n\nT—indicates tumour and its extent, e.g. T1, T2, T3, etc.\n\nN—indicates regional lymph node enlargement and its size, e.g. N0, N1, N2, etc.\n\nM—indicates distant metastasis. The absence of metastasis is M0 while the presence of metastasis is M1. Depending"
+ },
+ {
+  "file": "ch18_01",
+  "old": "0 Acoustic Neuroma",
+  "new": "Acoustic Neuroma"
+ },
+ {
+  "file": "ch63_01",
+  "old": "## [HYPONASALITY (RHINOLALIA CLAUSA",
+  "new": "## HYPONASALITY (RHINOLALIA CLAUSA)"
+ },
+ {
+  "file": "ch63_01",
+  "old": "## HYPERNASALITY (RHINOLALIA APERTA",
+  "new": "## HYPERNASALITY (RHINOLALIA APERTA)"
+ },
+ {
+  "file": "ch63_01",
+  "old": "## PUBERPHONIA (MUTATIONAL FALSETTO",
+  "new": "## PUBERPHONIA (MUTATIONAL FALSETTO)"
+ },
+ {
+  "file": "ch68_01",
+  "old": "## GLOBUS (HYSTERICUS PHARYNGEUS",
+  "new": "## GLOBUS (HYSTERICUS PHARYNGEUS)"
+ },
+ {
+  "file": "ch73_01",
+  "old": "spinal cord' parotids",
+  "new": "spinal cord, parotids"
+ },
+ {
+  "file": "ch73_01",
+  "old": "the intensity Of",
+  "new": "the intensity of"
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "phenytoin therapy for epilepsy. (d) Growths.",
+  "new": "phenytoin therapy for epilepsy.\n\n(d) Growths."
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "growth, peri-odontitis.",
+  "new": "growth, periodontitis."
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "Macroglossia, haemangioma. lymphangioma,",
+  "new": "Macroglossia, haemangioma, lymphangioma,"
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "painful ulcer, abscess. (c) Deviation",
+  "new": "painful ulcer, abscess.\n\n(c) Deviation"
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "may be malignant. (f) Ulcers.",
+  "new": "may be malignant.\n\n(f) Ulcers."
+ },
+ {
+  "file": "ch76_02_b",
+  "old": "(i.e. tongue tie). (b) Scar.",
+  "new": "(i.e. tongue tie).\n\n(b) Scar."
+ },
+ {
+  "file": "ch87_01",
+  "old": "submucous Resection of\n\nNasal Septum (SMR\n\nCompetency covered EN 3.5",
+  "new": "Submucous Resection of Nasal Septum (SMR Operation)\n\nCompetency covered EN 3.5"
+ },
+ {
+  "file": "ch87_01",
+  "old": "Deviated nasal septum (DNS) causing symptoms of I. nasal obstruction",
+  "new": "1. Deviated nasal septum (DNS) causing symptoms of nasal obstruction"
+ },
+ {
+  "file": "ch87_01",
+  "old": "2% xylocaine and J •-50,000 adrenaline.\n\nIncision A curvilinear incision with forward convexity is made at the mucocutaneous junction on the left side of the It cuts only through the mucosa and perichondrium.\n\nOperation)",
+  "new": "2% xylocaine and 1:50,000 adrenaline.\n\n2. Incision A curvilinear incision with forward convexity is made at the mucocutaneous junction on the left side of the septum. It cuts only through the mucosa and perichondrium."
+ },
+ {
+  "file": "ch96_02",
+  "old": "Fig. *.30 CT scan showtng torejgn body in oesophagus (white ar-\n\n![FIGURE 96.29](../../images/10-operative-surgery/ch96_p518_fig96-29.jpg)\n\n**Fig. 96.29 Elongated styloid process seen bilaterally (arrows).**\n\n![FIGURE 96.31](../../images/10-operative-surgery/ch96_p518_fig96-31.jpg)\n\n**Fig. 96.31 Foreign body oesophagus. Same patient as in**\n\n![FIGURE 96.30](../../images/10-operative-surgery/ch96_p518_fig96-30.jpg)\n\n**Fig. 96.30.**",
+  "new": "![FIGURE 96.29](../../images/10-operative-surgery/ch96_p518_fig96-29.jpg)\n\n**Fig. 96.29 Elongated styloid process seen bilaterally (arrows).**\n\n![FIGURE 96.30](../../images/10-operative-surgery/ch96_p518_fig96-30.jpg)\n\n**Fig. 96.30 CT scan showing foreign body in oesophagus (white arrow).**\n\n![FIGURE 96.31](../../images/10-operative-surgery/ch96_p518_fig96-31.jpg)\n\n**Fig. 96.31 Foreign body oesophagus. Same patient as in Fig. 96.30.**"
+ },
+ {
+  "file": "ch96_02",
+  "old": "small deposits In lymph nodes.\n\n- Used to define occult primary Used postradiotherapy for recurrence, residual disease or metastasis.\n\nPET has also been used in research to study' physiologi-callY' active centre",
+  "new": "small deposits in lymph nodes.\n\n- Used to define occult primary.\n\n- Used postradiotherapy for recurrence, residual disease or metastasis.\n\n- PET has also been used in research to study physiologically active centre"
+ },
+ {
+  "file": "ch96_02",
+  "old": "preferably done after 4 months.\n\nGlucose saturated",
+  "new": "preferably done after 4 months.\n\n- Glucose saturated"
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "reduce smoking by by 2025.",
+  "new": "reduce smoking by 30% by 2025."
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "are al.so available",
+  "new": "are also available"
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "are also Inhaled, which",
+  "new": "are also inhaled, which"
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "c Cancer of other sites such as oesophagus, stomach, pancreas, colon and rectum. ovaries",
+  "new": "c. Cancer of other sites such as oesophagus, stomach, pancreas, colon and rectum, ovaries"
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "caused by tobacco carcinogens\n",
+  "new": "caused by tobacco carcinogens.\n"
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "Tobacco is a risk for eye diseases such as macular degeneration. and it may be responsible for de creased vision or blindness.",
+  "new": "f. Tobacco is a risk for eye diseases such as macular degeneration, and it may be responsible for decreased vision or blindness."
+ },
+ {
+  "file": "topic-XI2_01",
+  "old": "may cause SIDS, if she continues",
+  "new": "may cause SIDs, if she continues"
  }
 ]

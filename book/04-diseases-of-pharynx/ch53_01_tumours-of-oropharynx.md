@@ -54,7 +54,7 @@ Gross appearances of the tumour can be divided into four types:
 
 Histologically, the tumours may be:
 
-1. Squamous cell carcinoma: Shows various grades of dif- and is the most common variety.
+1. Squamous cell carcinoma: Shows various grades of differentiation (well, moderately or poorly differentiated) and is the most common variety.
 
 2. Lymphoepithelioma: A poorly differentiated variant of the above, with admixture of lymphocytes, which do not show any features of malignancy. This is often seen in tonsil, base of tongue and vallecula.
 

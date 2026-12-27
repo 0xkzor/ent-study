@@ -167,13 +167,16 @@ In early stages, surface of nasal polypi is covered by ciliated columnar epithel
 
 **Fig. 32.3 An endoscopic view of a choanal polyp on the right side.**
 
-Labels in the figure: nose.; SYMPTOMS; 1. Multiple polypi can occur at any age but are mostly.
 
 transitional and squamous type on exposure to atmospheric irritation. Submucosa shows large intercellular spaces filled with serous fluid. There is also infiltration with eosinophils and round cells.
 
 ## SITE OF ORIGIN
 
-Multiple nasal polypi always arise from the lateral wall of nose, usually from the middle meatus. Common sites are uncinate process, bulla ethmoidalis, ostia of sinuses, medial surface and edge of middle turbinate. Allergic nasal polypi almost never arise from the septum or the floor of seen in adults.
+Multiple nasal polypi always arise from the lateral wall of nose, usually from the middle meatus. Common sites are uncinate process, bulla ethmoidalis, ostia of sinuses, medial surface and edge of middle turbinate. Allergic nasal polypi almost never arise from the septum or the floor of nose.
+
+## SYMPTOMS
+
+1. Multiple polypi can occur at any age but are mostly seen in adults.
 
 **Table 32.3: Differences between antrochoanal and ethmoidal polypi**
 

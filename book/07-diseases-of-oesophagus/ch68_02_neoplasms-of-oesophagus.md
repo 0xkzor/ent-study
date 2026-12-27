@@ -26,7 +26,7 @@ Squamous cell carcinoma is the most common (93%). Adenocarcinoma (3%) is also se
 
 Spread of Carcinoma
 
-1. Direct: The lesion may fill the lumen and infiltrate the wall of oesophagus. It may also spread to the adjoining structures which are in contact with the oesophagus such as the trachea, left bronchus, aorta or pericar-dium. Involvement of the recurrent laryngeal nerves causes aspiration problems.
+1. Direct: The lesion may fill the lumen and infiltrate the wall of oesophagus. It may also spread to the adjoining structures which are in contact with the oesophagus such as the trachea, left bronchus, aorta or pericardium. Involvement of the recurrent laryngeal nerves causes aspiration problems.
 
 2. Lymphatic: Depending on the site involved, cervical, mediastinal or coeliac nodes may be involved. Cervical and thoracic lesions also spread to supraclavicular nodes. "Skip lesions" may also occur due to spread through the submucosal lymphatics.
 

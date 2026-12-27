@@ -60,7 +60,7 @@ It is a combination of a hearing aid and a masker in one device. It looks like a
 
 ## TINNITUS RETRAINING THERAPY (TRT)
 
-Jastreboff from University of Maryland described a neu-rophysiologic model for generation of tinnitus and the basis for habituation therapy. It presumes that tinnitus does not cause as much annoyance as the emotional reactions generated from the limbic and autonomic systems. His therapeutic model aims to attenuate connections between auditory, limbic and autonomic nervous systems and thus create tinnitus habituation. It occurs at two levels.
+Jastreboff from University of Maryland described a neurophysiologic model for generation of tinnitus and the basis for habituation therapy. It presumes that tinnitus does not cause as much annoyance as the emotional reactions generated from the limbic and autonomic systems. His therapeutic model aims to attenuate connections between auditory, limbic and autonomic nervous systems and thus create tinnitus habituation. It occurs at two levels.
 
 1. Habituation of reaction: It is uncoupling of brain and body from negative reactions to tinnitus.
 

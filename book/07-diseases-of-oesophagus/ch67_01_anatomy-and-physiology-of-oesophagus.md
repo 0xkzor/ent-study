@@ -18,7 +18,7 @@ It is a fibromuscular tube, about 25 cm long in an adult. It extends from the lo
 
 **Fig. 67.1 Anatomy of oesophagus and levels of normal constrictions from the upper incisors.**
 
-Labels in the figure: Pharynx; Vertebral level; Distance from incisors; Pharyngo-oesophageal junction; C6—15 cm; Trachea; T4; Arch of aorta; 25 cm; T5; Left bronchus; Oesophagus; Right crus of diaphragm; T10—40 cm; T11; Gastro-oesophageal junction.
+Labels in the figure: Pharynx; Vertebral level; Distance from incisors; Pharyngo-oesophageal junction; C6–15 cm; Trachea; T4; Arch of aorta; 25 cm; T5; Left bronchus; Oesophagus; Right crus of diaphragm; T10–40 cm; T11; Gastro-oesophageal junction.
 
 1. At pharyngo-oesophageal junction (C6)—15 cm from the upper incisors.
 
@@ -52,7 +52,7 @@ The wall of oesophagus consists of four layers. From within outwards, they are:
 
 **Fig. 67.2 Oesophagus and its sphincters.**
 
-Labels in the figure: Pharynx; Upper sphincter; (3—5 cm); Striated muscle (upper third); Mixed smooth and striated muscle; (middle third); Smooth muscle (lower third); Lower sphincter; (3—5 cm); Diaphragm.
+Labels in the figure: Pharynx; Upper sphincter; (3–5 cm); Striated muscle (upper third); Mixed smooth and striated muscle; (middle third); Smooth muscle (lower third); Lower sphincter; (3–5 cm); Diaphragm.
 
 [p. 398]
 
@@ -66,9 +66,9 @@ The cervical, thoracic and abdominal parts drain respectively into deep cervical
 
 ## APPLIED PHYSIOLOGY
 
-Manometric studies have shown two high pressure zones in oesophagus and they form the physiological sphincters. The upper oesophageal sphincter starts at the upper border of oesophagus and is about 3—5 cm in length and functions during the act of swallowing.
+Manometric studies have shown two high pressure zones in oesophagus and they form the physiological sphincters. The upper oesophageal sphincter starts at the upper border of oesophagus and is about 3–5 cm in length and functions during the act of swallowing.
 
-The lower oesophageal sphincter is situated at lower portion of oesophagus. It is also 3—5 cm in length and functions to prevent oesophageal reflux.
+The lower oesophageal sphincter is situated at lower portion of oesophagus. It is also 3–5 cm in length and functions to prevent oesophageal reflux.
 
 Middle portion of oesophagus shows active peristalsis. The waves are weaker in the upper part, becoming gradually stronger towards the lower portion.
 

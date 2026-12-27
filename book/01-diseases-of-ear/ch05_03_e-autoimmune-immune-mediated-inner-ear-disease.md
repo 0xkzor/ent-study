@@ -43,7 +43,7 @@ colitis, systemic lupus, rheumatoid arthritis or multiple
 
 Prednisolone 1 mg/kg/day up to a total of 60 mg/day (for adults) for 4 weeks. Sometimes response is late. If no response is seen in 4 weeks, steroid is tapered off in 12 days. Responders continue till a plateau is reached and then continue on maintenance dose of 10-20 mg every other day for about 6 months. Side effects and risks of long-term steroid therapy should be kept in mind.
 
-Those who cannot take steroids can be given methotrexate 15 mg/week for 6-8 weeks and if the patient responds, continue it for 6 months. If no response is They obtained for 6—8 weeks trial, drug is discontinued.
+Those who cannot take steroids can be given methotrexate 15 mg/week for 6-8 weeks and if the patient responds, continue it for 6 months. If no response is They obtained for 6–8 weeks trial, drug is discontinued.
 
 Alternative to methotrexate is cyclophosphamide but it is more toxic.
 
@@ -63,7 +63,7 @@ Most often the cause of sudden deafness remains obscure, in which case it is cal
 
 3. Vascular: Haemorrhage (leukaemia), embolism or thrombosis of labyrinthine or cochlear artery or their vasospasm. They may be associated with diabetes, hypertension, polycythaemia, macroglobinaemia or sickle cell trait.
 
-4. Ear (otologic): Méniére's disease, Cogan syndrome, large vestibular aqueduct.
+4. Ear (otologic): Ménière's disease, Cogan syndrome, large vestibular aqueduct.
 
 5. Toxic: Ototoxic drugs, insecticides.
 
@@ -79,7 +79,7 @@ As far as possible, the aetiology of sudden hearing loss should be discovered by
 
 1. Bed rest.
 
-2. Steroid therapy: Prednisolone 40—60 mg in a single morning dose for 1 week and then tailed off in a period of 3 weeks. Steroids are anti-inflammatory and relieve oedema. have been found useful in idiopathic sudden hearing loss of moderate degree.
+2. Steroid therapy: Prednisolone 40–60 mg in a single morning dose for 1 week and then tailed off in a period of 3 weeks. Steroids are anti-inflammatory and relieve oedema. have been found useful in idiopathic sudden hearing loss of moderate degree.
 
 3. Inhalation of carbogen (5% CO2 + 95% O2): It increases cochlear blood flow and improves oxygenation.
 
@@ -89,7 +89,7 @@ As far as possible, the aetiology of sudden hearing loss should be discovered by
 
 6. Hyperbaric oxygen therapy: Available only in selected centres, hyperbaric oxygen raises concentration of oxygen in labyrinthine fluids and improves cochlear function (see p. 418).
 
-7. Low-salt diet and a diuretic: It is empirical and has same benefit as in cases of Méniére's disease.
+7. Low-salt diet and a diuretic: It is empirical and has same benefit as in cases of Ménière's disease.
 
 8. Intratympanic steroids therapy: It raises the local concentration of steroids in cochlear fluids, thus avoiding side effects of systemic therapy.
 
@@ -176,9 +176,9 @@ Now bring the tuning fork on the side of feigned deafness to within 8 cm, keepin
 
 This same test can be performed with a two-channel audiometer using pure tone or speech signals.
 
-6. Acoustic Reflex Threshold Normally, stapedial reflex is elicited at 70—100 dB sensation level. If patient claims total deafness but the reflex can be elicited, it indicates NOHL.
+6. Acoustic Reflex Threshold Normally, stapedial reflex is elicited at 70–100 dB sensation level. If patient claims total deafness but the reflex can be elicited, it indicates NOHL.
 
-7. Electric Response Audiometry It is very useful in NOHL and can establish hearing acuity of the person to within 5—10 dB of actual thresholds.
+7. Electric Response Audiometry It is very useful in NOHL and can establish hearing acuity of the person to within 5–10 dB of actual thresholds.
 
 ## SOCIAL AND LEGAL ASPECTS OF HEARING LOSS
 
@@ -188,7 +188,7 @@ Hearing loss is impairment of hearing and its severity may vary from mild to sev
 
 DEGREE OF HEARING Loss (WHO CLASSIFICATION)
 
-WHO (1980) recommended the following classification on the basis of pure tone audiogram taking the average of the thresholds of hearing for frequencies of 500, 1000 and 2000 Hz with reference to ISO: R. 389—1970 (International Calibration of Audiometers).
+WHO (1980) recommended the following classification on the basis of pure tone audiogram taking the average of the thresholds of hearing for frequencies of 500, 1000 and 2000 Hz with reference to ISO: R. 389–1970 (International Calibration of Audiometers).
 
 Degree of Hearing Loss (Fig. 5.8)
 
@@ -212,7 +212,7 @@ When a disease process strikes an organ or a system it causes an impairment eith
 
 **Fig. 5.8 Classification of hearing loss. Ninety-five per cent of population has thresholds between —10 to +10 dB HL**
 
-Labels in the figure: Frequency (in Hz); 125 250 500 1000 2500 4000 8000; 750 1500 3000 6000; -10; 10; 20; 30; 40; S 50; 60; c 70; 80; 90; 100; 110; 120; 130; Minimal loss (15—25 dB) Mild loss (26—40 dB); Moderate loss (41—55 dB) Moderately severe loss; (56-70 dB); Severe loss (71—91 dB) Profound loss (>91 dB).
+Labels in the figure: Frequency (in Hz); 125 250 500 1000 2500 4000 8000; 750 1500 3000 6000; -10; 10; 20; 30; 40; S 50; 60; c 70; 80; 90; 100; 110; 120; 130; Minimal loss (15–25 dB) Mild loss (26–40 dB); Moderate loss (41–55 dB) Moderately severe loss; (56-70 dB); Severe loss (71–91 dB) Profound loss (>91 dB).
 
 [p. 45]
 

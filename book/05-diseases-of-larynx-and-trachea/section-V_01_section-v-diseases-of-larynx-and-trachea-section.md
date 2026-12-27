@@ -4,50 +4,19 @@
 
 [p. 329]
 
-## SECTION
+## SECTION V
 
-## DISEASES OF LARYNX
+## DISEASES OF LARYNX AND TRACHEA
 
 ## SECTION OUTLINE
 
-61
-
-Anatomy and Physiology
-
-56 of Larynx 352 of Larynx 331
-
-Cancer Larynx 358
-
-62
-
-Laryngotracheal Trauma 336
-
-57
-
-63
-
-Acute and Chronic Inflammations 58 of Larynx 338
-
-64
-
-Congenital Lesions of Larynx and
-
-59
-
-Stridor 344
-
-65
-
-Laryngeal Paralysis 347
-
-60
-
-## AND TRACHEA
-
-Benign Tumours and Lesions
-
-Voice and Speech Disorders 366
-
-Tracheostomy and Other Procedures for Airway Management 369
-
-Foreign Bodies of Air Passages 375
+- 56 Anatomy and Physiology of Larynx — page 331
+- 57 Laryngotracheal Trauma — page 336
+- 58 Acute and Chronic Inflammations of Larynx — page 338
+- 59 Congenital Lesions of Larynx and Stridor — page 344
+- 60 Laryngeal Paralysis — page 347
+- 61 Benign Tumours and Lesions of Larynx — page 352
+- 62 Cancer Larynx — page 358
+- 63 Voice and Speech Disorders — page 366
+- 64 Tracheostomy and Other Procedures for Airway Management — page 369
+- 65 Foreign Bodies of Air Passages — page 375

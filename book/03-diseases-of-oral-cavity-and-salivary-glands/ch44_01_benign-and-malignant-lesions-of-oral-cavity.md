@@ -35,7 +35,7 @@ The tumours of oral cavity can be classified as follows:
 
 3. Haemangioma Mucosal haemangiomas can occur in the oral cavity or oropharynx (Figs 44.2 and 44.3). They are mostly seen in children. Three types of haemangiomas are known: capillary, cavernous and mixed. When haemangiomas are present at birth or in young children, they should be observed for some period as spontaneous regression can occur.
 
-In patients of 40—50 years, haemangioma-like dilated veins (phlebostasis) may occur on the oral or lingual mucosa.
+In patients of 40–50 years, haemangioma-like dilated veins (phlebostasis) may occur on the oral or lingual mucosa.
 
 An infected haemangioma may be difficult to differentiate from a pyogenic granuloma. Haemangiomas that are large and persistent or those which continue to grow are problematic. Use of cryosurgery or laser is not possible in large diffuse lesions. Sclerotherapy has also not been found effective. However, microembolization alone or as a preoperative adjunct to surgery has been found very useful.
 
@@ -85,7 +85,7 @@ need to be differentiated from haemangiopericytoma. Immunohistochemistry helps t
 
 ## CYSTIC LESIONS
 
-l, Mucocoele Most common site is the lower lip (Fig. 44.5). It is a retention cyst of minor salivary glands of the lip. The lesion appears as a soft and cystic mass of bluish colour. Treatment is surgical excision.
+1. Mucocoele Most common site is the lower lip (Fig. 44.5). It is a retention cyst of minor salivary glands of the lip. The lesion appears as a soft and cystic mass of bluish colour. Treatment is surgical excision.
 
 2. Ranula (Fig. 44.6) It is a cystic translucent lesion seen in the floor of mouth on one side of the frenulum and pushing the tongue up. It arises from the sublingual
 
@@ -93,15 +93,15 @@ l, Mucocoele Most common site is the lower lip (Fig. 44.5). It is a retention cy
 
 **Fig. 44.6 A ranula. Note a translucent swelling under the tongue.**
 
-44•6 A ranula. Note a translucent swelling under the tongue.
-
-salivary gland due to obstruction of its ducts. Some ranu-lae extend into the neck (plunging type).
+salivary gland due to obstruction of its ducts. Some ranulae extend into the neck (plunging type).
 
 Treatment is complete surgical excision if small, or marsupialization, if large. Often it is not possible to excise the ranula completely because of its thin wall or ramifications in various tissue planes.
 
 Dermoid. A sublingual dermoid is median or lateral, situated above the mylohyoid. It shines through the mucosa as a white mass in contrast to the translucent nature of the ranula. A submental dermoid develops below the mylohyoid and presents as a submental swelling behind the chin.
 
-## II. PREMALIGNANT LESIONS DE 4.1, DE 4.2, DE 4.3
+## II. PREMALIGNANT LESIONS
+
+DE 4.1, DE 4.2, DE 4.3
 
 1. Leukoplakia (Fig. 44.7): WHO defined leukoplakia as a clinical white patch that cannot be characterized clinically or pathologically as any other disease. It is a clinical definition and does not take pathology into consideration. Other white lesions of oral mucosa, i.e. lichen planus, discoid lupus erythematosus, white spongy nevus and candidiasis are excluded.
 
@@ -203,7 +203,7 @@ Sites of Cancer in the Lip and Oral Cavity*
 
 Clinical presentation and treatment of cancer of the oral cavity at different sites are described below:
 
-1. Carcinoma Lip (Fig. 44.10) Mostly, it is squamous cell carcinoma, often seen in males in the age group of 40—70 years. Lower lip is more often involved. Site of predilection is between the midline and commissure of the lip. Lesion is of exophytic or ulcerative type. Lymph node metastases develop late. Submental and submandibular nodes are the first to be involved; other deep cervical nodes may also get involved later.
+1. Carcinoma Lip (Fig. 44.10) Mostly, it is squamous cell carcinoma, often seen in males in the age group of 40–70 years. Lower lip is more often involved. Site of predilection is between the midline and commissure of the lip. Lesion is of exophytic or ulcerative type. Lymph node metastases develop late. Submental and submandibular nodes are the first to be involved; other deep cervical nodes may also get involved later.
 
 Treatment is surgical excision with adequate safety margin of healthy tissue and plastic repair of the defect. Lymph node metastases require block dissection.
 

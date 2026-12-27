@@ -203,7 +203,7 @@ For passage of instruments or rigid endoscope
 
 2 3 4 c
 
-Smallest flexible fibreoptic bronchoscope is 2 mm diameter. It can be easily passed through endotracheal tube of 3—3.5 mm inner diameter.
+Smallest flexible fibreoptic bronchoscope is 2 mm diameter. It can be easily passed through endotracheal tube of 3–3.5 mm inner diameter.
 
 Ventilation bronchoscope. Various sizes are available for infants, children and adults.
 

@@ -24,7 +24,7 @@ They are divided into:
 
 (d) Two weeks or more of lost school or work in 1 year.
 
-2. Peritonsillar abscess: In children, tonsillectomy is done 4—6 weeks after abscess has been treated. In adults, second attack of peritonsillar abscess forms the absolute indication.
+2. Peritonsillar abscess: In children, tonsillectomy is done 4–6 weeks after abscess has been treated. In adults, second attack of peritonsillar abscess forms the absolute indication.
 
 3. Tonsillitis which causes febrile seizures.
 
@@ -117,6 +117,10 @@ extended along the upper pole to mucous membrane between the tonsil and posterio
 16
 
 **Fig. 94.3 Tonsillectomy position. Note Draffin's bipods holding Boyle—Davis mouth gag.**
+
+*(no picture cut out for this figure: see the page picture [pages/p504.jpg](../../pages/p504.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p504.jpg](../../pages/p504.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p504.jpg](../../pages/p504.jpg))*
 

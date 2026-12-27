@@ -14,7 +14,7 @@ Palliative Chemotherapy Cytotoxic drugs, singly or in combination, are used to t
 
 - When used before surgery or radiation, it is called induction or anterior chemotherapy. It helps to reduce tumour burden and micrometastases that can occur at the time of surgery or in the period before radiation.
 
-When used simultaneously with radiotherapy, it acts as a radiosensitizer to cells which are otherwise radiore-sistant.
+When used simultaneously with radiotherapy, it acts as a radiosensitizer to cells which are otherwise radioresistant.
 
 When used after surgery or radiation, it is called posterior chemotherapy and is aimed to cure micrometastases.
 
@@ -32,25 +32,24 @@ The patient who is a candidate for cancer chemotherapy should be worked up in th
 
 1. History and clinical examination (exclude kidney, heart and lung disease)
 
-2. Biopsy of lesion Haematological tests 3.
+2. Biopsy of lesion
 
-As a baseline, as many
-
+3. Haematological tests (as a baseline, as many of the drugs are myelosuppressive)
 - Haemoglobin
-
-- Total and differential count of the drugs are myelosuppressive Platelet count
+- Total and differential count
+- Platelet count
 
 4. Urine exam
 
-5. Biochemistry
-
-- Blood urea nitrogen Methotrexate and cisplatin are nephrotoxic Creatinine
-
+5. Biochemistry (methotrexate and cisplatin are nephrotoxic)
+- Blood urea nitrogen
+- Creatinine
 - Liver function tests
 
 6. Imaging techniques
 
-- X-ray chest (Bleomycin causes interstitial pulmonary fibrosis) or CT lung PET-CT for distant metastases
+- X-ray chest (Bleomycin causes interstitial pulmonary fibrosis) or CT lung
+- PET-CT for distant metastases
 
 7. Pulmonary function tests (for Bleomycin)
 
@@ -58,11 +57,12 @@ As a baseline, as many
 
 9. Audiogram (Cisplatin causes high-frequency hearing loss)
 
-10. Nutritional status of the patient CT scan of primary groups
+10. Nutritional status of the patient
+- CT scan of primary groups
 
 ## TOXICITY OF ANTICANCER DRUGS
 
-Most of the drugs act on rapidly dividing cells and therefore include also normal cells as those of hair follicles, gastrointestinal mucosa and bone marrow causing alopecia, stomatitis, thrombocytopenia. Some drugs have selective action on kid- tin), heart (Adriamycin) and bladder (cyclophosphamide).
+Most of the drugs act on rapidly dividing cells and therefore include also normal cells as those of hair follicles, gastrointestinal mucosa and bone marrow causing alopecia, stomatitis, nausea, vomiting, diarrhoea, anaemia, leukopenia and thrombocytopenia. Some drugs have selective action on kidney (methotrexate, cisplatin), nerves (vincristine and cisplatin), heart (Adriamycin) and bladder (cyclophosphamide).
 
 [p. 434]
 

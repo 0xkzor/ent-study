@@ -224,7 +224,7 @@ It can be examined by asking the patient to open the mouth and by retracting the
 
 (a) Change in colour.
 
-(b) Change in surface appearance, e.g. ulceration, vesicles or bullae (pemphigus), white stria (lichen planus), blanched appearance with submucosal scars (submucous fibrosis), leukoplakia, erythroplakia, pigmenta-lion, atrophic change in mucosa, swelling or growth. Opening of parotid duct is seen opposite the upper second molar tooth. It may be red and swollen with secretions flowing through it on massage of parotid gland (viral or suppurative parotitis).
+(b) Change in surface appearance, e.g. ulceration, vesicles or bullae (pemphigus), white stria (lichen planus), blanched appearance with submucosal scars (submucous fibrosis), leukoplakia, erythroplakia, pigmentation, atrophic change in mucosa, swelling or growth. Opening of parotid duct is seen opposite the upper second molar tooth. It may be red and swollen with secretions flowing through it on massage of parotid gland (viral or suppurative parotitis).
 
 3. Gums and Teeth
 
@@ -234,9 +234,11 @@ Examine the gums and teeth in both the upper and lower jaws. Outer surface of gu
 
 (b) Ulcerated gums covered with a membrane. Viral ulcers or Vincent infections.
 
-(c) Hyperplasia. Pregnancy or phenytoin therapy for epilepsy. (d) Growths. Benign or malignant neoplasms.
+(c) Hyperplasia. Pregnancy or phenytoin therapy for epilepsy.
 
-(e) Loose teeth. Maxillary or mandibular growth, peri-odontitis.
+(d) Growths. Benign or malignant neoplasms.
+
+(e) Loose teeth. Maxillary or mandibular growth, periodontitis.
 
 (f) Carious infected tooth or teeth. Cause of maxillary sinusitis if upper, and Ludwig's angina, if lower.
 
@@ -262,13 +264,17 @@ Look for:
 
 Only oral tongue (anterior two-thirds) is included in the oral cavity. First, examine the tongue in its natural position and then ask the patient to protrude it, move it to the right and left and then up. Examine the tip. dorsum, lateral borders and undersurface.
 
-(a) Large size. Macroglossia, haemangioma. lymphangioma, cretinism, oedema or abscess.
+(a) Large size. Macroglossia, haemangioma, lymphangioma, cretinism, oedema or abscess.
 
-(b) Inability to protrude. Congenital ankyloglossia, cancer tongue or floor of mouth, painful ulcer, abscess. (c) Deviation on protrusion. Paralysis CN XII on the side of deviation.
+(b) Inability to protrude. Congenital ankyloglossia, cancer tongue or floor of mouth, painful ulcer, abscess.
+
+(c) Deviation on protrusion. Paralysis CN XII on the side of deviation.
 
 (d) Bald tongue. Iron-deficiency anaemia, median rhomboid glossitis (single patch in midline on the dorsum), geographical tongue.
 
-(e) Fissures. Congenital (Melkersson's syndrome), syphilitic. A single nonhealing fissure may be malignant. (f) Ulcers. Aphthous traumatic (jagged tooth or denture), malignant, syphilitic or tubercular.
+(e) Fissures. Congenital (Melkersson's syndrome), syphilitic. A single nonhealing fissure may be malignant.
+
+(f) Ulcers. Aphthous traumatic (jagged tooth or denture), malignant, syphilitic or tubercular.
 
 (g) White thick patch or plaque. Leukoplakia.
 
@@ -280,7 +286,9 @@ Examine anterior part which lies under the tongue and two lateral gutters. Later
 
 Opening of the submandibular duct is seen as a raised papilla on either side of the frenulum.
 
-(a) Short frenulum. Congenital ankyloglossia (i.e. tongue tie). (b) Scar. Trauma or corrosive burn.
+(a) Short frenulum. Congenital ankyloglossia (i.e. tongue tie).
+
+(b) Scar. Trauma or corrosive burn.
 
 (c) Ulcer. Trauma, erosion of submandibular duct stone, aphthous ulcer, malignancy.
 
@@ -303,6 +311,10 @@ Oropharynx lies opposite the oral cavity. It starts at the level of anterior pil
 A.
 
 **Fig. 76.13 Palpation of the oral cavity.** *(added: the figure number is not readable in the scan; 76.13 is the figure the text points to here)*
+
+*(no picture cut out for this figure: see the page picture [pages/p453.jpg](../../pages/p453.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p453.jpg](../../pages/p453.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p453.jpg](../../pages/p453.jpg))*
 

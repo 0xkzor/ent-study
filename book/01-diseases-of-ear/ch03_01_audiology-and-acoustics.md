@@ -54,7 +54,7 @@ It is the subjective sensation produced by intensity. More the intensity of soun
 
 ### Decibel (dB)
 
-It is 1110th of a bel and is named after Alexander Graham Bell, the inventor of telephone. It is not an absolute figure but represents a logarithmic ratio between two sounds, namely the sound being described and the reference sound. Sound can be measured as power, i.e. watts/cm2 or as pressure, i.e. dynes/cm2. In audiology, sound is measured as sound pressure level (SPL). It is compared with the reference sound which has an SPL of 0.0002 dynes/cm2 or 20 µPa (micropascals), which roughly corresponds to the threshold of hearing in normal subjects at 1000 Hz. Decibel notation was introduced in audiology to avoid dealing with large figures of sound pressure level (0.0002 dynes/cm2 at normal threshold of hearing to 200 dynes/cm2 which causes pain in the ear; the latter is 1,000,000 times the former). Formula for decibel:
+It is 1/10th of a bel and is named after Alexander Graham Bell, the inventor of telephone. It is not an absolute figure but represents a logarithmic ratio between two sounds, namely the sound being described and the reference sound. Sound can be measured as power, i.e. watts/cm2 or as pressure, i.e. dynes/cm2. In audiology, sound is measured as sound pressure level (SPL). It is compared with the reference sound which has an SPL of 0.0002 dynes/cm2 or 20 µPa (micropascals), which roughly corresponds to the threshold of hearing in normal subjects at 1000 Hz. Decibel notation was introduced in audiology to avoid dealing with large figures of sound pressure level (0.0002 dynes/cm2 at normal threshold of hearing to 200 dynes/cm2 which causes pain in the ear; the latter is 1,000,000 times the former). Formula for decibel:
 
 Power of Sl Sound in dB = IO log Power of So sound being described reference sound (SPL of Sl)2 or 10 log (SPL of so)2 (because power of sound is proportional to square of SPL)
 
@@ -72,7 +72,7 @@ a. White noise: It contains all frequencies in audible spectrum and is comparabl
 
 b. Narrow-band noise: It is white noise with certain frequencies, above and below the given noise, filtered out. Thus, it has a frequency range smaller than the broad-band white noise. It is used to mask the test frequency in pure tone audiometry.
 
-c. Speech noise: It is a noise having frequencies in the speech range (300—3000 Hz). All other frequencies are filtered out.
+c. Speech noise: It is a noise having frequencies in the speech range (300–3000 Hz). All other frequencies are filtered out.
 
 ### Masking
 
@@ -84,7 +84,7 @@ The SPL of a sound in decibels is 20 times the logarithm to the base 10, of the 
 
 Frequency Range in Normal Hearing
 
-A normal person can hear frequencies of 20—20,000 Hz but in routine audiometric testing only 125—8000 Hz is evaluated.
+A normal person can hear frequencies of 20–20,000 Hz but in routine audiometric testing only 125–8000 Hz is evaluated.
 
 ### Speech Frequencies
 
@@ -102,9 +102,7 @@ It is the sound pressure level produced by an audiometer at a specific frequency
 
 ### Sensation Level (SL)
 
-It refers to the level of sound above the threshold of hear- If someone is tested at ing for an individual.
-
-40 dB SL, it means he was tested at 40 dB above his threshold. For a normal person, this would be a sound of 0 + 40, i.e. 40 dB HL, but for one with a hearing loss of say 30 dB, it would be 30 + 40, i.e. 70 dB HL. In other words, sensation level refers to the sound which will produce the same sensation, as in normally hearing person. In speech audiometry, discrimination scores are tested at 30—40 dB SL. Stapedial reflex is elicited with a sound of 70-100 dB SL.
+It refers to the level of sound above the threshold of hearing for an individual. If someone is tested at 40 dB SL, it means he was tested at 40 dB above his threshold. For a normal person, this would be a sound of 0 + 40, i.e. 40 dB HL, but for one with a hearing loss of say 30 dB, it would be 30 + 40, i.e. 70 dB HL. In other words, sensation level refers to the sound which will produce the same sensation, as in normally hearing person. In speech audiometry, discrimination scores are tested at 30–40 dB SL. Stapedial reflex is elicited with a sound of 70-100 dB SL.
 
 Most Comfortable Level (MCL)
 
@@ -112,7 +110,7 @@ It is the intensity level of sound that is most comfortable for the person.
 
 ### Loudness Discomfort Level
 
-It is the level of sound which produces discomfort in the ear. Usually, it is 90—105 dB SL. It is important to find the loudness discomfort level of a person when prescribing a hearing aid.
+It is the level of sound which produces discomfort in the ear. Usually, it is 90–105 dB SL. It is important to find the loudness discomfort level of a person when prescribing a hearing aid.
 
 ### Dynamic Range
 

@@ -36,7 +36,7 @@ Brain abscess develops through four stages.
 
 ### Clinical Features
 
-Brain abscess is often associated with other complica-dons, such as extradural abscess, perisinus abscess, meningitis, sinus thrombosis and labyrinthitis, and thus the clinical picture may be overlapping.
+Brain abscess is often associated with other complications, such as extradural abscess, perisinus abscess, meningitis, sinus thrombosis and labyrinthitis, and thus the clinical picture may be overlapping.
 
 Clinical features can be divided into:
 
@@ -88,7 +88,7 @@ Labels in the figure: and generally to the side of lesion.; 13; SIQ; 15; 2; 140;
 
 (v) Past-pointing and intention tremor can be elicited by finger nose test.
 
-(vi) Dysdiadochokinesia: Rapid pronation and supi-nation of the forearm shows slow and irregular movements on the affected side.
+(vi) Dysdiadochokinesia: Rapid pronation and supination of the forearm shows slow and irregular movements on the affected side.
 
 ### Investigations
 

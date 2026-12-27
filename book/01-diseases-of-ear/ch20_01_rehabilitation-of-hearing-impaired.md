@@ -52,8 +52,6 @@ Indications for Hearing Aid Any individual who has a hearing problem that cannot
 
 [p. 142]
 
-## I ION I — DISEASES OF EAR
-
 ![FIGURE 20.1](../../images/01-diseases-of-ear/ch20_p142_fig20-1.jpg)
 
 **Fig. 20.1 Various types of hearing aids. (A) Body-worn, (B) behind-the-ear type, (C) spectacle type and (D) in-the-ear type. Animation IO: Hearing aids. Available online at wwumedenact.com)**
@@ -96,7 +94,7 @@ BAHAs use a surgically implanted abutment to transmit sound by direct conduction
 
 **Fig. 20.2 Appearances when sound processor is attached to abutment.**
 
-BAHA has three components: (i) Titanium fixture, (ii) titanium abutment and (iii) sound processor (Fig. 20.3). The titanium fixture is surgically embedded in the skull bone with abutment exposed outside the skin. The titanium fixture bonds with the surrounding tissue in a process called osseointegration. The sound processor is attached to the abutment once osseointegration is complete which usually takes 2—6 months after implantation. The BAHA device transmits vibrations to the external abutment which further vibrates the skull and cochleae. Candidacy Profile BAHAs can be used in:
+BAHA has three components: (i) Titanium fixture, (ii) titanium abutment and (iii) sound processor (Fig. 20.3). The titanium fixture is surgically embedded in the skull bone with abutment exposed outside the skin. The titanium fixture bonds with the surrounding tissue in a process called osseointegration. The sound processor is attached to the abutment once osseointegration is complete which usually takes 2–6 months after implantation. The BAHA device transmits vibrations to the external abutment which further vibrates the skull and cochleae. Candidacy Profile BAHAs can be used in:
 
 1. People who have chronic inflammation or infection of the ear canal and cannot wear standard "in the ear" air-conduction hearing aids.
 
@@ -161,7 +159,7 @@ Often, patients who are interested in seeking direct drive middle ear hearing de
 
 Procedure The internal device is surgically implanted. The procedure is conducted under general anaesthesia. The receiver of the implant is positioned under the skin over the mastoid bone via a standard cortical mastoidectomy and posterior tympanotomy approach; the ossicular chain is visualized and the FM T is attached to the long process of the incus. The middle ear structures are not modified. Therefore, there is no significant impact on the residual hearing of the patient.
 
-Six to eight weeks after the procedure, the patient is fitted with the external audio processor that attaches mag-netically to the back of the ear. The processor is then programmed.
+Six to eight weeks after the procedure, the patient is fitted with the external audio processor that attaches magnetically to the back of the ear. The processor is then programmed.
 
 Advantages A direct drive system provides mechanical energy directly to the ossicles, bypassing the ear canal and the tympanic membrane. This eliminates many of the
 
@@ -193,15 +191,17 @@ Vibrating Ossicular Prosthesis: https://meders.com.tr/
 
 ![FIGURE 20.6](../../images/01-diseases-of-ear/ch20_p145_fig20-6.jpg)
 
-**Fig. 20.6 MED-EL cochlear implants. (A) MED-EL C-401. (B) Sonata model with ear level speech processor. (Source: MED-EL Corp., Innsbruck, Austria.) inherent issues of conventional hearing aids such as occlusion, feedback, discomfort and wax-related problems. One major advantage of direct drive devices is the ability to provide improved sound quality to the hearing-impaired subjects particularly in noisy environments.**
+**Fig. 20.6 MED-EL cochlear implants. (A) MED-EL C-401. (B) Sonata model with ear level speech processor. (Source: MED-EL Corp., Innsbruck, Austria.)**
+
+inherent issues of conventional hearing aids such as occlusion, feedback, discomfort and wax-related problems. One major advantage of direct drive devices is the ability to provide improved sound quality to the hearing-impaired subjects particularly in noisy environments.
 
 ## B. IMPLANTS
 
 ### Cochlear Implants
 
-A cochlear implant is an electronic device that can provide useful hearing and improved communication abili-ties for persons who have severe to profound sensorineural hearing loss and who cannot benefit from hearing aids.
+A cochlear implant is an electronic device that can provide useful hearing and improved communication abilities for persons who have severe to profound sensorineural hearing loss and who cannot benefit from hearing aids.
 
-A cochlear implant works by producing meaningful electrical stimulation of the auditory nerve where degeneration of the hair cells in the cochlea has progressed to a point such that amplification provided by hearing aids is no longer effective. Various cochlear implants are shown
+A cochlear implant works by producing meaningful electrical stimulation of the auditory nerve where degeneration of the hair cells in the cochlea has progressed to a point such that amplification provided by hearing aids is no longer effective. Various cochlear implants are shown in Figs 20.6–20.8.
 
 ![FIGURE 20.7](../../images/01-diseases-of-ear/ch20_p145_fig20-7.jpg)
 
@@ -209,25 +209,22 @@ A cochlear implant works by producing meaningful electrical stimulation of the a
 
 ![FIGURE 20.8](../../images/01-diseases-of-ear/ch20_p145_fig20-8.jpg)
 
-**Fig. 20.8 Advanced bionics cochlear implant system. (Source: Advanced Bionics Corp., Sylmar, CA.) Components and Functioning of a Cochlear Implant (Fig. 20.9) A cochlear implant has an external and internal component. 1. External component It consists of an external speech processor and a transmitter. The speech processor may be body worn or behind the ear type; the latter being**
+**Fig. 20.8 Advanced bionics cochlear implant system. (Source: Advanced Bionics Corp., Sylmar, CA.)**
 
-preferred.
+**Components and Functioning of a Cochlear Implant** (Fig. 20.9) A cochlear implant has an external and internal component.
 
-1. External speech processor captures sound and converts it to digital signals
-
-2. Processor sends digital signals to internal implant
-
-3. Internal implant turns signals into electrical energy, sending it to an array inside the cochlea
-
-4. Electrodes stimulate hearing nerve, bypassing damaged hair cells, and the brain perceives signals; you hear sound
-
-### Array of electrodes
+1. **External component** It consists of an external speech processor and a transmitter. The speech processor may be body worn or behind the ear type; the latter being preferred.
 
 ![FIGURE 20.9](../../images/01-diseases-of-ear/ch20_p145_fig20-9.jpg)
 
 **Fig. 20.9 Principle of cochlear implant.**
 
-Labels in the figure: in Figs 20.6-20.8.; Speech processor; Receiver/stimulator; and transmitter; To brain.
+Labels in the figure: Speech processor and transmitter; Receiver/stimulator; To brain; Array of electrodes.
+
+1. External speech processor captures sound and converts it to digital signals
+2. Processor sends digital signals to internal implant
+3. Internal implant turns signals into electrical energy, sending it to an array inside the cochlea
+4. Electrodes stimulate hearing nerve, bypassing damaged hair cells, and the brain perceives signals; you hear sound
 
 [p. 146]
 
@@ -297,7 +294,7 @@ Surgery The principle of cochlear implant surgery is to place the electrode arra
 
 Surgery is carried out under general anaesthesia and is similar to mastoid surgery. Once the patient is positioned, prepped and draped, the position of the device is marked and the incision planned. Flaps are elevated carefully so as not to disrupt the blood supply. Usually, a two-layered approach is chosen using a flap of skin and subcutaneous tissue, followed by a second layer of musculoperiosteal flap. A pocket is created under the second flap and a well or recess is drilled in the bone to house the receiver/ stimulator.
 
-There are broadly two surgical techniques to approach the cochlea for implantation: (i) The facial recess approach where a simple cortical mastoidectomy is done first and the short process of the incus and the lateral semicircular canal are identified. The facial recess is opened by performing a posterior tympanotomy. The stapes, promontory and round window niche are identified. Cochleostomy is then performed anteroinferior to the round window membrane to a diameter of 1.0—1.6 mm depending on the electrode to be used. (ii) The pericanal techniques where a tympanomeatal flap is elevated to perform a cochleostomy either by endaural or postaural approach. In the pericanal techniques a bony tunnel is drilled along the external canal towards the middle ear. The examples of pericanal techniques include the Veria and suprameatal recess approach.
+There are broadly two surgical techniques to approach the cochlea for implantation: (i) The facial recess approach where a simple cortical mastoidectomy is done first and the short process of the incus and the lateral semicircular canal are identified. The facial recess is opened by performing a posterior tympanotomy. The stapes, promontory and round window niche are identified. Cochleostomy is then performed anteroinferior to the round window membrane to a diameter of 1.0–1.6 mm depending on the electrode to be used. (ii) The pericanal techniques where a tympanomeatal flap is elevated to perform a cochleostomy either by endaural or postaural approach. In the pericanal techniques a bony tunnel is drilled along the external canal towards the middle ear. The examples of pericanal techniques include the Veria and suprameatal recess approach.
 
 device is placed in the "well" created and is secured with ties. The electrode array is gently and gradually inserted through the cochleostomy till complete insertion has been achieved. Electrophysiological testing is carried out to check that the electrode impedances and telemetry responses are satisfactory.
 

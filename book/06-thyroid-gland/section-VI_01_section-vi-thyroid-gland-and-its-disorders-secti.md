@@ -4,14 +4,10 @@
 
 [p. 379]
 
-## SECTION
+## SECTION VI
 
-## THYROID GLAND
-
-## AND ITS DISORDERS
+## THYROID GLAND AND ITS DISORDERS
 
 ## SECTION OUTLINE
 
-66 Thyroid Gland and Its
-
-Disorders 381
+- 66 Thyroid Gland and Its Disorders — page 381

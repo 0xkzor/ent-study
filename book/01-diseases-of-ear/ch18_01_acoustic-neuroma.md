@@ -4,7 +4,7 @@
 
 [p. 132]
 
-0 Acoustic Neuroma
+Acoustic Neuroma
 
 Acoustic neuroma is also known as vestibular schwannoma, neurilemmoma or eighth nerve tumour.
 
@@ -28,7 +28,7 @@ Intracanalicular (when it is confined to internal auditory canal)
 
 - Small size (up to 1.5 cm)
 
-Medium size (1.5—4 cm)
+Medium size (1.5–4 cm)
 
 - Large size (over 4 cm)
 
@@ -44,7 +44,7 @@ Vestibular symptoms are imbalance or unsteadiness in walking. True vertigo is se
 
 3. Cranial Nerve Involvement Vth nerve: This is the earliest nerve to be involved. There is reduced corneal sensitivity, numbness or paraesthesia of face. Involvement of this nerve indicates that the tumour is roughly 2.5 cm in diameter and occupies the cerebellopontine angle.
 
-V 11th nerve: Sensory fibres are affected early. There is also hypoaesthesia of posterior meatal wall (Hit-zelberger sign), loss of taste (as tested by electrogustometry) and reduced lacrimation on Schirmer test. Motor fibres are more resistant and are affected late. Delayed blink reflex may be an early manifestation.
+V 11th nerve: Sensory fibres are affected early. There is also hypoaesthesia of posterior meatal wall (Hitzelberger sign), loss of taste (as tested by electrogustometry) and reduced lacrimation on Schirmer test. Motor fibres are more resistant and are affected late. Delayed blink reflex may be an early manifestation.
 
 IXth and Xth nerves: There is dysphagia and hoarseness due to palatal, pharyngeal and laryngeal paralysis.
 
@@ -64,7 +64,7 @@ otological phase when it is still intracanalicular. This is possible when all ca
 
 5. Cerebellar Involvement Pressure symptoms on cerebellum are seen in large tumours. This is revealed by finger-nose test, knee-heel test, dysdiadochokinesia, ataxic gait and inability to walk along a straight line with tendency to fall to the affected side.
 
-6. Raised Intracranial Tension This is also a late feature. There is headache, nausea, vomiting, diplopia (due to the Vlth nerve involvement) and papilloedema with blurring of vision because of raised intracranial tension. Thus, a patient requires complete neurological examination of cranial nerves, cerebellar functions, brainstem signs of pyramidal and sensory tracts.
+6. Raised Intracranial Tension This is also a late feature. There is headache, nausea, vomiting, diplopia (due to the VIth nerve involvement) and papilloedema with blurring of vision because of raised intracranial tension. Thus, a patient requires complete neurological examination of cranial nerves, cerebellar functions, brainstem signs of pyramidal and sensory tracts.
 
 Fundus is examined for blurring of disc margins and papilloedema.
 
@@ -86,7 +86,7 @@ Labels in the figure: CN VIII & VII; CNV; c.
 
 2. Brainstem-Evoked Response Audiometry (BERA) It is very useful in the diagnosis of retrocochlear lesions. In the presence of the VIIIth nerve tumour, a delay of >0.2 ms in wave V between two ears is significant (see p. 31). CNV Cerebellopontine angle Brainstem Cerebellum.
 
-CN V. (D) Very large tumour pressing on CN V, IX, X, Xl, and brainstem and cerebellum.
+CN V. (D) Very large tumour pressing on CN V, IX, X, XI, and brainstem and cerebellum.
 
 [p. 134]
 
@@ -116,7 +116,7 @@ Speech discrimination score.
 
 ## DIFFERENTIAL DIAGNOSIS
 
-Acoustic neuroma should be differentiated from the cochlear pathology (i.e. Méniére's disease) and other cerebellopontine angle tumours, e.g. meningioma, primary cholesteatoma and other tumours shown in Table 18.1.
+Acoustic neuroma should be differentiated from the cochlear pathology (i.e. Ménière's disease) and other cerebellopontine angle tumours, e.g. meningioma, primary cholesteatoma and other tumours shown in Table 18.1.
 
 **Table 18.1: Tumours of cerebellopontine angle**
 

@@ -114,7 +114,7 @@ recommended treatment profile consists of 100% O2 5 atmospheres absolute for 90 
 
 ## COST IMPACT
 
-is no formal detailed cost analysis for SSNHL in the literature. However, the World Health Organization (WHO) has described the cost impact of hearing loss. Hearing impairment makes it difficult to obtain, perform and keep jobs, and the hearing impaired are often stigma-tized and socially isolated. Adult onset hearing loss is the 15th leading cause of burden of disease, and is projected to move up to 7th by the year 2030 (WHO, 2008). Although additional studies are recommended to further define the pathology and optimize the treatment of SSNHL, based on the current medical evidence, the use of HBOT outweighs the risk. Furthermore, significantly improving a patient's hearing and minimizing the social and economic burden of this disease outweighs treatment costs.
+is no formal detailed cost analysis for SSNHL in the literature. However, the World Health Organization (WHO) has described the cost impact of hearing loss. Hearing impairment makes it difficult to obtain, perform and keep jobs, and the hearing impaired are often stigmatized and socially isolated. Adult onset hearing loss is the 15th leading cause of burden of disease, and is projected to move up to 7th by the year 2030 (WHO, 2008). Although additional studies are recommended to further define the pathology and optimize the treatment of SSNHL, based on the current medical evidence, the use of HBOT outweighs the risk. Furthermore, significantly improving a patient's hearing and minimizing the social and economic burden of this disease outweighs treatment costs.
 
 ## IV. COBLATION
 
@@ -166,12 +166,6 @@ This technology has various advantages.
 
 3. It can be used both in the office and under general anaesthesia, to take targeted biopsy from suspicious lesions. NBI guided biopsy with the help of flexible biopsy forceps, is particularly useful in patients who have decreased mouth opening and are difficult to intubate, for biopsy under general anaesthesia.
 
-4. It helps in intraoperative tumour assessment and determining the margins of resection.
-
-5. It helps to assess persistence of lesion or recurrences after chemoradiation.
-
-This technology may not be very accurate in proliferative, deep seated or obscured lesions. Excessive secretions, or bleeding in the area also limits accurate detection.
-
 ![FIGURE 71.7](../../images/08-recent-advances/ch71_p420_fig71-7.jpg)
 
 **Fig. 71.7 A patient with epiglottic carcinoma (A) as seen on white light (B) as seen under narrow band imaging (NBI).**
@@ -191,6 +185,10 @@ This technology may not be very accurate in proliferative, deep seated or obscur
 
 [p. 421]
 
-*(added: the text of p. 421 is placed above, with the rest of the narrow band imaging list from p. 420.)*
+4. It helps in intraoperative tumour assessment and determining the margins of resection.
 
-… He S, Xu et al. *(added: the first author name is not readable in the photo)* Endoscopic diagnosis of laryngeal cancer and precancerous lesions by narrow band imaging. J Laryngol Otol. 2011.
+5. It helps to assess persistence of lesion or recurrences after chemoradiation.
+
+This technology may not be very accurate in proliferative, deep seated or obscured lesions. Excessive secretions, or bleeding in the area also limits accurate detection.
+
+(Ni XG, He S, Xu ZG, et al. Endoscopic diagnosis of laryngeal cancer and precancerous lesions by narrow band imaging. *J Laryngol Otol.* 2011, Mar;125(3):288–96.)

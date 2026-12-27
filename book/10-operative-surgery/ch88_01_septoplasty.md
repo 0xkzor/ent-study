@@ -24,7 +24,7 @@ both sides.
 
 For approach to middle meatus or frontal recess in
 
-6. endoscopic sinus surgery when deviated septum ob- structs the view and access to these areas.
+6. endoscopic sinus surgery when deviated septum obstructs the view and access to these areas.
 
 7. Access to endoscopic dacryocystorhinostomy operation in some cases.
 
@@ -98,6 +98,10 @@ Infiltrate the septum with I % lignocaine with adrenaline,
 | 6. Reoperation is difficult. | Reoperation is easier. |
 
 **Fig. 88.1 Septal cartilage is straightened by scoring the cartilage on the concave side to remove interlocked cartilage stresses (A), or by shaving the convex side of cartilage (B). Dislocated septal cartilage can be replaced in the maxillary groove or on the anterior nasal spine by excision of the cartilage along the floor of nose and fixing it with a suture (C).** *(added: the drawing is on the page picture `pages/p490.jpg`.)*
+
+*(no picture cut out for this figure: see the page picture [pages/p490.jpg](../../pages/p490.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p490.jpg](../../pages/p490.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p490.jpg](../../pages/p490.jpg))*
 

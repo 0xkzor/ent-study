@@ -108,7 +108,7 @@ Following are some tips to avoid getting cancer. They are simple and should be a
 
 a. Infection with hepatitis B is a risk factor for cancer liver. Get vaccinated against hepatitis B. It is very important för health care workers, surgeons, etc. who come into contact with blood. It is necessary for Ilv drug users, homosexuals (men with men), and those with multiple sex partners.
 
-b. Vaccination against human papilloma virus (HPV) causes cancer of cervix uteri, other genital cancers and cancers of the head and neck. Vaccine against HPV is recommended in girls and boys of 11-12 years of age. FDA has recommended use of "Garda-sil" for males and females in age group of 9—45 years. Apart from cancer of cervix, H VP is also associated with cancers of penis, anus, throat, vulva and vagina.
+b. Vaccination against human papilloma virus (HPV) causes cancer of cervix uteri, other genital cancers and cancers of the head and neck. Vaccine against HPV is recommended in girls and boys of 11-12 years of age. FDA has recommended use of "Gardasil" for males and females in age group of 9–45 years. Apart from cancer of cervix, H VP is also associated with cancers of penis, anus, throat, vulva and vagina.
 
 6. Do self-examination and get regular medical check-up. Self-examination can be done for breast, oral cavity and skin. Regular check-up can be done by the doctor for cancer cervix, breast, lung, colon, colorectal area, etc. Cure from the disease is possible if cancer is detected in early stages.
 
@@ -166,11 +166,11 @@ Mandatory depiction of tar and nicotine content along with maximum permissible l
 
 Rules against use of tobacco and tobacco products are monitored and Inodiiied and extended to make Incha tobacco free.
 
-An ordinance promulgated to ban E-cigarettes (electronic cigarettes) in September 2019. E-cigarettes contain nicotine dissolved with different flavours of mint, menthol, [p. 530] fruits, etc., which are vaporized with a built-in battery. This process of inhaling is popularly called vaping among young adults. Apart from nicotine various other harmful chemicals are also Inhaled, which damage the lungs.
+An ordinance promulgated to ban E-cigarettes (electronic cigarettes) in September 2019. E-cigarettes contain nicotine dissolved with different flavours of mint, menthol, [p. 530] fruits, etc., which are vaporized with a built-in battery. This process of inhaling is popularly called vaping among young adults. Apart from nicotine various other harmful chemicals are also inhaled, which damage the lungs.
 
-Now national tobacco quitline services are al.so available on telephones and mobile phones.
+Now national tobacco quitline services are also available on telephones and mobile phones.
 
-India has an ambitious programme to reduce smoking by by 2025.
+India has an ambitious programme to reduce smoking by 30% by 2025.
 
 ## COUNSELLING
 
@@ -190,15 +190,15 @@ a. Cigarettes/bidis have 69 carcinogens.
 
 b. Cigarettes cause cancers of lung, larynx, mouth, nasal sinuses, oesophagus, throat, kidney and urinary bladder as the carcinogenic products are excreted through the kidneys and bladder.
 
-c Cancer of other sites such as oesophagus, stomach, pancreas, colon and rectum. ovaries and cervix uteri are also related use of tobacco.
+c. Cancer of other sites such as oesophagus, stomach, pancreas, colon and rectum, ovaries and cervix uteri are also related use of tobacco.
 
-d. Acute myeloid leukaemia is also supposed to be caused by tobacco carcinogens
+d. Acute myeloid leukaemia is also supposed to be caused by tobacco carcinogens.
 
 e. Not only cancer, other hazards are also related to tobacco use e.g. heart disease, brain stroke, chronic pulmonary lung disease (COPD), chronic bronchitis and emphysema.
 
-Tobacco is a risk for eye diseases such as macular degeneration. and it may be responsible for de creased vision or blindness.
+f. Tobacco is a risk for eye diseases such as macular degeneration, and it may be responsible for decreased vision or blindness.
 
-g. If there is an infant at home, passive smoking may cause sudden infant death (SID) syndrome. Children at home may develop breathing difficulty or asthma. Pregnant women who smoke (active or passive) may get premature or low birth weight babies or even miscarriage and stillbirth. Smoking after baby is born may cause SIDS, if she continues to smoke.
+g. If there is an infant at home, passive smoking may cause sudden infant death (SID) syndrome. Children at home may develop breathing difficulty or asthma. Pregnant women who smoke (active or passive) may get premature or low birth weight babies or even miscarriage and stillbirth. Smoking after baby is born may cause SIDs, if she continues to smoke.
 
 4. Encourage the patient
 

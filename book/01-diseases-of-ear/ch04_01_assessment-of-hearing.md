@@ -76,11 +76,11 @@ The clinically useful tuning fork tests include:
 
 Labels in the figure: c; tests..
 
-Rinne (BC > AC) is seen in conductive deafness. A negative Rinne indicates a minimum air—bone gap of 15—20 dB. A prediction of air—bone gap can be made if tuning forks of 256, 512 and 1024 Hz are used.
+Rinne (BC > AC) is seen in conductive deafness. A negative Rinne indicates a minimum air—bone gap of 15–20 dB. A prediction of air—bone gap can be made if tuning forks of 256, 512 and 1024 Hz are used.
 
-- A Rinne test equal or negative for 256 Hz but positive for 512 Hz indicates air—bone gap of 20—30 dB.
+- A Rinne test equal or negative for 256 Hz but positive for 512 Hz indicates air—bone gap of 20–30 dB.
 
-- A Rinne test negative for 256 and 512 Hz but positive for 1024 Hz indicates air—bone gap of 30—45 dB.
+- A Rinne test negative for 256 and 512 Hz but positive for 1024 Hz indicates air—bone gap of 30–45 dB.
 
 - A Rinne negative for all the three tuning forks of 256, 512 and 1024 Hz indicates air—bone gap of 45-60 dB.
 
@@ -88,7 +88,7 @@ Remember that a negative Rinne for 256, 512 and 1024 Hz indicates a minimum AB g
 
 False Negative Rinne It is seen in severe unilateral SN hearing loss. The patient does not perceive any sound of tuning fork by AC but responds to BC testing. This response to BC is, in reality, from the opposite ear because of transcranial transmission of sound. In such cases, correct diagnosis can be made by masking the nontest ear with Barany's noise box while testing for BC. Weber test will further help as it gets lateralized to the better ear.
 
-(B) Weber Test In this test, a vibrating tuning fork is placed in the middle of the forehead or the vertex and the patient is asked in which ear the sound is heard. Normally, it is heard equally in both ears. It is lateralized to the worse ear in conductive deafness and to the better ear in SN deafness. In Weber test, sound travels directly to the cochlea via bone. Lateralization of sound in Weber test with a tuning fork of 512 Hz implies a conductive loss of 15—25 dB in ipsilateral ear or an SN loss in the contralateral ear.
+(B) Weber Test In this test, a vibrating tuning fork is placed in the middle of the forehead or the vertex and the patient is asked in which ear the sound is heard. Normally, it is heard equally in both ears. It is lateralized to the worse ear in conductive deafness and to the better ear in SN deafness. In Weber test, sound travels directly to the cochlea via bone. Lateralization of sound in Weber test with a tuning fork of 512 Hz implies a conductive loss of 15–25 dB in ipsilateral ear or an SN loss in the contralateral ear.
 
 (C) Absolute Bone Conduction Test BC is a measure of cochlear function. In absolute bone conduction (ABC) test, the patient's BC is compared to that of the examiner (presuming that the examiner has normal hearing). External auditory meatus of both the patient and examiner should be occluded (by pressing the tragus inwards) to prevent ambient noise entering through AC route. In conductive deafness, the patient and examiner hear the fork for the same duration of time. In SN deafness, the patient hears the fork for a shorter duration.
 
@@ -151,7 +151,7 @@ In this test, the patient's ability to hear and understand speech is measured. T
 
 Performance Intensity Function for Phonetically Balanced Words
 
-PB Max Instead of using a single suprathreshold intensity of 30—40 dB above SRT as described above, it is better
+PB Max Instead of using a single suprathreshold intensity of 30–40 dB above SRT as described above, it is better
 
 ![FIGURE 4.3](../../images/01-diseases-of-ear/ch04_p028_fig4-3.jpg)
 
@@ -193,7 +193,7 @@ Continuous and pulsed tracings overlap. Seen
 
 - Type 11 up to 1000 Hz and then continuous tracing falls. Seen in cochlear loss.
 
-- Type 111 Continuous tracing falls below pulsed tracing at 100—500 Hz even up to 40—50 dB. Seen in retrocochlear/neural lesion.
+- Type 111 Continuous tracing falls below pulsed tracing at 100–500 Hz even up to 40–50 dB. Seen in retrocochlear/neural lesion.
 
 - Type IV Continuous tracing falls below pulsed lesion at frequencies up to 1000 Hz by more than 25 dB. Seen in retrocochlear/neural lesion.
 

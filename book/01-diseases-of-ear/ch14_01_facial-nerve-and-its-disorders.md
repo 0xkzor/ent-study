@@ -28,7 +28,7 @@ Motor nucleus of the nerve is situated in the pons. It receives fibres from the 
 
 ## COURSE OF FACIAL NERVE
 
-Motor fibres take origin from the nucleus of the VIIth nerve, hook round the nucleus of the Vlth nerve and are joined by the sensory root (nerve of Wrisberg). Facial nerve leaves the brainstem at pontomedullary junction, travels through posterior cranial fossa and enters the internal acoustic meatus. At the fundus of the meatus (lateral most part of meatus), the nerve enters the bony facial canal, traverses the temporal bone and comes out of the stylomastoid foramen. Here it crosses the styloid process and divides into terminal branches. The course of the nerve (Fig. 14.2) can thus be divided into three parts.
+Motor fibres take origin from the nucleus of the VIIth nerve, hook round the nucleus of the VIth nerve and are joined by the sensory root (nerve of Wrisberg). Facial nerve leaves the brainstem at pontomedullary junction, travels through posterior cranial fossa and enters the internal acoustic meatus. At the fundus of the meatus (lateral most part of meatus), the nerve enters the bony facial canal, traverses the temporal bone and comes out of the stylomastoid foramen. Here it crosses the styloid process and divides into terminal branches. The course of the nerve (Fig. 14.2) can thus be divided into three parts.
 
 1. Intracranial Part from pons to internal acoustic meatus (15-17 mm).
 
@@ -50,7 +50,7 @@ Labels in the figure: — • utot:AötS OF EAR; Intracranial part; Intratempora
 
 (a) Meatal segment (8-10 mm). Within internal acoustic meatus.
 
-(b) Labyrinthine segment (4.0 mm). From fundus of meatus to the geniculate ganglion where nerve takes a turn posteriorly forming a "genu". The nerve in the labyrinthine segment has the narrowest diameter (0.61—0.68 mm) and the bony canal in this segment is also the narrowest. Thus, oedema or inflammation can easily compress the nerve and cause paralysis. This is also the shortest segment of the nerve.
+(b) Labyrinthine segment (4.0 mm). From fundus of meatus to the geniculate ganglion where nerve takes a turn posteriorly forming a "genu". The nerve in the labyrinthine segment has the narrowest diameter (0.61–0.68 mm) and the bony canal in this segment is also the narrowest. Thus, oedema or inflammation can easily compress the nerve and cause paralysis. This is also the shortest segment of the nerve.
 
 (c) Tympanic or horizontal segment (11.0 mm). From geniculate ganglion to just above the pyramidal eminence. It lies above the oval window and below the lateral semicircular canal.
 
@@ -106,7 +106,7 @@ For parotid surgery (Fig. 14.4):
 
 1. Cartilaginous Pointer The nerve lies 1 cm deep and slightly anterior and inferior to the pointer. Cartilaginous pointer is a sharp triangular piece of cartilage of the pinna and "points" to the nerve.
 
-2. Tympanomastoid Suture Nerve lies 6—8 mm deep to this suture.
+2. Tympanomastoid Suture Nerve lies 6–8 mm deep to this suture.
 
 ![FIGURE 14.4](../../images/01-diseases-of-ear/ch14_p109_fig14-4.jpg)
 
@@ -137,8 +137,6 @@ NERVE (Fig. 14.5)
 Anomalies of the nerve are more common in congenital ears; utmost care should be taken while operating cases of microtia or other congenital conditions of the ear.
 
 [p. 110]
-
-## DISEASES OF EAR
 
 Horizontal canal
 
@@ -215,6 +213,10 @@ Myelin sheath
 Axon
 
 **Fig. 14.6 Structure of a nerve. (A) Cross-section of nerve filled with fascicles. (B) Structure of a nerve fibre, longitudinal and cross-sectional views.**
+
+*(no picture cut out for this figure: see the page picture [pages/p111.jpg](../../pages/p111.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p111.jpg](../../pages/p111.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p111.jpg](../../pages/p111.jpg))*
 

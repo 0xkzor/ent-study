@@ -38,7 +38,7 @@ Biopsy shows infiltration of submucosa with plasma cells, lymphocytes, eosinophi
 
 ### Treatment
 
-Both streptomycin (1 g/day) and tetracycline (2 g/day) are given together for a minimum period of 4—6 weeks and repeated, if necessary, after 1 month. Treatment is stopped only when two consecutive cultures from the biopsy material are negative. Steroids can be combined to reduce fibrosis.
+Both streptomycin (1 g/day) and tetracycline (2 g/day) are given together for a minimum period of 4–6 weeks and repeated, if necessary, after 1 month. Treatment is stopped only when two consecutive cultures from the biopsy material are negative. Steroids can be combined to reduce fibrosis.
 
 Surgical treatment may be required to establish the airway and correct nasal deformity.
 
@@ -170,7 +170,7 @@ The "black fungus" was not only restricted to nose-orbit-brain (rhino-orbito-cer
 
 Risk factors included:
 
-1. Uncontrolled diabetes. Acid environment of ketoaci-dosis is a favourable factor for the fungal growth.
+1. Uncontrolled diabetes. Acid environment of ketoacidosis is a favourable factor for the fungal growth.
 
 2. Prolonged steroid therapy required in case of lung involvement in Covid-19 (immune suppression).
 
@@ -217,13 +217,13 @@ In extensive destination, external operations of total or partial maxillectomy (
 
 Now it has been classified as a protistan parasite linked to a novel clade of organisms called DRIP (Dermocystidium, Rosette agent, Ichthyophonus and Psorospermum).
 
-Phylogenetically, it is located at animal-fungus diver-gence in the evolutionary tree. It is a fish and amphibian parasite and the first known human pathogen from this clade.
+Phylogenetically, it is located at animal-fungus divergence in the evolutionary tree. It is a fish and amphibian parasite and the first known human pathogen from this clade.
 
 Life Cycle Three stages have been recognized in the life cycle of the organism: trophic stage, development of sporangia and release of endospores (Fig. 28.8).
 
 (a) Trophic stage: The endospore is oval or rounded, 6-8 pm in size, clear cytoplasm, vesicular nucleus with a nucleolus and a covering of chitin. It gradually increases in size, begins to divide cytoplasm and nucleus forming small endospores by several divisions. Trophocyte becomes large filled with young endospores.
 
-(b) Development of sporangium: The mature trophocyte then develops into sporangium. A sporangium is 200-250 µm in diameter, contains 12,000—16,000 endospores. It has a thick wall consisting of two layers: outer chitinous and inner cellulose layer. Endospores mature with the formation of mucoid and chitinous wall. Sporangium filled with thousands of endospores develops a germinal pore ready to burst and liberate the endospores.
+(b) Development of sporangium: The mature trophocyte then develops into sporangium. A sporangium is 200-250 µm in diameter, contains 12,000–16,000 endospores. It has a thick wall consisting of two layers: outer chitinous and inner cellulose layer. Endospores mature with the formation of mucoid and chitinous wall. Sporangium filled with thousands of endospores develops a germinal pore ready to burst and liberate the endospores.
 
 (c) Release of endospores: Sporangia filled with endospores develop a high internal pressure and rupture, liberating endospores into the surrounding tissue. If internal pressure is not high, spores are liberated one by one without breaking the wall. After liberation, endospores start their life as trophic stage. Some endospores are carried by lymphatic channels to the bloodstream to cause disseminated form of the disease (Fig. 28.6B).
 

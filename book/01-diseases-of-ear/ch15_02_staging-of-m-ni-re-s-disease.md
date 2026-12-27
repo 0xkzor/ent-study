@@ -4,7 +4,7 @@
 
 ## STAGING OF MÉNIÉRE'S DISEASE
 
-This can be done in certain and definite cases of Méniére's disease. It is based on the average of pure tone thresholds at 0.5, l, 2 and 3 kHz (rounded to the nearest whole) of the worst audiogram during a period of 6 months before treatment (see Table 15.2).
+This can be done in certain and definite cases of Ménière's disease. It is based on the average of pure tone thresholds at 0.5, l, 2 and 3 kHz (rounded to the nearest whole) of the worst audiogram during a period of 6 months before treatment (see Table 15.2).
 
 ## TREATMENT
 
@@ -14,7 +14,7 @@ This can be done in certain and definite cases of Méniére's disease. It is bas
 
 2. Cessation of smoking. Nicotine causes vasospasm. Smoking should be completely stopped. For some patients, this may be the only treatment necessary.
 
-3. Low salt diet. The patient should take salt-free diet as far as possible. No extra salt should be permitted. Salt intake should not exceed 1.5—2.0 g/day.
+3. Low salt diet. The patient should take salt-free diet as far as possible. No extra salt should be permitted. Salt intake should not exceed 1.5–2.0 g/day.
 
 4. Avoid excessive intake of water.
 
@@ -22,7 +22,7 @@ This can be done in certain and definite cases of Méniére's disease. It is bas
 
 6. Avoid stress and bring a change in lifestyle. Mental relaxation exercises and yoga are helpful to decrease stress.
 
-7. Avoid activities requiring good body balance. As the attack of Méniére's disease is abrupt, sometimes with no litarning symptom, professions such as flying, underwater diving or working at great heights should be avoided.
+7. Avoid activities requiring good body balance. As the attack of Ménière's disease is abrupt, sometimes with no litarning symptom, professions such as flying, underwater diving or working at great heights should be avoided.
 
 **Table 15.2: Staging of Ménière's disease**
 
@@ -45,11 +45,11 @@ During the acute attack, there is severe vertigo with nausea and vomiting. The p
 
 3. Intravenous fluids and electrolyte administration to combat their loss due to vomiting.
 
-4. Vestibular sedatives to relieve vertigo. They should be administered intramuscularly or intravenously, if vomiting precludes oral administration. Drugs useful in acute attack are dimenhydrinate (Dramamine), pro-methazine theoclate (Avomine) or prochlorperazine (Stemetil).
+4. Vestibular sedatives to relieve vertigo. They should be administered intramuscularly or intravenously, if vomiting precludes oral administration. Drugs useful in acute attack are dimenhydrinate (Dramamine), promethazine theoclate (Avomine) or prochlorperazine (Stemetil).
 
-Diazepam (Valium or Calmpose) 5—10 mg may be given intravenously. It has a tranquillizing effect and also suppresses the activity of medial vestibular nucleus.
+Diazepam (Valium or Calmpose) 5–10 mg may be given intravenously. It has a tranquillizing effect and also suppresses the activity of medial vestibular nucleus.
 
-In some patients, acute attack can be stopped by atro-pine, 0.4 mg, given subcutaneously.
+In some patients, acute attack can be stopped by atropine, 0.4 mg, given subcutaneously.
 
 5. Vasodilators: Carbogen (5% CO2 with 95% O2) is a good cerebral vasodilator and its inhalation improves labyrinthine circulation.
 
@@ -75,11 +75,11 @@ Intratympanic Gentamicin Therapy (Chemical
 
 ### Labyrinthectomy)
 
-Gentamicin is mainly vestibulotoxic. It has been used in daily or biweekly injections into the middle ear. Drug is absorbed through the round window and causes destruc- tion of the vestibular labyrinth. Total control of vertigo spells has been reported in 60%-80% of patients with some relief from symptoms in others. Hearing loss, some- times severe and profound, has been reported in 4%-30% of patients treated with this mode of therapy.
+Gentamicin is mainly vestibulotoxic. It has been used in daily or biweekly injections into the middle ear. Drug is absorbed through the round window and causes destruction of the vestibular labyrinth. Total control of vertigo spells has been reported in 60%-80% of patients with some relief from symptoms in others. Hearing loss, sometimes severe and profound, has been reported in 4%-30% of patients treated with this mode of therapy.
 
 Microwick
 
-It is a small wick made of polyvinyl acetate and measures 1 mm X 9 mm. It is meant to deliver drugs from external canal to the inner ear and thus avoid repeated intratympanic injections. It requires a tympanostomy tube (grommet) in the tympanic membrane so that the wick is passed through it. When soaked with a drug, the wick delivers the drug to the round window to be absorbed into the inner ear. It has been used to deliver steroids in sudden deafness and gentamicin to destroy vestibular labyrinth in Méniére's disease.
+It is a small wick made of polyvinyl acetate and measures 1 mm X 9 mm. It is meant to deliver drugs from external canal to the inner ear and thus avoid repeated intratympanic injections. It requires a tympanostomy tube (grommet) in the tympanic membrane so that the wick is passed through it. When soaked with a drug, the wick delivers the drug to the round window to be absorbed into the inner ear. It has been used to deliver steroids in sudden deafness and gentamicin to destroy vestibular labyrinth in Ménière's disease.
 
 ## D. SURGICAL TREATMENT
 
@@ -107,6 +107,6 @@ Labels in the figure: Endolymphatic sac; Eustachian; Cochlear aqueduct; tube.
 
 - Labyrinthectomy. Membranous labyrinth is completely destroyed either by opening through the lateral semicircular canal by transmastoid route or through the oval window by a transcanal approach. This gives relief from the attacks of vertigo.
 
-3. Intermittent low-pressure pulse therapy (Meniett device therapy [Fig. 15.6]) It is observed that intermittent positive pressure delivered to inner ear fluids brings relief from the symptoms of Méniére's disease. Not only there is improvement in vertigo, tinnitus and ear fullness but hearing may also improve. Intermittent positive pressure waves can be delivered through an instrument called the Meniett device which has been approved by FDA. A prerequisite for such a therapy is to perform a myringotomy and insert a ventilation tube so that the device when coupled to the external ear canal can deliver pressure waves to the round window membrane via the ventilation tube. Pressure waves pass through the perilymph and cause reduction in endolymph pressure by redistributing it through various communication channels such as the endolymphatic sac or the blood vessels (Fig. 15.6). Some believe they regulate secretion of endolymph by the stria vascularis.
+3. Intermittent low-pressure pulse therapy (Meniett device therapy [Fig. 15.6]) It is observed that intermittent positive pressure delivered to inner ear fluids brings relief from the symptoms of Ménière's disease. Not only there is improvement in vertigo, tinnitus and ear fullness but hearing may also improve. Intermittent positive pressure waves can be delivered through an instrument called the Meniett device which has been approved by FDA. A prerequisite for such a therapy is to perform a myringotomy and insert a ventilation tube so that the device when coupled to the external ear canal can deliver pressure waves to the round window membrane via the ventilation tube. Pressure waves pass through the perilymph and cause reduction in endolymph pressure by redistributing it through various communication channels such as the endolymphatic sac or the blood vessels (Fig. 15.6). Some believe they regulate secretion of endolymph by the stria vascularis.
 
 The patient can self-administer the treatment at home. It may require a few months before complete remission of disease is obtained. The Meniett device therapy has been recommended for patients who have failed medical treatment and the surgical options are being considered.

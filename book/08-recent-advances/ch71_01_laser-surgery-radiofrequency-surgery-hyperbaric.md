@@ -16,7 +16,7 @@ Narrow Band Imaging
 
 ## A. LASERS
 
-LASER is an acronym for Light Amplification by Stimu-latcd Emission of Radiation.
+LASER is an acronym for Light Amplification by Stimulated Emission of Radiation.
 
 Principle Normally, an atom is in a stable form, i.e. the electrons, equal to the number of protons, are revolving the nucleus in a fixed orbit. When given energy, electrons change their orbits away from the nucleus and the atoms are then called "excited" but this excited state of atoms does not last long. The atoms soon release their absorbed energy automatically (spontaneous emission) and return to their original state. If photons are made to these excited atoms, the decay of the atoms is accelerated and both the incident and the absorbed photons arc released (stimulated emission). This stimulated radia-lion is amplified with the help of mirrors. Thus, lasers are electromagnetic radiations. have specific wave- ;th, which depends on the type of lasing medium such as gon, carbon dioxide, Nd:YAG, helium, etc.
 
@@ -91,9 +91,9 @@ Depending on the wavelength, laser energy produces the following effects:
 
 ## ELECTROMAGNETIC SPECTRUM AND LASERS (FIG. 71.3)
 
-**Visible Lasers** Visible light has a wavelength of 400-700 nm (more precisely 380—760). Lasers falling in this range of wavelength are visible lasers. They have different colours from violet to red (VIBGYOR). As the laser light is visible, they do not require a separate aiming beam to focus them. Argon laser (488—514 nm) has a blue colour. KTP laser (512 nm) has a blue—green colour (Table 71.2).
+**Visible Lasers** Visible light has a wavelength of 400-700 nm (more precisely 380–760). Lasers falling in this range of wavelength are visible lasers. They have different colours from violet to red (VIBGYOR). As the laser light is visible, they do not require a separate aiming beam to focus them. Argon laser (488–514 nm) has a blue colour. KTP laser (512 nm) has a blue—green colour (Table 71.2).
 
-**Invisible Lasers** Lasers in ultraviolet zone (1—380 nm) and infrared zone (>760 nm) are not visible. Infrared lasers are further divided into *near-infrared lasers* (760—2500 nm) and *mid-infrared lasers* (2500—50,000 nm). There are no far-infrared lasers (50,000—1,000,000 nm).
+**Invisible Lasers** Lasers in ultraviolet zone (1–380 nm) and infrared zone (>760 nm) are not visible. Infrared lasers are further divided into *near-infrared lasers* (760–2500 nm) and *mid-infrared lasers* (2500–50,000 nm). There are no far-infrared lasers (50,000–1,000,000 nm).
 
 **Lasers which can be transmitted through optical fibres:**
 
@@ -117,7 +117,7 @@ Lasers approved by FDA for otological work include:
 
 - KTP—532 nm
 
-- CO2—10,600
+- CO2–10,600
 
 - Er:YAG—2960
 
@@ -175,7 +175,7 @@ Mode
 
 2. Pulsed mode: Gives interrupted beam as the active medium is intermittently activated for a short time.
 
-3. Q-switched mode: Provides very short pulses in a con- trolled manner. Pulses range between 10 ns and IO I-cs.
+3. Q-switched mode: Provides very short pulses in a controlled manner. Pulses range between 10 ns and IO I-cs.
 
 Delivery System
 
@@ -183,13 +183,13 @@ Articulated arm is used for CO2 laser, as it does not pass through optical fibre
 
 Optical fibres require micromanipulator or a hand piece at the end of an articulated arm containing reflective mirrors to direct the light when working through a microscope.
 
-Optical fibres: Near-infrared (Nd:YAG) and visible la- sers (argon and KTP 512) can pass through optical fi- bres. Invisible lasers require an aiming beam (e.g.
+Optical fibres: Near-infrared (Nd:YAG) and visible lasers (argon and KTP 512) can pass through optical fibres. Invisible lasers require an aiming beam (e.g.
 
 He—Ne) of visible light to locate the spot.
 
 ## ADVANTAGES AND DISADVANTAGES OF LASERS
 
-minimum at the focal length. Focussed beam is used Advantages include precise incision, easy and rapid abla- tion of tissues, excellent haemostasis and minimal post-for cutting and defocussed beam for coagulation or ablation of tissues.
+minimum at the focal length. Focussed beam is used Advantages include precise incision, easy and rapid ablation of tissues, excellent haemostasis and minimal post-for cutting and defocussed beam for coagulation or ablation of tissues.
 
 operative pain and oedema of tissues.
 
@@ -211,7 +211,7 @@ Clinical use of lasers is determined by:
 
 4. Mode of delivery (continuous wave mode or pulsed mode)
 
-Argon Laser It lies in the visible spectrum, wavelength 488—514 nm, blue-green in colour, easily transmitted through clear fluids, e.g. cornea, lens and vitreous humour. It is absorbed by haemoglobin and pigmented tissues, and thus it is used to treat port—wine strain, haemangioma and telangiectasias. When focussed on a small point, it can vaporize the target tissue. It has been used to create a hole in stapes footplate but requires a drop of blood for its absorption at that site so that it is not reflected by white bone of stapes footplate. It can be delivered by optical fibres.
+Argon Laser It lies in the visible spectrum, wavelength 488–514 nm, blue-green in colour, easily transmitted through clear fluids, e.g. cornea, lens and vitreous humour. It is absorbed by haemoglobin and pigmented tissues, and thus it is used to treat port—wine strain, haemangioma and telangiectasias. When focussed on a small point, it can vaporize the target tissue. It has been used to create a hole in stapes footplate but requires a drop of blood for its absorption at that site so that it is not reflected by white bone of stapes footplate. It can be delivered by optical fibres.
 
 KTP Laser It lies in visible spectrum, wavelength 532 nm, properties are similar to Argon laser, absorbed by haemoglobin, can be delivered through optical fibres.
 
@@ -231,7 +231,7 @@ In the oropharynx, it has been used to excise benign or malignant lesions. Laser
 
 Plastic surgeons have used it to remove benign and malignant lesions of skin and to vaporize naevi and tattoos.
 
-Diode Laser It has a wavelength of 600—1000 nm. It can be delivered by optical fibres. It is moderately absorbed by melanin and haemoglobin. Diode lasers have been used in turbinate reduction, laser-assisted stapedectomy and mucosa-intact tonsillar ablation.
+Diode Laser It has a wavelength of 600–1000 nm. It can be delivered by optical fibres. It is moderately absorbed by melanin and haemoglobin. Diode lasers have been used in turbinate reduction, laser-assisted stapedectomy and mucosa-intact tonsillar ablation.
 
 ## SAFETY PRECAUTIONS IN THE USE OF LASER
 

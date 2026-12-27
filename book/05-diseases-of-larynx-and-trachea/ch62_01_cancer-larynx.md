@@ -4,7 +4,7 @@
 
 [p. 358]
 
-O Cancer Larynx
+Cancer Larynx
 
 Competencies covered EN 2.11, EN 3.3, EN 4.46
 
@@ -20,11 +20,13 @@ Both tobacco and alcohol are well-established risk factors in laryngeal cancer. 
 
 According to AJCC, 2002, larynx has been divided into three sites (or regions) with several subsites under each site (see Table 62.1 and Fig. 62.1).
 
-Tumours arising from these sites are further classified
+Tumours arising from these sites are further classified by TNM system where:
 
-T—indicates tumour and its extent, e.g. T l, T 2, T 3, etc. N—indicates regional lymph node enlargement and its size, e.g. NO, Nl, N2, etc.
+T—indicates tumour and its extent, e.g. T1, T2, T3, etc.
 
-M—indicates distant metastasis. The absence of metastasis is Mo while the presence of metastasis is MI. Depending on TNM, the tumour is further grouped into various stages.
+N—indicates regional lymph node enlargement and its size, e.g. N0, N1, N2, etc.
+
+M—indicates distant metastasis. The absence of metastasis is M0 while the presence of metastasis is M1. Depending on TNM, the tumour is further grouped into various stages.
 
 Thus, each laryngeal cancer can be staged, depending on the extent of disease, nodal or distant metastasis (Table 62.2). This international staging of disease helps to compare the results of different modalities of treatment by different workers and assists in the choice of treatment and prognosis of disease.
 
@@ -159,6 +161,10 @@ Arytenoids Growth
 
 *(no picture cut out for this figure: see the page picture [pages/p361.jpg](../../pages/p361.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p361.jpg](../../pages/p361.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p361.jpg](../../pages/p361.jpg))*
+
 glottic cancer is detected early. Increase in size of growths accompanying oedema or cord fixation may cause and laryngeal obstruction.
 
 Subglottic Cancer (1%–2%)
@@ -177,7 +183,7 @@ side or downwards to the trachea. The upward spread to the vocal cords is late a
 
 Lymphatic metastases go to prelaryngeal, pretracheal, paratracheal and lower jugular nodes.
 
-Symptoms The earliest presentation of subglottic cancer may be stridor or laryngeal obstruction but this is often late and by this time disease has already spread suffl-ciently to encroach the airway.
+Symptoms The earliest presentation of subglottic cancer may be stridor or laryngeal obstruction but this is often late and by this time disease has already spread sufficiently to encroach the airway.
 
 Hoarseness in subglottic cancer indicates spread of disease to the undersurface of vocal cords, infiltration of thyroarytenoid muscle or the involvement of recurrent laryngeal nerve at the cricoarytenoid joint. Hoarseness is a late feature of subglottic growth.
 

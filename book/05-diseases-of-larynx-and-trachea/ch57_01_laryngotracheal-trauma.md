@@ -112,7 +112,7 @@ External signs include:
 
 (e) In laryngotracheal separation, end-to-end anastomosis can be done.
 
-(f) Internal splintage of laryngeal structures may be required. It is done with a laryngeal stent, or silicone tube which may have to be left for 2—6 weeks on an average.
+(f) Internal splintage of laryngeal structures may be required. It is done with a laryngeal stent, or silicone tube which may have to be left for 2–6 weeks on an average.
 
 (g) Webbing of anterior commissure can be prevented by a silastic keel.
 

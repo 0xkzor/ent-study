@@ -34,7 +34,7 @@ Impairment Left ear: 45 — 25 = 20; 20 X 1.5 = 30%
 
 In the above calculation only three speech frequencies (500, 1000 and 2000 Hz) are taken into account but it is felt that frequency of 3000 Hz is important for hearing in the presence of noise and should also be taken into account. American Academy of Ophthalmology and Otolaryngology recommends and takes into account the average of four frequencies 500, 1000, 2000 and 3000 Hz when calculating the handicap.
 
-Government of India reserved certain percentage of vacancies in Groups C and D in favour of the physically handicapped and has extended certain other benefits. It has also recommended the classification based on percentage of impairment and the test required to be performed (see Table 5.10). (Brochure on Reservations and Conces-sions for Physically Handicapped in Central Government Services published by Ministry of Personnel, Public Griev-ances and Pensions, Dept. of Personnel and Training.)
+Government of India reserved certain percentage of vacancies in Groups C and D in favour of the physically handicapped and has extended certain other benefits. It has also recommended the classification based on percentage of impairment and the test required to be performed (see Table 5.10). (Brochure on Reservations and Concessions for Physically Handicapped in Central Government Services published by Ministry of Personnel, Public Grievances and Pensions, Dept. of Personnel and Training.)
 
 UNILATERAL HEARING Loss
 

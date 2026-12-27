@@ -8,7 +8,7 @@ Anatomy and Physiology of Pharynx competencies covered EN 1.2,AN 36.5, AN 36.2, 
 
 ## PHARYNX IN GENERAL
 
-Pharynx is a conical fibromuscular tube forming upper part of the air and food passages. It is 12—14 cm long, extending from base of the skull (basiocciput and basisphenoid) to the lower border of cricoid cartilage where it becomes continuous with the oesophagus. The width of pharynx is 3.5 cm at its base and this narrows to 1.5 cm at pharyngo-oesophageal junction, which is the narrowest part of digestive tract apart from the appendix.
+Pharynx is a conical fibromuscular tube forming upper part of the air and food passages. It is 12–14 cm long, extending from base of the skull (basiocciput and basisphenoid) to the lower border of cricoid cartilage where it becomes continuous with the oesophagus. The width of pharynx is 3.5 cm at its base and this narrows to 1.5 cm at pharyngo-oesophageal junction, which is the narrowest part of digestive tract apart from the appendix.
 
 STRUCTURE OF PHARYNGEAL WALL (FIG. 47. l)
 
@@ -228,7 +228,7 @@ Functions of Oropharynx
 
 4. Helps in appreciation of the taste. Taste buds are present in the base of tongue, soft palate, anterior pillars and posterior pharyngeal wall.
 
-5. Provides local defence and immunity against harmful intruders into the air and food passages. This function is subserved by subepithelial masses of lymphoid tissues scattered as Waldeyer's ring. They are strategi-cally placed at the portals of air and food entry and act as protective sentinels. B-lymphocytes in the germinal centres of the follicles produce secretory antibodies of IgA class whereas T-lymphocytes in parafollicular region produce cell-mediated immunity against various viruses, bacteria and fungi. Pathogens which happen to enter into these lymphoid masses are dealt by IgM and IgG antibodies secreted by plasma cells.
+5. Provides local defence and immunity against harmful intruders into the air and food passages. This function is subserved by subepithelial masses of lymphoid tissues scattered as Waldeyer's ring. They are strategically placed at the portals of air and food entry and act as protective sentinels. B-lymphocytes in the germinal centres of the follicles produce secretory antibodies of IgA class whereas T-lymphocytes in parafollicular region produce cell-mediated immunity against various viruses, bacteria and fungi. Pathogens which happen to enter into these lymphoid masses are dealt by IgM and IgG antibodies secreted by plasma cells.
 
 ## HYPOPHARYNX (LARYNGOPHARYNX)
 

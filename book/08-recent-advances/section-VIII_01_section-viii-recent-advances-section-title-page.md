@@ -4,36 +4,14 @@
 
 [p. 411]
 
-## SECTION
+## SECTION VIII
 
 ## RECENT ADVANCES
 
 ## SECTION OUTLINE
 
-Laser Surgery, Radiofrequency
-
-71
-
-Surgery, Hyperbaric Oxygen
-
-Cancer 433
-
-Therapy, Coblation and Narrow
-
-Band Imaging 413
-
-Manifestations 436
-
-72
-
-Cryosurgery 422
-
-Radiotherapy in Head and Neck
-
-73
-
-Cancers 424
-
-74 Chemotherapy for Head and Neck
-
-75 HIV Infection/AIDS and ENT
+- 71 Laser Surgery, Radiofrequency Surgery, Hyperbaric Oxygen Therapy, Coblation and Narrow Band Imaging — page 413
+- 72 Cryosurgery — page 422
+- 73 Radiotherapy in Head and Neck Cancers — page 424
+- 74 Chemotherapy for Head and Neck Cancer — page 433
+- 75 HIV Infection/AIDS and ENT Manifestations — page 436

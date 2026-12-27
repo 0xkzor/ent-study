@@ -210,7 +210,7 @@ This is useful in anterior epistaxis when bleeding point has been located. The a
 
 ## ANTERIOR NASAL PACKING
 
-In cases of active anterior epistaxis, nose is cleared of blood clots by suction and attempt is made to localize the bleeding site. In minor bleeds, from the accessible sites, cauterization of the bleeding area can be done. If bleeding is profuse and/or the site of bleeding is difficult to localize, anterior packing should be done. For this, use a ribbon gauze soaked with liquid paraffin. About 1 m gauze (2.5 cm wide in adults and 12 mm in children) is required for each nasal cavity. First, few centimetres of gauze are folded upon itself and inserted along the floor and then the whole nasal cavity is packed tightly by layering the gauze from floor to the roof and from before backwards. Packing can also be done in vertical layers from back to the front (Fig. 33.4). One or both cavities may need to be packed. Pack can be removed after 24 h, if bleeding has stopped. Sometimes, it has to be kept for 2—3 days; in that case, systemic antibiotics should be given to prevent sinus infection and toxic shock syndrome.
+In cases of active anterior epistaxis, nose is cleared of blood clots by suction and attempt is made to localize the bleeding site. In minor bleeds, from the accessible sites, cauterization of the bleeding area can be done. If bleeding is profuse and/or the site of bleeding is difficult to localize, anterior packing should be done. For this, use a ribbon gauze soaked with liquid paraffin. About 1 m gauze (2.5 cm wide in adults and 12 mm in children) is required for each nasal cavity. First, few centimetres of gauze are folded upon itself and inserted along the floor and then the whole nasal cavity is packed tightly by layering the gauze from floor to the roof and from before backwards. Packing can also be done in vertical layers from back to the front (Fig. 33.4). One or both cavities may need to be packed. Pack can be removed after 24 h, if bleeding has stopped. Sometimes, it has to be kept for 2–3 days; in that case, systemic antibiotics should be given to prevent sinus infection and toxic shock syndrome.
 
 ## POSTERIOR NASAL PACKING
 
@@ -226,7 +226,7 @@ It is required for patients bleeding posteriorly into the throat. A postnasal pa
 
 **Fig. 33.5 Technique of postnasal pack.**
 
-third silk thread is cut short and allowed to hang in the oropharynx. It helps in easy removal of the pack later. Patients requiring postnasal pack should always be hospitalized. Instead of postnasal pack, a Foley's catheter size 12-14 F can also be used. After insertion balloon is inflated with 5—10 mL of saline. The bulb is inflated with saline and pulled forward so that choana is blocked and then an anterior nasal pack is kept in the usual manner. lhese days nasal balloons are also available (Fig. 33.6). A nasal balloon has two bulbs, one for the postnasal space
+third silk thread is cut short and allowed to hang in the oropharynx. It helps in easy removal of the pack later. Patients requiring postnasal pack should always be hospitalized. Instead of postnasal pack, a Foley's catheter size 12-14 F can also be used. After insertion balloon is inflated with 5–10 mL of saline. The bulb is inflated with saline and pulled forward so that choana is blocked and then an anterior nasal pack is kept in the usual manner. lhese days nasal balloons are also available (Fig. 33.6). A nasal balloon has two bulbs, one for the postnasal space
 
 Using topical or general anaesthesia, bleeding point is localized with a rigid endoscope. It is then cauterized with
 
@@ -258,4 +258,4 @@ The procedure can be done with rigid endoscopes under topical anaesthesia with s
 
 ### Embolization
 
-It is done by an interventional radiologist through femo-ral artery catheterization. Internal maxillary artery is localized and the embolization is performed with absorbable gelfoam and/or polyvinyl alcohol or coils. Both ipsilateral and bilateral embolizations may be required for unilateral epistaxis because of cross-circulation. Embolization is generally a safe procedure but may have potential risks like cerebral thromboembolism, haematoma at local site. Ethmoidal arteries cannot be embolized.
+It is done by an interventional radiologist through femoral artery catheterization. Internal maxillary artery is localized and the embolization is performed with absorbable gelfoam and/or polyvinyl alcohol or coils. Both ipsilateral and bilateral embolizations may be required for unilateral epistaxis because of cross-circulation. Embolization is generally a safe procedure but may have potential risks like cerebral thromboembolism, haematoma at local site. Ethmoidal arteries cannot be embolized.

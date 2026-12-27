@@ -34,7 +34,7 @@ Note ridges of lymphoid tissue separated by deep clefts.
 
 ![FIGURE 48.2](../../images/04-diseases-of-pharynx/ch48_p286_fig48-2.jpg)
 
-**Fig. 48.2 Adenoid tissue is seen on MRI in all infants by age of 5 months, gradually it increases in size and is at its maximum on 6—7 years. Starts regressing at puberty and disappears by the age of 15 years. Persistence of tissue may be seen beyond 15 years in cases of allergy or infection. Symptoms of adenoid disease depend on the comparative size of nasopharynx.**
+**Fig. 48.2 Adenoid tissue is seen on MRI in all infants by age of 5 months, gradually it increases in size and is at its maximum on 6–7 years. Starts regressing at puberty and disappears by the age of 15 years. Persistence of tissue may be seen beyond 15 years in cases of allergy or infection. Symptoms of adenoid disease depend on the comparative size of nasopharynx.**
 
 Labels in the figure: Inflammations of Nasopharynx; Allergy or infection; 012345678 9101112131415; Age (years).
 
@@ -44,7 +44,7 @@ Nerve supply is through CN IX and X. They carry sensation. Inflammation of adeno
 
 Adenoids are subject to physiological enlargement in childhood. Certain children have a tendency to generalized lymphoid hyperplasia in which adenoids also take part. Recurrent attacks of rhinitis, sinusitis or chronic tonsillitis may cause chronic adenoid infection and hyperplasia of its lymphoid tissue.
 
-Allergy of the upper respiratory tract may also contrib-ute to the enlargement of adenoids.
+Allergy of the upper respiratory tract may also contribute to the enlargement of adenoids.
 
 ## CLINICAL FEATURES
 

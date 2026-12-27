@@ -36,7 +36,7 @@ Same as in submucous resection (SMR) operation (see Chapter 87).
 
 ## TECHNIQUE
 
-Inferior turbinate is fractured medially and upwards with a large periosteal elevator Nasoantral wall of the inferior meatus is perforated with a curved haemostat and then this opening is enlarged, forwards with Kerrison bone punch or reverse backbiting forceps and backwards with Luc or straight through-cut forceps. Opening should be 1.5—2 cm in diameter and as close to the floor of nose as possible (Fig. 85.1). Intrasinus pus/debris is removed by suction. Biopsy can also be taken. Packing into the sinus and nose may be required if there is severe bleeding.
+Inferior turbinate is fractured medially and upwards with a large periosteal elevator Nasoantral wall of the inferior meatus is perforated with a curved haemostat and then this opening is enlarged, forwards with Kerrison bone punch or reverse backbiting forceps and backwards with Luc or straight through-cut forceps. Opening should be 1.5–2 cm in diameter and as close to the floor of nose as possible (Fig. 85.1). Intrasinus pus/debris is removed by suction. Biopsy can also be taken. Packing into the sinus and nose may be required if there is severe bleeding.
 
 ## POSTOPERATIVE CARE
 

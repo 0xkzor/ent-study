@@ -28,11 +28,11 @@ It is tubercular in nature and is the result of(i) caries of cervical spine or (
 
 ## CLINICAL FEATURES
 
-The patient may complain of discomfort in throat. Dyspha- gia, though present, is not marked. Posterior pharyngeal wall shows a fluctuant swelling centrally or on one side of midline (Fig. 52.8). Neck may show tuberculous lymph nodes. In cases with caries of cervical spine, X-rays are diagnostic.
+The patient may complain of discomfort in throat. Dysphagia, though present, is not marked. Posterior pharyngeal wall shows a fluctuant swelling centrally or on one side of midline (Fig. 52.8). Neck may show tuberculous lymph nodes. In cases with caries of cervical spine, X-rays are diagnostic.
 
 ## TREATMENT
 
-1. Incision and drainage of abscess. It can be done through a verti- cal incision along the anterior border of sternomastoid (for low abscess) or along its posterior border (for high abscess).
+1. Incision and drainage of abscess. It can be done through a vertical incision along the anterior border of sternomastoid (for low abscess) or along its posterior border (for high abscess).
 
 [p. 314]
 
@@ -83,13 +83,13 @@ at the base of skull and its apex at the hyoid bone. RELATIONS (Figs 52.6, 52.7 
 
 Infection of parapharyngeal space can occur from:
 
-Acute and chronic infections of tonsil and adenoid, bursting of peritonsillar abscess.
+1. Pharynx: Acute and chronic infections of tonsil and adenoid, bursting of peritonsillar abscess.
 
-2. Teeth• Dental infection usually comes from the lower last molar tooth.
+2. Teeth: Dental infection usually comes from the lower last molar tooth.
 
-3. Ear. Bezold abscess and petrositis.
+3. Ear: Bezold abscess and petrositis.
 
-L Other spaces: Infections of parotid, retropharyngeal and submaxillary spaces.
+4. Other spaces: Infections of parotid, retropharyngeal and submaxillary spaces.
 
 5. External trauma: Penetrating injuries of neck, injection of local anaesthetic for tonsillectomy or mandibular nerve block.
 
@@ -127,7 +127,7 @@ Contrast-enhanced CT scan neck will reveal the extent of a lesion. Magnetic reso
 
 1. Systemic antibiotics: Intravenous antibiotics may become necessary to combat infection. Antibiotics should be able to affect both aerobic and anaerobic organisms. Antibiotics selected for treatment are amoxicillin— clavulanic acid, imipenem or meropenem along with clindamycin or metronidazole. Gentamicin is useful for Gram-negative bacteria. The sensitivity of an antibiotic should determine the selection of antibiotic.
 
-2. Drainage of abscess: This is usually done under general anaesthesia. If the trismus is marked, preoperative tracheostomy becomes mandatory. Abscess is drained by a horizontal incision, made 2—3 cm below the angle of mandible. Blunt dissection along the inner surface of medial pterygoid muscle towards styloid process is carried out and abscess evacuated. A drain is inserted. Transoral drainage should never be done due to danger of injury to great vessels which pass through this space.
+2. Drainage of abscess: This is usually done under general anaesthesia. If the trismus is marked, preoperative tracheostomy becomes mandatory. Abscess is drained by a horizontal incision, made 2–3 cm below the angle of mandible. Blunt dissection along the inner surface of medial pterygoid muscle towards styloid process is carried out and abscess evacuated. A drain is inserted. Transoral drainage should never be done due to danger of injury to great vessels which pass through this space.
 
 3. Visceral space: It is continuation of retropharyngeal space and ends at T4 level at the mediastinum. It contains larynx, pharynx, trachea, oesophagus and thyroid gland. Infections and trauma to its contained structures is the cause of infection. It should be treated with IV antibiotics to avoid laryngeal obstruction.
 

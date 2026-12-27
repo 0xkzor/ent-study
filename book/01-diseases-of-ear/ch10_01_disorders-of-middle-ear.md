@@ -118,13 +118,13 @@ H. influenzae or M. catarrhalis are isolated, antibiotics like amoxicillin clavu
 
 **Fig. 10.1 Treatment of acute otitis media.**
 
-Labels in the figure: Acute otitis media; Antibacterial therapy; Review after 48—72 h; Good response; Earache and fever; persist or increase; Another antibacterial; Continue the same; therapy for 10 days or; for 10 days; myringotomy and; culture and specific; antimicrobial for; 10 days; Complete; Persistent fluid but; Complete resolution; resolution; earache and fever abate; Periodic checks; for 12 weeks; Persistent; Complete resolution; effusion; (no effusion); Treat as otitis media; with effusion.
+Labels in the figure: Acute otitis media; Antibacterial therapy; Review after 48–72 h; Good response; Earache and fever; persist or increase; Another antibacterial; Continue the same; therapy for 10 days or; for 10 days; myringotomy and; culture and specific; antimicrobial for; 10 days; Complete; Persistent fluid but; Complete resolution; resolution; earache and fever abate; Periodic checks; for 12 weeks; Persistent; Complete resolution; effusion; (no effusion); Treat as otitis media; with effusion.
 
 ## ACUTE NECROTIZING OTITIS MEDIA
 
 It is a variety of acute suppurative otitis media, often seen in children suffering from measles, scarlet fever or influenza. Causative organism is ß-haemolytic streptococcus. There is rapid destruction of the whole of tympanic membrane with its annulus, mucosa of promontory, ossicular chain and even mastoid air cells. There is profuse otorrhoea. In these cases, healing is followed by fibrosis or ingrowth of squamous epithelium from the meatus (secondary acquired cholesteatoma).
 
-Treatment is early institution of antibacterial therapy. It is continued for at least 7—10 days, even if response is seen early. Cortical mastoidectomy may be indicated if medical treatment fails to control or the condition gets complicated by acute mastoiditis.
+Treatment is early institution of antibacterial therapy. It is continued for at least 7–10 days, even if response is seen early. Cortical mastoidectomy may be indicated if medical treatment fails to control or the condition gets complicated by acute mastoiditis.
 
 ## OTITIS MEDIA WITH EFFUSION
 
@@ -166,7 +166,7 @@ I. Malfunctioning of Eustachian Tube The causes:
 
 ## CLINICAL FEATURES
 
-1. Symptoms The disease affects children of 5—8 years of age. The symptoms include:
+1. Symptoms The disease affects children of 5–8 years of age. The symptoms include:
 
 (a) Hearing loss. This is the presenting and sometimes the only symptom. It is insidious in onset and rarely exceeds 40 dB. Deafness may pass unnoticed by the parents and may be accidentally discovered during audiometric screening tests.
 
@@ -176,7 +176,7 @@ I. Malfunctioning of Eustachian Tube The causes:
 
 2. Otoscopic Findings Tympanic membrane is often dull and opaque with loss of light reflex. It may appear yellow, grey or bluish in colour.
 
-Illin leash of blood vessels may be seen along the handle of malleus or at the periphery of tympanic membrane and differs from marked congestion of acute suppurative otitis media.
+Thin leash of blood vessels may be seen along the handle of malleus or at the periphery of tympanic membrane and differs from marked congestion of acute suppurative otitis media.
 
 Tympanic membrane may show varying degree of retraction. Sometimes, it may appear full or slightly bulging in its posterior part due to effusion.
 

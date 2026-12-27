@@ -46,6 +46,8 @@ Vagus nerve (X)
 
 *(no picture cut out for this figure: see the page picture [pages/p381.jpg](../../pages/p381.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p381.jpg](../../pages/p381.jpg))*
+
 [p. 382]
 
 ## ANTERIOR SUSPENSORY LIGAMENT
@@ -80,7 +82,7 @@ During thyroid surgery, these glands should be identified and preserved in benig
 
 ## STRAP MUSCLES AND THEIR NERVE SUPPLY
 
-Sternohyoid, sternothyroid and omohyoid muscles receive their motor nerve supply from the ansa hypoglossi, which supplies them in their lower half. If strap muscles need division for exposure of large goitres, they are tran-sected in their upper part to preserve their innervation.
+Sternohyoid, sternothyroid and omohyoid muscles receive their motor nerve supply from the ansa hypoglossi, which supplies them in their lower half. If strap muscles need division for exposure of large goitres, they are transected in their upper part to preserve their innervation.
 
 ## RIN TRIANGLE (OF LORE)
 

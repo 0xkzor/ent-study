@@ -36,7 +36,7 @@ Infective process runs along these cell tracts and reaches the petrous apex. Pat
 
 ### Clinical Features
 
-Gradenigo syndrome is the classical presentation, and consists of a triad of (i) external rectus palsy (Vlth nerve palsy), (ii) deep-seated ear or retro-orbital pain (Vth nerve involvement) and (iii) persistent ear discharge. It is uncommon to see the full triad these days.
+Gradenigo syndrome is the classical presentation, and consists of a triad of (i) external rectus palsy (VIth nerve palsy), (ii) deep-seated ear or retro-orbital pain (Vth nerve involvement) and (iii) persistent ear discharge. It is uncommon to see the full triad these days.
 
 Persistent ear discharge with or without deep-seated pain in spite of an adequate cortical or modified radical mastoidectomy also points to petrositis.
 
@@ -50,7 +50,7 @@ Cortical, modified radical or radical mastoidectomy is often required if not alr
 
 Transcochlear or translabyrinthine approach may be done, if hearing is already completely lost.
 
-Suitable intravenous antibacterial therapy should precede and follow surgical intervention. Most cases of acute petrositis can now be cured with antibacterial therapy alone. It should be given in initial high doses and [p. 96] continued for 4—5 days, even after complete disappearance of symptoms.
+Suitable intravenous antibacterial therapy should precede and follow surgical intervention. Most cases of acute petrositis can now be cured with antibacterial therapy alone. It should be given in initial high doses and [p. 96] continued for 4–5 days, even after complete disappearance of symptoms.
 
 ## C. FACIAL PARALYSIS
 
@@ -84,7 +84,7 @@ Aetiology The causes are:
 
 3. Surgical or accidental trauma to labyrinth.
 
-Clinical Features A part of membranous labyrinth is exposed and becomes sensitive to pressure changes. patient complains of transient vertigo often induced by pressure on tragus, cleaning the ear or while performing Val- salva manoeuvre.
+Clinical Features A part of membranous labyrinth is exposed and becomes sensitive to pressure changes. patient complains of transient vertigo often induced by pressure on tragus, cleaning the ear or while performing Valsalva manoeuvre.
 
 It is diagnosed by "fistula test" which can be performed in two ways.
 
@@ -122,7 +122,7 @@ Serous labyrinthitis, if not checked, may pass onto suppurative labyrinthitis wi
 
 Medical
 
-1. patient is put to bed, his head immobilized with the affected ear up.
+1. Patient is put to bed, his head immobilized with the affected ear up.
 
 2. Antibacterial therapy is given in full doses to control infection.
 
@@ -132,7 +132,7 @@ Medical
 
 Surgical. Cortical mastoidectomy (in acute mastoiditis) or modified radical mastoidectomy (in chronic middle ear infection or cholesteatoma) will often be required to treat the source of infection. Medical treatment should always precede surgical intervention.
 
-Diffuse Suppurative Labyrinthitis
+### Diffuse Suppurative Labyrinthitis
 
 This is diffuse pyogenic infection of the labyrinth with permanent loss of vestibular and cochlear functions.
 
@@ -192,7 +192,7 @@ Signs and symptoms of subdural abscess are due to (i) meningeal irritation, (ii)
 
 [p. 98]
 
-2. Cortical Venous Thrombophlebitis Veins over the cerebral hemisphere undergo thrombophlebitis leading to aphasia, hemiplegia and hemianopia. There may be Jack-sonian type of epileptic fits which may increase to give a picture of status epilepticus.
+2. Cortical Venous Thrombophlebitis Veins over the cerebral hemisphere undergo thrombophlebitis leading to aphasia, hemiplegia and hemianopia. There may be Jacksonian type of epileptic fits which may increase to give a picture of status epilepticus.
 
 3. Raised Intracranial Tension There is papilloedema, ptosis and dilated pupil (Illrd nerve involvement), and involvement of other cranial nerves. CT scan or MRI is required for diagnosis.
 

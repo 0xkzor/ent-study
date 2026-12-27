@@ -18,13 +18,13 @@ It may be viral, bacterial or syphilitic.
 
 1. Viral Labyrinthitis Viruses usually reach the inner ear by bloodstream affecting stria vascularis and then the endolymph and organ of Corti. Measles, mumps and cy-tomegaloviruses are well documented to cause labyrinthitis. Several other viruses, e.g. rubella, herpes zoster, herpes simplex, influenza and Epstein—Barr are clinically known to cause deafness but direct proof of their invasion of labyrinth is lacking.
 
-2. Bacterial Bacterial infections reach labyrinth through the middle ear (tympanogenic) or through CSF (menin-gogenic). Labyrinthitis as a complication of middle ear infection is discussed on page 49. SNHL following meningitis is a well-known clinical entity. Bacteria can invade the labyrinth along nerves, vessels, cochlear aqueduct or the endolymphatic sac. Membranous labyrinth is totally destroyed.
+2. Bacterial Bacterial infections reach labyrinth through the middle ear (tympanogenic) or through CSF (meningogenic). Labyrinthitis as a complication of middle ear infection is discussed on page 49. SNHL following meningitis is a well-known clinical entity. Bacteria can invade the labyrinth along nerves, vessels, cochlear aqueduct or the endolymphatic sac. Membranous labyrinth is totally destroyed.
 
-3. Syphilitic SNHL is caused both by congenital and ac- quired syphilis. Congenital syphilis is of two types: the early form, manifesting at the age of 2 or the late form, manifesting at the age of 8—20. Syphilitic involvement of the inner ear can cause:
+3. Syphilitic SNHL is caused both by congenital and acquired syphilis. Congenital syphilis is of two types: the early form, manifesting at the age of 2 or the late form, manifesting at the age of 8–20. Syphilitic involvement of the inner ear can cause:
 
 (a) Sudden SNHL, which may be unilateral or bilateral. The latter is usually symmetrical in high frequencies or is a flat type.
 
-(b) Méniére's syndrome with episodic vertigo, fluctuating hearing loss, tinnitus and aural fullness—a picture simulating Méniére's disease.
+(b) Ménière's syndrome with episodic vertigo, fluctuating hearing loss, tinnitus and aural fullness—a picture simulating Ménière's disease.
 
 [p. 39]
 
@@ -93,9 +93,9 @@ Various drugs and chemicals can damage the inner ear and cause SNHL, tinnitus an
 
 but, administered in large doses, can also damage the cochlea.
 
-Neomycin, kanamycin, amikacin, sisomycin and dihy-droslreptomycin are cochleotoxic. They cause selective destruction of outer hair cells, starting at the basal coil and progressing onto the apex of cochlea.
+Neomycin, kanamycin, amikacin, sisomycin and dihydrostreptomycin are cochleotoxic. They cause selective destruction of outer hair cells, starting at the basal coil and progressing onto the apex of cochlea.
 
-Paiients particularly at risk are those (a) impaired renal function, (b) elderly people older than the age of 65, (c) concomitantly receiving other ototoxic drugs, (d) who have already received aminoglycoside antibiotics, (e) who are receiving high dose• of ototoxic drugs with high serum level of drug and (f) who have genetic susceptibility to aminoglycosides. Here the antibiotic binds to the ribosome and interferes with protein synthesis, thus causing death of the cochlear cells.
+Patients particularly at risk are those (a) having impaired renal function, (b) elderly people older than the age of 65, (c) concomitantly receiving other ototoxic drugs, (d) who have already received aminoglycoside antibiotics, (e) who are receiving high doses of ototoxic drugs with high serum level of drug and (f) who have genetic susceptibility to aminoglycosides. Here the antibiotic binds to the ribosome and interferes with protein synthesis, thus causing death of the cochlear cells.
 
 Symptoms of ototoxicity, hearing loss, tinnitus and/or giddiness may manifest during treatment or after completion of the treatment (delayed toxicity).
 
@@ -123,7 +123,7 @@ Alcohol, tobacco and marijuana also cause damage to the inner ear.
 
 Hearing loss associated with exposure to noise has been well known in boiler makers, ironsmith and coppersmith, and artillery men. Lately, noise trauma has assumed greater significance because of its being an occupational hazard; the compensations asked for and the responsibilities thrust upon the employer and the employee to conserve hearing. Hearing loss caused by excessive noise can be divided into two groups:
 
-1. Acoustic Trauma Permanent damage to hearing can be caused by a single brief exposure to very intense sound without this being preceded by a temporary threshold shift (TTS). Also called impulse noise, such noise can arise from an explosion, gun fire or a powerful cracker and may reach or cross 140 dB. Noise level of a gun or rifle may reach 140—170 dB SPL (sound pressure level). Such brief and the loud noises mechanically damage organ of Corti, tear Reissner's membrane, rupture hair cells and by allowing mixing of perilymph and endolymph. A severe blast, in addition, may concomitantly damage the tympanic membrane and disrupt ossicles further adding conductive loss.
+1. Acoustic Trauma Permanent damage to hearing can be caused by a single brief exposure to very intense sound without this being preceded by a temporary threshold shift (TTS). Also called impulse noise, such noise can arise from an explosion, gun fire or a powerful cracker and may reach or cross 140 dB. Noise level of a gun or rifle may reach 140–170 dB SPL (sound pressure level). Such brief and the loud noises mechanically damage organ of Corti, tear Reissner's membrane, rupture hair cells and by allowing mixing of perilymph and endolymph. A severe blast, in addition, may concomitantly damage the tympanic membrane and disrupt ossicles further adding conductive loss.
 
 Impulse noise may be as brief as 0.2 ms. No impulse noise more than 140 dB (A) is permitted.
 
@@ -135,7 +135,7 @@ Impulse noise may be as brief as 0.2 ms. No impulse noise more than 140 dB (A) i
 
 The damage caused by noise trauma depends on several factors:
 
-(i) Frequency of noise: A frequency of 2000—3000 Hz causes more damage than lower or higher frequencies. (ii) Intensity and duration of noise: As the intensity increases, permissible time for exposure is reduced. Table 5.5 gives the permissible limits of time for various intensity levels for the safety of ear.
+(i) Frequency of noise: A frequency of 2000–3000 Hz causes more damage than lower or higher frequencies. (ii) Intensity and duration of noise: As the intensity increases, permissible time for exposure is reduced. Table 5.5 gives the permissible limits of time for various intensity levels for the safety of ear.
 
 (iii) Continuous vs interrupted noise. Continuous noise is more harmful.
 
@@ -196,6 +196,6 @@ hearing in noisy surroundings but no difficulty in day-to-day hearing. As the du
 
 NIHL causes damage to hair cells, starting in the basal turn of cochlea. Outer hair cells are affected before the inner hair cells.
 
-NIHL is preventable. Persons who have to work at places where noise is above 85 dB (A) should have preem-ployment and then annual audiograms for early detection. Ear protectors (ear plugs or ear muffs) should be used where noise levels exceed 85 dB (A). They provide protection up to 35 dB (see Table 5.7). If hearing impairment has already occurred, rehabilitation is similar to that employed for other SNHLs.
+NIHL is preventable. Persons who have to work at places where noise is above 85 dB (A) should have preemployment and then annual audiograms for early detection. Ear protectors (ear plugs or ear muffs) should be used where noise levels exceed 85 dB (A). They provide protection up to 35 dB (see Table 5.7). If hearing impairment has already occurred, rehabilitation is similar to that employed for other SNHLs.
 
 3. Nonauditory Effects of Noise Apart from hearing loss, noise can affect other systems of the body. It interferes with rest and sleep causing chronic fatigue and stress. Through activation of the autonomic nervous system and pituitary—adrenal axis, it causes annoyance and irritability. Hypertension and peptic ulcer have also been attributed to it. It also adversely affects task performance where communication through speech is required. Laryngeal problems have been noticed in workers who have to speak loudly in persistently noisy surroundings.

@@ -168,6 +168,10 @@ Structures seen are:
 
 *(no picture cut out for this figure: see the page picture [pages/p511.jpg](../../pages/p511.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p511.jpg](../../pages/p511.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p511.jpg](../../pages/p511.jpg))*
+
 (g) Foramen rotundum (inferolateral to superior orbital fissure).
 
 3. Lateral view: Lateral side of the skull lies against the film and X-ray beam is projected perpendicular from the other side. Structures seen are:
@@ -256,7 +260,7 @@ ENT. In a normal person, it shows:
 
 ![FIGURE 96.11](../../images/10-operative-surgery/ch96_p513_fig96-11.jpg)
 
-**Fig. 96.11 Open safety pin in the oesophagus. Note its point is di- rected downwards.**
+**Fig. 96.11 Open safety pin in the oesophagus. Note its point is directed downwards.**
 
 ![FIGURE 96.10](../../images/10-operative-surgery/ch96_p513_fig96-10.jpg)
 
@@ -291,6 +295,10 @@ Labels in the figure: (j) Cervical spine..
 2. Anteroposterior view of neck (Fig. 96.14): This view is useful to differentiate a foreign body of larynx from that of oesophagus. It is also done to see any compression
 
 **Fig. 96.13 Soft tissue radiograph lateral neck showing tracheal compression due to thyroid mass (arrow).**
+
+*(no picture cut out for this figure: see the page picture [pages/p514.jpg](../../pages/p514.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p514.jpg](../../pages/p514.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p514.jpg](../../pages/p514.jpg))*
 
@@ -336,7 +344,7 @@ CT uses collimated X-ray beams. When these beams pass through different tissues 
 
 **Fig. 96.19 PA chest In a child with a radiolucent foreign body (a peanut) In right bronchus. Note: (i) Collapse of right lung and shift of mediastinum to the same side. (ii) Raised dome of diaphragm on the right. (iii) Emphysema left lung.**
 
-absorbed. The degree of attenuation of these beams is expressed in Hounsfield units (Hu) after the name of its discoverer The degree of attenuation varies according to the tissues these beams pass through and thus produce images of different densities which vary from 1000 to + 1000 with, water being at 0 Hu, fat —80 to —100 Hu, and bone 100—400 Hu. By setting various window levels (bone window or soft tissue window) for different tissues, images can be evaluated better. The images taken from axial view can be reconstructed inlo coronal or sagittal planes. CT scans can be used to create very thin slices I — 1.5 mm Ibr precision. These high-resolution images are
+absorbed. The degree of attenuation of these beams is expressed in Hounsfield units (Hu) after the name of its discoverer The degree of attenuation varies according to the tissues these beams pass through and thus produce images of different densities which vary from 1000 to + 1000 with, water being at 0 Hu, fat —80 to —100 Hu, and bone 100–400 Hu. By setting various window levels (bone window or soft tissue window) for different tissues, images can be evaluated better. The images taken from axial view can be reconstructed inlo coronal or sagittal planes. CT scans can be used to create very thin slices I — 1.5 mm Ibr precision. These high-resolution images are
 
 [p. 516]
 
@@ -358,7 +366,7 @@ Labels in the figure: Hyoid bone; Thyroid cartilage; Dilated inferior part of ju
 
 Sometimes a contrast containing iodine material is also injected to better define blood vessels and tissues (contrast-enhanced images).
 
-Since CT scan uses X-ray beams, they produce effects of ionization radiation. Thinner The slices more is the radiation dose delivered and thus contraindicated in in preg- nancy
+Since CT scan uses X-ray beams, they produce effects of ionization radiation. Thinner The slices more is the radiation dose delivered and thus contraindicated in in pregnancy
 
 ![FIGURE 96.22](../../images/10-operative-surgery/ch96_p516_fig96-22.jpg)
 

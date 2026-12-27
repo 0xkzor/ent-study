@@ -8,7 +8,7 @@ Proptosis
 
 Competency covered EN 2.1
 
-Orbit has rigid walls; any space occupying lesion of the orbit causes eyeball to protrude forward or also displace in some other direction such as medially, laterally, upwards or downwards, depending on location of the lesion in the orbit. Proptosis should be differentiated from pseu-doproptosis, i.e. apparently proptosed eyeball though it is normal in position. This happens with enophthalmos of the contralateral eye due to previous forgotten trauma such as orbital blowout fractures. Lid retraction and high myopia can also make the eyeball look proptosed. Proptosis can be measured by exophthalmometer.
+Orbit has rigid walls; any space occupying lesion of the orbit causes eyeball to protrude forward or also displace in some other direction such as medially, laterally, upwards or downwards, depending on location of the lesion in the orbit. Proptosis should be differentiated from pseudoproptosis, i.e. apparently proptosed eyeball though it is normal in position. This happens with enophthalmos of the contralateral eye due to previous forgotten trauma such as orbital blowout fractures. Lid retraction and high myopia can also make the eyeball look proptosed. Proptosis can be measured by exophthalmometer.
 
 Anatomy of Orbit (Figs 41.1 A and B)
 
@@ -26,7 +26,7 @@ Labels in the figure: (A) Lesser wing of sphenoid; Superior orbital fissure; Gre
 
 [p. 247]
 
-Various types of dermoids arise from the sequestration of ectoderm in the sutures. Superficial dermoids include lines frontozygomatic, frontoethmoid and frontolacri-mal and deep dermoids from sphenoethmoid and sphenozygomatic sutures.
+Various types of dermoids arise from the sequestration of ectoderm in the sutures. Superficial dermoids include lines frontozygomatic, frontoethmoid and frontolacrimal and deep dermoids from sphenoethmoid and sphenozygomatic sutures.
 
 - Muscles. Rhabdomyosarcoma, hyperthyroidism.
 
@@ -68,7 +68,7 @@ Various conditions of concern to the ENT surgeon include orbital cellulitis or o
 
 Some important diseases are described below:
 
-1. Idiopathic orbital inflammation. As the name indicates, cause is uncertain. It may be diffuse or localized to specific structures in the orbit, e.g. muscles (myosi-tis), lacrimal gland, sclera (scleritis) or optic nerve (perineuritis). Patient complains of dull orbital pain especially on eye movements. Proptosis is seen in 70%-80% of patients. CT scan with enhancement shows enlargement of the affected structures. An important feature is the involvement of muscle and its tendon attached to the globe and differentiates it from thyroid-related disease where only muscle belly is involved but not its tendon. Biopsy shows nonspecific inflammation without evidence of vasculitis.
+1. Idiopathic orbital inflammation. As the name indicates, cause is uncertain. It may be diffuse or localized to specific structures in the orbit, e.g. muscles (myositis), lacrimal gland, sclera (scleritis) or optic nerve (perineuritis). Patient complains of dull orbital pain especially on eye movements. Proptosis is seen in 70%-80% of patients. CT scan with enhancement shows enlargement of the affected structures. An important feature is the involvement of muscle and its tendon attached to the globe and differentiates it from thyroid-related disease where only muscle belly is involved but not its tendon. Biopsy shows nonspecific inflammation without evidence of vasculitis.
 
 ### Treatment
 
@@ -89,6 +89,10 @@ Some important diseases are described below:
 
 *(no picture cut out for this figure: see the page picture [pages/p247.jpg](../../pages/p247.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p247.jpg](../../pages/p247.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p247.jpg](../../pages/p247.jpg))*
+
 Labels in the figure: Proptosis and lateral displacement of eye allergic fungal.
 
 [p. 248]
@@ -99,7 +103,7 @@ is oral steroids. In some cases, immunosuppression with cyclophosphamide, cyclos
 
 Patient is hyperthyroid but sometimes euthyroid or even hypothyroid. Lid retraction and lid lag may be present with chemosis and lid oedema. CT scan is useful to differentiate it from idiopathic orbital inflammation (vide supra). Visual loss can occur. Extreme proptosis causes corneal ulceration and may require orbital decompression which nowadays can be done endoscopically through the nose.
 
-3. Haemangioma of orbit. It can be cavernous or capillary. Cavernous haemangioma is the most common benign tumour in adults. It is more common in females in the age group of 18—67 years. It manifests as painless, progressive, unilateral proptosis. CT/MRI reveals a round or oval mass without associated inflammation or infiltration around it. It is an encapsulated intraconal mass and enhances on i.v. contrast. Treatment is complete excision with its capsule by lateral orbitotomy.
+3. Haemangioma of orbit. It can be cavernous or capillary. Cavernous haemangioma is the most common benign tumour in adults. It is more common in females in the age group of 18–67 years. It manifests as painless, progressive, unilateral proptosis. CT/MRI reveals a round or oval mass without associated inflammation or infiltration around it. It is an encapsulated intraconal mass and enhances on i.v. contrast. Treatment is complete excision with its capsule by lateral orbitotomy.
 
 4. Capillary haemangioma. It is the most common tumour of orbit in infants and children. May be isolated or associated with a lesion on the upper lid or elsewhere on the skin. Most of them involute by age 7. CT/ MRI with contrast is diagnostic. Tumour is nonencapsulated and infiltrates the surrounding structures. Local or systemic steroids help to involute the mass. Total excision is not possible.
 
@@ -113,7 +117,7 @@ Patient is hyperthyroid but sometimes euthyroid or even hypothyroid. Lid retract
 
 7. Lymphoma (Fig. 41.4). It is the most common malignant tumour of adults. It may be isolated or associated with systemic disease. Most of the patients are between the ages of 50 and 70 years with female preponderance. It presents as painless progressive exophthalmos. Usually lesions are located anteriorly and can be palpated or seen under the conjunctiva. Most of them are extraconal. CT shows a homogenous tumour without bone involvement. Biopsy is necessary to differentiate it from the benign lymphoid or other tumours. Isolated lymphoma can be treated by radiation alone while systemic ones require chemotherapy in addition to orbital radiation.
 
-8. Rhabdomyosarcoma. It is the most common primary malignant tumour of orbit in children and is usually seen at 6—7 years of age. It can occur even in the newborn. It presents as painless but progressive proptosis and can spread to the adjoining paranasal sinuses. It may be intraconal or extraconal. CT is helpful in diagnosis. Biopsy should be taken. Treatment is radiation and chemotherapy. Five-year survival of 90% can be achieved in localized disease.
+8. Rhabdomyosarcoma. It is the most common primary malignant tumour of orbit in children and is usually seen at 6–7 years of age. It can occur even in the newborn. It presents as painless but progressive proptosis and can spread to the adjoining paranasal sinuses. It may be intraconal or extraconal. CT is helpful in diagnosis. Biopsy should be taken. Treatment is radiation and chemotherapy. Five-year survival of 90% can be achieved in localized disease.
 
 9. Dermoid cyst. It is the most common benign tumour of orbit in children. It is due to the trapped ectoderm that occurs at suture lines during development. Deep dermoids of orbit arise from the sphenoethmoid or sphenozygomatic sutures. They may remain asymptomatic till adult age. They present with painless, progressive proptosis with globe displacement. CT orbit may show a cyst with pressure effects (Fig. 41.5). Large cysts may communicate with temporal fossa, paranasal sinuses or the cranial cavity. Treatment is surgical excision.
 

@@ -16,7 +16,7 @@ Acute rhinitis can be viral, bacterial or irritative type.
 
 1. Common Cold (Coryza)
 
-- Aetiology. It is caused by a virus. The infection is usually contracted through airborne droplets. Several viruses (adenovirus, picornavirus and its subgroups such as rhinovirus, coxsackievirus and enteric cytopathic human orphan virus) are responsible. Incubation period is 1—4 days and illness lasts for 2—3 weeks.
+- Aetiology. It is caused by a virus. The infection is usually contracted through airborne droplets. Several viruses (adenovirus, picornavirus and its subgroups such as rhinovirus, coxsackievirus and enteric cytopathic human orphan virus) are responsible. Incubation period is 1–4 days and illness lasts for 2–3 weeks.
 
 Clinical features. To begin with, there is burning sensation at the back of nose soon followed by nasal stuffiness, rhinorrhoea and sneezing. The patient feels chilly and there is low-grade fever. Initially, nasal discharge is watery and profuse but may become mucopurulent due to secondary bacterial invasion.
 
@@ -24,15 +24,15 @@ Secondary invaders include Streptococcus haemolyticus, Pneumococcus, Staphylococ
 
 Treatment. Bed rest is essential to cut down the course of illness. Plenty of fluids are encouraged. Symptoms can be easily controlled with antihistaminics and nasal decongestants. Analgesics are useful to relieve headache, fever and myalgia. Nonaspirin containing analgesics are preferable as aspirin causes increased shedding of virus. Antibiotics are required when secondary infection supervenes.
 
-- Complications. The disease is usually self-limiting and resolves spontaneously after 2—3 weeks, but occasionally, complications such as sinusitis, pharyngitis, tonsillitis, bronchitis, pneumonia and otitis media may result.
+- Complications. The disease is usually self-limiting and resolves spontaneously after 2–3 weeks, but occasionally, complications such as sinusitis, pharyngitis, tonsillitis, bronchitis, pneumonia and otitis media may result.
 
 2. Influenzal Rhinitis Influenza viruses A, B or C are responsible. Symptoms and signs are similar to those of common cold. Complications due to bacterial invasion are common.
 
-3. Rhinitis Associated With Exanthemas Measles, rubella and chickenpox are often associated with rhinitis which precedes exanthemas by 2—3 days. Secondary infection and complications are more frequent and severe.
+3. Rhinitis Associated With Exanthemas Measles, rubella and chickenpox are often associated with rhinitis which precedes exanthemas by 2–3 days. Secondary infection and complications are more frequent and severe.
 
 4. Covid-19 Virus/infection Covid-19 stands for Coronavirus disease which came up in the year 2019. It originated in Wuhan (China) and spread globally. So far it claimed more than 4 million cases all over the world. -Ihe virus spreads by droplet infection and is also airborne.
 
-The incubation period is 2—14 days of exposure.
+The incubation period is 2–14 days of exposure.
 
 Early symptoms are same as in other virus infections. It starts as common cold with fever, running nose, sore throat, and cough. There is also fatigue, myalgia and headache. Some cases get nausea, vomiting and diarrhoea. While others, though less common, get loss of smell and taste, and sensorineural hearing loss.
 
@@ -62,7 +62,7 @@ Vaccinated persons do not get Corona, or the attack is less severe.
 
 ### Diagnosis
 
-1. Rapid antigen test It detects Covid-19 virus pre-term. The swab is taken from nose or nasopharynx or oropharynx and tested for Covid-19 antigen. The result is available in 1—2 hours.
+1. Rapid antigen test It detects Covid-19 virus pre-term. The swab is taken from nose or nasopharynx or oropharynx and tested for Covid-19 antigen. The result is available in 1–2 hours.
 
 2. RT-PCR test: It is the gold standard, but result is only available in 24 hours. It is also tested through swab taken from nose, nasopharynx or oropharynx. A positive test is certain of Covid-19 infection, but a negative test does not rule it out Covid. The test is positive even if the patient has recovered from disease.
 
@@ -200,13 +200,13 @@ Aetiology (Remember Mnemonic HERNIA) The exact cause is not known. Various theor
 
 Pathology Ciliated columnar epithelium is lost and is replaced by stratified squamous type. There is atrophy of seromucinous glands, venous blood sinusoids and nerve elements. Arteries in the mucosa, periosteum and bone show obliterative endarteritis. The bone of turbinates undergoes resorption causing widening of nasal chambers. Paranasal sinuses are small due to their arrested development.
 
-Clinical Features Disease is commonly seen in females and starts around puberty. There is foul smell from the nose making the patient a social outcast though the patient himself is unaware of the smell due to marked anosmia (merci-ful anosmia) which accompanies these degenerative changes. The patient may complain of nasal obstruction in spite of unduly wide nasal chambers (Paradoxical nasal obstruction). This is due to degenerative changes in the sensory nerves of the nasal mucosa which cannot sense airflow. Epistaxis may occur when the crusts are removed. Examination shows nasal cavity to be full of greenish or greyish black dry crusts covering the turbinates and septum. Attempts to remove them may cause bleeding. When the crusts have been removed, nasal cavities appear roomy with atrophy of turbinates so much so that the posterior wall of nasopharynx can be easily seen. Nasal turbinates may be reduced to mere ridges. Nasal mucosa appears pale. Septal perforation and dermatitis of nasal vestibule may be present. Nose may show a saddle deformity.
+Clinical Features Disease is commonly seen in females and starts around puberty. There is foul smell from the nose making the patient a social outcast though the patient himself is unaware of the smell due to marked anosmia (merciful anosmia) which accompanies these degenerative changes. The patient may complain of nasal obstruction in spite of unduly wide nasal chambers (Paradoxical nasal obstruction). This is due to degenerative changes in the sensory nerves of the nasal mucosa which cannot sense airflow. Epistaxis may occur when the crusts are removed. Examination shows nasal cavity to be full of greenish or greyish black dry crusts covering the turbinates and septum. Attempts to remove them may cause bleeding. When the crusts have been removed, nasal cavities appear roomy with atrophy of turbinates so much so that the posterior wall of nasopharynx can be easily seen. Nasal turbinates may be reduced to mere ridges. Nasal mucosa appears pale. Septal perforation and dermatitis of nasal vestibule may be present. Nose may show a saddle deformity.
 
 Atrophic changes may also be seen in the pharyngeal mucosa which may appear dry and glazed with crusts (atrophic pharyngitis, p. 302).
 
 Similar changes may occur in the larynx with cough and hoarse voice (atrophic laryngitis).
 
-Hearing impairment may be noticed because of obstruction to Eustachian tube and middle ear effusion. Paranasal sinuses are usually small and underdevel-oped with thick walls. They appear opaque on X-ray. Antral wash is difficult to perform due to thick walls of the sinuses.
+Hearing impairment may be noticed because of obstruction to Eustachian tube and middle ear effusion. Paranasal sinuses are usually small and underdeveloped with thick walls. They appear opaque on X-ray. Antral wash is difficult to perform due to thick walls of the sinuses.
 
 Prognosis The disease persists for years but there is a tendency to recover spontaneously in middle age.
 

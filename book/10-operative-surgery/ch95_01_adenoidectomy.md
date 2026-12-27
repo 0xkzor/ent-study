@@ -66,6 +66,10 @@ l, Haemorrhage: It is usually seen during the immediate postoperative period. No
 
 *(no picture cut out for this figure: see the page picture [pages/p508.jpg](../../pages/p508.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p508.jpg](../../pages/p508.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p508.jpg](../../pages/p508.jpg))*
+
 rate is another indicator. Treatment is same as for preoperative haemorrhage. Postnasal pack under general anaesthesia is often required.
 
 2. Injury to eustachian tube opening.

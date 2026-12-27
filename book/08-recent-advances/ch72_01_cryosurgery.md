@@ -16,7 +16,7 @@ Freezing causes cell death through several mechanisms:
 
 1. Dehydration The pure water inside and outside the cell crystallizes with consequent rise in the concentration of electrolytes. The pH of the medium also changes as the buffering substances crystallize out. Urea and dissolved gases also reach toxic concentrations and cause cell death.
 
-2. Denaturation Cell membranes are made up of lipo-proteins. Their denaturation makes cell membrane per-meable to cations. Thawing of cells, now engorged with cations result in cell lysis.
+2. Denaturation Cell membranes are made up of lipoproteins. Their denaturation makes cell membrane per-meable to cations. Thawing of cells, now engorged with cations result in cell lysis.
 
 3. Thermal Shock This arrests the respiratory function of cell.
 
@@ -26,7 +26,7 @@ Freezing causes cell death through several mechanisms:
 
 ## TECHNIQUE
 
-Cryotherapy can be applied under local or light general anaesthesia. Sometimes, no anaesthesia is used as freezing itself causes numbness. The area to be frozen should be insulated. A suitable cryoprobe is applied into or upon the tissues and the latter frozen quickly for 3-8 min and then allowed to thaw slowly. The procedure is repeated once or twice. Area frozen should include a margin of normal tissue. A thermocouple can be implanted to ensure freezing at an adequate depth. After cryotherapy, the area is allowed to heal by secondary intention. The necrotic slough falls off in 3—6 weeks. Repeat cycles of cryotherapy may be required to achieve the desired result.
+Cryotherapy can be applied under local or light general anaesthesia. Sometimes, no anaesthesia is used as freezing itself causes numbness. The area to be frozen should be insulated. A suitable cryoprobe is applied into or upon the tissues and the latter frozen quickly for 3-8 min and then allowed to thaw slowly. The procedure is repeated once or twice. Area frozen should include a margin of normal tissue. A thermocouple can be implanted to ensure freezing at an adequate depth. After cryotherapy, the area is allowed to heal by secondary intention. The necrotic slough falls off in 3–6 weeks. Repeat cycles of cryotherapy may be required to achieve the desired result.
 
 ## USES OF CRYOTHERAPY
 

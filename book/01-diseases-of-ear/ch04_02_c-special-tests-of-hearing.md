@@ -6,7 +6,7 @@
 
 1. Recruitment
 
-It is a phenomenon of abnormal growth of loudness. The ear which does not hear low-intensity sound begins to hear greater intensity sounds as loud as or even louder than a normal hearing ear. Thus, a loud sound which is tolerable in normal ear may grow to abnormal levels of loudness in the recruiting ear and thus becomes intolerable. The patients with recruitment are poor candidates for hearing aids. Recruitment is typically seen in lesions of the cochlea (e.g. Méniére's disease and presbycusis) and thus helps to differentiate a cochlear from a retrocochlear SN hearing loss.
+It is a phenomenon of abnormal growth of loudness. The ear which does not hear low-intensity sound begins to hear greater intensity sounds as loud as or even louder than a normal hearing ear. Thus, a loud sound which is tolerable in normal ear may grow to abnormal levels of loudness in the recruiting ear and thus becomes intolerable. The patients with recruitment are poor candidates for hearing aids. Recruitment is typically seen in lesions of the cochlea (e.g. Ménière's disease and presbycusis) and thus helps to differentiate a cochlear from a retrocochlear SN hearing loss.
 
 Alternate binaural loudness balance test (ABLB) test is used to detect recruitment in unilateral cases. A tone, say of 1000 Hz, is played alternately to the normal and the affected ear and the intensity in the affected ear is adjusted to match the loudness in normal ear. The test is started at 20 dB above the threshold of deaf ear and then repeated at every 20 dB rise until the loudness is matched or the limits of audiometer reached. In conductive and neural deafness, the initial difference is maintained throughout while in cochlear lesions, partial, complete or over-recruitment may be seen (Fig. 4.8).
 
@@ -34,11 +34,11 @@ A tone of 4000 Hz is presented at 5 dB above the patient's threshold of hearing,
 
 It is an objective test which measures electrical activity in the auditory pathways in response to auditory stimuli. It requires special equipment with an averaging computer. There are several components of evoked electric response but only two have gained clinical acceptance. They are as follows:
 
-(a) Electrocochleography (EcoG): It measures electrical potentials arising in the cochlea and CN VIII in response to auditory stimuli within first 5 ms. The response is in the form of three phenomena: cochlear microphonics, summating potentials and the action potential of VIIIth nerve. The recording electrode is usually a thin needle passed through the tympanic membrane onto the promontory. In adults, it can be done under local anaesthesia but in children or anx-ious persons sedation or general anaesthesia is required. Sedation does not interfere in these responses.
+(a) Electrocochleography (EcoG): It measures electrical potentials arising in the cochlea and CN VIII in response to auditory stimuli within first 5 ms. The response is in the form of three phenomena: cochlear microphonics, summating potentials and the action potential of VIIIth nerve. The recording electrode is usually a thin needle passed through the tympanic membrane onto the promontory. In adults, it can be done under local anaesthesia but in children or anxious persons sedation or general anaesthesia is required. Sedation does not interfere in these responses.
 
 ![FIGURE 4.9](../../images/01-diseases-of-ear/ch04_p031_fig4-9.jpg)
 
-**Fig. 4.9 Electrocochleography. (A) Normal ear. (B) Ear with the Méniére's disease. Voltage of summating potential (SP) is compared to that of action potential (AP). Normally SP is 30% of AP. This ratio is enhanced in Méniére's disease.**
+**Fig. 4.9 Electrocochleography. (A) Normal ear. (B) Ear with the Ménière's disease. Voltage of summating potential (SP) is compared to that of action potential (AP). Normally SP is 30% of AP. This ratio is enhanced in Ménière's disease.**
 
 Labels in the figure: Stimulus; o; Baseline; Milliseconds; B.
 
@@ -94,9 +94,9 @@ Types of OAEs Broadly, OAEs are of two types: spontaneous and evoked. The latter
 
 (a) Spontaneous OAEs: They are present in healthy normal hearing persons where hearing loss does not exceed 30 dB. They may be absent in 50% of normal persons.
 
-(b) Evoked OAEs: They are further divided into two types depending on the sound stimulus used to elicit them. (i) Transient evoked OAEs (TEOAEs): Evoked by clicks. A series of click stimuli are presented at 80—85 dB sound pressure level and response recorded.
+(b) Evoked OAEs: They are further divided into two types depending on the sound stimulus used to elicit them. (i) Transient evoked OAEs (TEOAEs): Evoked by clicks. A series of click stimuli are presented at 80–85 dB sound pressure level and response recorded.
 
-(ii) Distortion product OAEs: Two tones are simultaneously presented to the cochlea to produce distortion products. They have been used to test hearing in the range of 1000—8000 Hz.
+(ii) Distortion product OAEs: Two tones are simultaneously presented to the cochlea to produce distortion products. They have been used to test hearing in the range of 1000–8000 Hz.
 
 Uses
 

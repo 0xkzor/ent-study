@@ -42,19 +42,17 @@ Tl weighted T 2 weighted
 
 **Fig. 96.28 CT scan showing allergic fungal sinusitis both sides.**
 
-Fig. 96.30 CT scan showing foreign body in oesophagus (white ar-
-
 ![FIGURE 96.29](../../images/10-operative-surgery/ch96_p518_fig96-29.jpg)
 
 **Fig. 96.29 Elongated styloid process seen bilaterally (arrows).**
 
-![FIGURE 96.31](../../images/10-operative-surgery/ch96_p518_fig96-31.jpg)
-
-**Fig. 96.31 Foreign body oesophagus. Same patient as in**
-
 ![FIGURE 96.30](../../images/10-operative-surgery/ch96_p518_fig96-30.jpg)
 
-**Fig. 96.30.**
+**Fig. 96.30 CT scan showing foreign body in oesophagus (white arrow).**
+
+![FIGURE 96.31](../../images/10-operative-surgery/ch96_p518_fig96-31.jpg)
+
+**Fig. 96.31 Foreign body oesophagus. Same patient as in Fig. 96.30.**
 
 [p. 519]
 
@@ -106,17 +104,19 @@ Positron emission tomography (PET) is based on the fact that metabolically activ
 
 PET is used to detect cancerous area and secondaries.
 
-- It defines early, small deposits In lymph nodes.
+- It defines early, small deposits in lymph nodes.
 
-- Used to define occult primary Used postradiotherapy for recurrence, residual disease or metastasis.
+- Used to define occult primary.
 
-PET has also been used in research to study' physiologi-callY' active centre when a particular area is stimulated.
+- Used postradiotherapy for recurrence, residual disease or metastasis.
+
+- PET has also been used in research to study physiologically active centre when a particular area is stimulated.
 
 ## DISADVANTAGES
 
 - Inflammatory tissue is also avid for glucose and may be mistaken for cancer. In postradiation cases, PET is preferably done after 4 months.
 
-Glucose saturated tissues do not takes up the traces, hence it is done in fasting condition to increase avidity for glucose.
+- Glucose saturated tissues do not takes up the traces, hence it is done in fasting condition to increase avidity for glucose.
 
 **Table 96.1: Appearance of different tissues on T1 and T2 weighted images**
 

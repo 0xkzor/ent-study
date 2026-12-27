@@ -4,8 +4,6 @@
 
 ## LINING MEMBRANE OF INTERNAL NOSE
 
-L_
-
 1. Vestibule It is lined by skin containing hair, hair follicles and sebaceous glands.
 
 2. Olfactory Region Upper one-third of lateral wall (up to superior concha), corresponding part of the nasal septum and the roof of nasal cavity form the olfactory region. Here, mucous membrane is paler in colour.
@@ -14,13 +12,13 @@ L_
 
 ## NERVE SUPPLY
 
-1. Olfactory Nerves They carry the sense of smell and supply olfactory region of nose. They are the central filaments of the olfactory cells and are arranged into 12—20 nerves which pass through the cribriform plate and end in the olfactory bulb. These nerves can carry sheaths of dura, arachnoid and pia with them into the nose. Injury to these nerves can open CSF space leading to CSF rhinorrhoea or meningitis (Fig. 23.10).
+1. Olfactory Nerves They carry the sense of smell and supply olfactory region of nose. They are the central filaments of the olfactory cells and are arranged into 12–20 nerves which pass through the cribriform plate and end in the olfactory bulb. These nerves can carry sheaths of dura, arachnoid and pia with them into the nose. Injury to these nerves can open CSF space leading to CSF rhinorrhoea or meningitis (Fig. 23.10).
 
 ![FIGURE 23.10](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch23_p160_fig23-10.jpg)
 
 **Fig. 23.10 Nerve supply of nose. (A) Lateral wall. Sphenopalatine ganglion situated at the posterior end of middle turbinate supplies most of posterior two-thirds of nose. (B) Nerves on the medial wall.**
 
-Labels in the figure: Olfactory bulb; Olfactory nerves; Ant. ethmoidal; nerve; 2; Branches of; Infraorbital; sphenopalatine; nerve; ganglion; Olfactory nerves; Ant. ethmoidal; nerve; Nasopalatine; nerve; Infraorbital; nerve; Greater palatine; nerve.
+Labels in the figure: Olfactory bulb; Olfactory nerves; Ant. ethmoidal nerve; Infraorbital nerve; A; Branches of sphenopalatine ganglion; Olfactory nerves; Ant. ethmoidal nerve; Infraorbital nerve; B; Nasopalatine nerve; Greater palatine nerve.
 
 2. Nerves of Common Sensation They are:
 

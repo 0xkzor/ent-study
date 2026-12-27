@@ -48,7 +48,7 @@ General anaesthesia is preferred though this procedure can be performed under lo
 
 ## POSITION
 
-Patient lies supine. Head is elevated by 10—15 cm by placing a pillow under the occiput or by raising head flap of the operation table. Neck is flexed on thorax and the head extended on atlanto-occipital joint (barking-dog position).
+Patient lies supine. Head is elevated by 10–15 cm by placing a pillow under the occiput or by raising head flap of the operation table. Neck is flexed on thorax and the head extended on atlanto-occipital joint (barking-dog position).
 
 ## PROCEDURE
 
@@ -74,7 +74,11 @@ A right-angled telescope can be used to see the undersurface of vocal cords and 
 
 *(no picture cut out for this figure: see the page picture [pages/p498.jpg](../../pages/p498.jpg))*
 
-Labels in the figure: 10—15 cm.
+*(no picture cut out for this figure: see the page picture [pages/p498.jpg](../../pages/p498.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p498.jpg](../../pages/p498.jpg))*
+
+Labels in the figure: 10–15 cm.
 
 ## POSTOPERATIVE CARE
 

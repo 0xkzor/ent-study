@@ -16,7 +16,7 @@ Benign lesions are usually smooth, localized and covered with mucous membrane. M
 
 1. Squamous Papilloma Verrucous lesions similar to skin warts can arise from the nasal vestibule or lower part of nasal septum. They may be single or multiple, pedunculated or sessile (Fig. 39.1). Treatment is local excision with cauterization of the base to prevent recurrence. They can also be treated by cryosurgery or the laser.
 
-2. Inverted Papilloma (Transitional Cell Papilloma or Ringertz Tumour or Schneiderian Papilloma) It is a tumour of the nonolfactory mucosa of nose (also called Schneiderian membrane) and paranasal sinuses. Most common site of origin is lateral wall of nose in the middle meatus; less commonly it arises from the maxillary, frontal or sphenoid sinus (Figs 39.2 and 39.3). It is so named because hyperplastic papillomatous tissue grows into the stroma rather than in exophytic manner (Fig. 39.4). Human papilloma virus is thought to be responsible for its aetiology. Clinically, men are affected more than women in the age group of 40—70. It is almost always unilateral and presents with nasal obstruction, nasal discharge and epistaxis. It can invade sinuses or orbit. Orbital involvement causes proptosis, diplopia and lacrimation.
+2. Inverted Papilloma (Transitional Cell Papilloma or Ringertz Tumour or Schneiderian Papilloma) It is a tumour of the nonolfactory mucosa of nose (also called Schneiderian membrane) and paranasal sinuses. Most common site of origin is lateral wall of nose in the middle meatus; less commonly it arises from the maxillary, frontal or sphenoid sinus (Figs 39.2 and 39.3). It is so named because hyperplastic papillomatous tissue grows into the stroma rather than in exophytic manner (Fig. 39.4). Human papilloma virus is thought to be responsible for its aetiology. Clinically, men are affected more than women in the age group of 40–70. It is almost always unilateral and presents with nasal obstruction, nasal discharge and epistaxis. It can invade sinuses or orbit. Orbital involvement causes proptosis, diplopia and lacrimation.
 
 On nasal endoscopy, it presents as a pale polypoidal mass resembling a simple nasal polyp or polypi.
 
@@ -112,9 +112,9 @@ p. 289).
 
 [p. 239]
 
-Grossly, it presents as a slaty-grey or bluish-black polypoid mass. Within the nasal cavity, most frequent site is anterior part of nasal septum followed by middle and inferior turbinate. Amelanotic varieties are nonpigmented. Tumour spreads by lymphatics and bloodstream. Cervical nodal metastases may be present at the time of initial examination. Treatment is wide surgical excision. Immuno-logical defences of the patient play a great role in the control of this disease. Radiotherapy and chemotherapy suppress the immune processes and are avoided. A 5-year survival rate of 30% can be expected after wide surgical excision.
+Grossly, it presents as a slaty-grey or bluish-black polypoid mass. Within the nasal cavity, most frequent site is anterior part of nasal septum followed by middle and inferior turbinate. Amelanotic varieties are nonpigmented. Tumour spreads by lymphatics and bloodstream. Cervical nodal metastases may be present at the time of initial examination. Treatment is wide surgical excision. Immunological defences of the patient play a great role in the control of this disease. Radiotherapy and chemotherapy suppress the immune processes and are avoided. A 5-year survival rate of 30% can be expected after wide surgical excision.
 
-3. Esthesioneuroblastoma (Syn. Olfactory Neuroblastoma) Also called olfactory placode tumour as it arises from the olfactory epithelium in the upper third of nose. Bimodal peaks of incidence at 10—20 and 50-60 years are seen. Most common symptoms are unilateral nasal obstruction and epistaxis. When tumour invades orbit and the surrounding structures, other symptoms like proptosis, headache, epiphora, diplopia and blurred vision can also arise. Lymph node metastases in the neck can occur in 100/0-150/0.
+3. Esthesioneuroblastoma (Syn. Olfactory Neuroblastoma) Also called olfactory placode tumour as it arises from the olfactory epithelium in the upper third of nose. Bimodal peaks of incidence at 10–20 and 50-60 years are seen. Most common symptoms are unilateral nasal obstruction and epistaxis. When tumour invades orbit and the surrounding structures, other symptoms like proptosis, headache, epiphora, diplopia and blurred vision can also arise. Lymph node metastases in the neck can occur in 100/0-150/0.
 
 Intranasal or endoscopic examination of nose reveals a friable cherry red, polypoidal mass in the upper third of nasal cavity. It is a vascular tumour and biopsy should not be immediately attempted unless imaging studies have been done.
 
@@ -140,7 +140,7 @@ Craniofacial resection is done by osteoplastic flap exposing the anterior crania
 
 These days endoscopic approach has been successfully used to remove these tumours and even their intracranial extension with repair of skull base defect.
 
-4. Haemangiopericytoma It is a rare tumour of vascular origin. It arises from the pericyte—a cell surrounding the capillaries. It is usually seen in the age group of 60—70 and presents with epistaxis. Brisk bleeding may occur on biopsy. The tumour may be benign or malignant but it cannot be distinguished histologically. Treatment is wide surgical excision. Radiotherapy is used for inoperable or recurrent lesions.
+4. Haemangiopericytoma It is a rare tumour of vascular origin. It arises from the pericyte—a cell surrounding the capillaries. It is usually seen in the age group of 60–70 and presents with epistaxis. Brisk bleeding may occur on biopsy. The tumour may be benign or malignant but it cannot be distinguished histologically. Treatment is wide surgical excision. Radiotherapy is used for inoperable or recurrent lesions.
 
 5. Lymphoma Rarely a non-Hodgkin lymphoma presents on the septum.
 

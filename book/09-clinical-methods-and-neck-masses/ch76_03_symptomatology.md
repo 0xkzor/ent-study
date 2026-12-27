@@ -160,7 +160,7 @@ can be used. It is passed through the nose under local anaesthesia and gives a g
 
 (b) Rigid endoscopy: For this purpose, a rigid fibreoptic telescope is used. It gives a clear, wide-angle view of the larynx and laryngopharynx. It is also an outdoor procedure. Local anaesthesia may be required for patients with an active gag reflex.
 
-Stroboscopy: A stroboscope is a device which emits light in pulses, the frequency of which can be set by the examiner. If frequency of pulses is same at which vocal cords are moving, the latter appear stationary giving more time to study the cord. If frequency of pulses is more or less than that of vocal cord movements, the cords are seen in slow motion. Stroboscopes are synchro-nized with rigid or fibreoptic endoscopes and the vocal cord movements can be recorded on video (video stroboscopy). Stroboscopy has been found very useful in diagnosis of laryngeal paralysis, completeness of glottic closure during phonation, very small early laryngeal cancer, vocal cord scarring, laryngeal cyst versus polyp and sulcus vocalis.
+Stroboscopy: A stroboscope is a device which emits light in pulses, the frequency of which can be set by the examiner. If frequency of pulses is same at which vocal cords are moving, the latter appear stationary giving more time to study the cord. If frequency of pulses is more or less than that of vocal cord movements, the cords are seen in slow motion. Stroboscopes are synchronized with rigid or fibreoptic endoscopes and the vocal cord movements can be recorded on video (video stroboscopy). Stroboscopy has been found very useful in diagnosis of laryngeal paralysis, completeness of glottic closure during phonation, very small early laryngeal cancer, vocal cord scarring, laryngeal cyst versus polyp and sulcus vocalis.
 
 4. Assessment of Voice
 
@@ -216,7 +216,7 @@ Lymph nodes of the head and neck.
 
 1. Nodes of Upper Horizontal Chain
 
-(a) Submental nodes: They lie on the mylohyoid muscle in the submental triangle. 2—8 in number.
+(a) Submental nodes: They lie on the mylohyoid muscle in the submental triangle. 2–8 in number.
 
 Afferents come from the chin, middle part of lower lip, anterior gums, antertor floor of mouth and tip of tongue.
 

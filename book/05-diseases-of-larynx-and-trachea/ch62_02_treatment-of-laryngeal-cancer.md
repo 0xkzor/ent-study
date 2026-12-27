@@ -122,7 +122,7 @@ I, Oesophageal Speech In this, the patient is taught to air and hold it in the u
 
 Artificial Larynx It is used in those who fail to learn Oesophageal speech.
 
-Electrolarynx: It is a transistorized, battery-operated portable device. Its vibrating disc is held against the soil tissues of the neck and a low-pitched sound is in the hypopharynx which is further modu-tated into speech by the tongue, lips, teeth and palate i Fig. 62.8A and B).
+Electrolarynx: It is a transistorized, battery-operated portable device. Its vibrating disc is held against the soil tissues of the neck and a low-pitched sound is in the hypopharynx which is further modulated into speech by the tongue, lips, teeth and palate i Fig. 62.8A and B).
 
 (b) Transoral pneumatic device: Another type of artificial Larynx is a transoral device. Here vibrations produced a rubber diaphragm are carried by a plastic tube into the back of the oral cavity where sound is Converted into speech by modulators. This is a pneumatic type of device and uses expired air from the tracheostome to vibrate the diaphragm.
 
@@ -138,4 +138,4 @@ Tracheo-Oesophageal Speech Here an attempt is made to carry air from trachea to 
 
 ## OLFACTORY REHABILITATION
 
-The smell is lost after laryngectomy as air does not pass through the nose. The patient loses taste and flavours of food with loss of appetite. He is also at a disadvantage not to be aware of environmental danger, such as smoke and toxic gases, etc. In such cases a simple manoeuvre of yawning called polite yawning can be taught, whereby lowering the jaw along with its attached muscles of floor of mouth and tongue with closed lips. This creates a negative pressure in the oral cavity and oropharynx. The pa- inflow of air through nose.
+The smell is lost after laryngectomy as air does not pass through the nose. The patient loses taste and flavours of food with loss of appetite. He is also at a disadvantage not to be aware of environmental danger, such as smoke and toxic gases, etc. In such cases a simple manoeuvre of yawning called polite yawning can be taught, whereby some air passes through the nose. Manoeuvre consists of lowering the jaw along with its attached muscles of floor of mouth and tongue with closed lips. This creates a negative pressure in the oral cavity and oropharynx. The patient has to preform the technique several times to induce inflow of air through nose.

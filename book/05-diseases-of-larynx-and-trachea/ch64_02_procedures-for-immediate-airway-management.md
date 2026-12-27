@@ -12,7 +12,7 @@ When airway obstruction is so marked as to allow no time to do an orderly trache
 
 3. Nasopharyngeal Airway (Trumpet) It is inserted transnasally into the posterior hypopharynx and relieves soft tissue obstruction caused by the tongue and pharynx. It is better tolerated than oropharyngeal airway in an awake patient.
 
-4. Laryngeal Mask Airway It is a device with a tube and a triangular distal end which fits over the laryngeal inlet (Fig. 64.4). Oxygen can be delivered directly into the trachea. Though most commonly used for nonemergent airway control, it can be used as an alternative if standard mask ventilation is inadequate and intubation unsuccess-ful (see Appendix II on Instruments).
+4. Laryngeal Mask Airway It is a device with a tube and a triangular distal end which fits over the laryngeal inlet (Fig. 64.4). Oxygen can be delivered directly into the trachea. Though most commonly used for nonemergent airway control, it can be used as an alternative if standard mask ventilation is inadequate and intubation unsuccessful (see Appendix II on Instruments).
 
 ![FIGURE 64.4](../../images/05-diseases-of-larynx-and-trachea/ch64_p373_fig64-4.jpg)
 

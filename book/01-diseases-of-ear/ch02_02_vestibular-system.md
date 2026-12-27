@@ -50,17 +50,11 @@ The fibres of vestibular nerve end in vestibular nuclei while some go to the cer
 
 [p. 21]
 
-Otoliths
-
-Gelatinous substance o mesh work Type II hair cell
-
-Supporting cell Basement membrane
-
 ![FIGURE 2.9](../../images/01-diseases-of-ear/ch02_p021_fig2-9.jpg)
 
 **Fig. 2.9 Structure of macula, the sensory end organ of the utricle and the saccule.**
 
-Labels in the figure: Type I; hair cell.
+Labels in the figure: Otoliths; Gelatinous substance; Subcupular mesh work; Otolithic membrane; Type I hair cell; Type II hair cell; Supporting cell; Basement membrane.
 
 Vestibular nuclei are four in number—the superior, medial, lateral and descending. Afferents to these nuclei come from:
 
@@ -72,19 +66,19 @@ Vestibular nuclei are four in number—the superior, medial, lateral and descend
 
 4. Spinal cord
 
-5. Contralateral vestibular nuclei Thus, information received from the labyrinthine receptors is integrated with information from other somatosensory systems.
+5. Contralateral vestibular nuclei
+
+Thus, information received from the labyrinthine receptors is integrated with information from other somatosensory systems.
 
 Efferents from vestibular nuclei go to:
 
 1. Nuclei of CN III, IV, VI via medial longitudinal bundle. It is the pathway for vestibulo-ocular reflexes and this explains the genesis of nystagmus.
 
-2. Motor part of spinal cord (vestibulospinal fibres).
-
-coordinates the movements of head, neck and body in the maintenance of balance.
+2. Motor part of spinal cord (vestibulospinal fibres). This coordinates the movements of head, neck and body in the maintenance of balance.
 
 3. Cerebellum (vestibulocerebellar fibres). It helps to coordinate input information to maintain the body balance.
 
-4. Autonomic nervous system. This explains nausea, vomiting, palpitation, sweating and pallor seen in vestibular disorders (e.g. Méniére's disease).
+4. Autonomic nervous system. This explains nausea, vomiting, palpitation, sweating and pallor seen in vestibular disorders (e.g. Ménière's disease).
 
 5. Vestibular nuclei of the opposite side.
 
@@ -130,7 +124,7 @@ A useful clinical approach to understand the physiology of equilibrium is to ima
 
 ## VERTIGO AND DIZZINESS
 
-Disorientation in space causes vertigo or dizziness and can arise from disorders of any of the three systems: vestibular, visual or somatosensory. Normally, the impulses reaching the brain from the three systems are equal and opposite. If any component on one side is inhibited or stimulated, the information reaching the cortex is mis-matched, resulting in disorientation and vertigo. The vestibular inhibition on one side (e.g. acute vestibular failure, labyrinthectomy, Méniére's disease, VIIIth nerve section) causes vertigo. Similarly, stimulation of labyrinth by thermal or rotational stimulus causes vertigo. Dizziness can similarly result from the ocular causes, e.g. high errors of refraction or acute extraocular muscle paralysis with diplopia.
+Disorientation in space causes vertigo or dizziness and can arise from disorders of any of the three systems: vestibular, visual or somatosensory. Normally, the impulses reaching the brain from the three systems are equal and opposite. If any component on one side is inhibited or stimulated, the information reaching the cortex is mis-matched, resulting in disorientation and vertigo. The vestibular inhibition on one side (e.g. acute vestibular failure, labyrinthectomy, Ménière's disease, VIIIth nerve section) causes vertigo. Similarly, stimulation of labyrinth by thermal or rotational stimulus causes vertigo. Dizziness can similarly result from the ocular causes, e.g. high errors of refraction or acute extraocular muscle paralysis with diplopia.
 
 Vertigo and its causes are discussed in detail in Chapter 7.
 

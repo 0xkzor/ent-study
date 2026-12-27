@@ -42,7 +42,7 @@ It forms the inner two-thirds (16 mm). Skin lining the bony canal is thin and co
 
 ## C. TYMPANIC MEMBRANE OR THE DRUMHEAD
 
-It forms the partition between the external acoustic canal and the middle ear. It is obliquely set and, as a result, its posterosuperior part is more lateral than its anteroinferior part. It is 9-10 mm tall, 8—9 mm wide and 0.1 mm thick. Tympanic membrane can be divided into two parts:
+It forms the partition between the external acoustic canal and the middle ear. It is obliquely set and, as a result, its posterosuperior part is more lateral than its anteroinferior part. It is 9-10 mm tall, 8–9 mm wide and 0.1 mm thick. Tympanic membrane can be divided into two parts:
 
 1. Pars Tensa
 
@@ -204,4 +204,4 @@ recess called sinus tympani, which is bounded by the subiculum below and the pon
 
 [p. 8]
 
-adults. It is marked externally on the surface of mastoid by suprameatal (MacEwen's) triangle (Fig. 1.12). The lateral wall of the antrum is very thin at birth (about 2 mm) and then increases in thickness at the rate of 1 mm per year, till it is 12—15 mm in an adult. Also remember that the supramastoid crest roughly corresponds to the floor of the middle cranial fossa.
+adults. It is marked externally on the surface of mastoid by suprameatal (MacEwen's) triangle (Fig. 1.12). The lateral wall of the antrum is very thin at birth (about 2 mm) and then increases in thickness at the rate of 1 mm per year, till it is 12–15 mm in an adult. Also remember that the supramastoid crest roughly corresponds to the floor of the middle cranial fossa.

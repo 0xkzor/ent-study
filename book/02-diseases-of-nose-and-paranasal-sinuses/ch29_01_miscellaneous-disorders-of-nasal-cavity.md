@@ -20,7 +20,7 @@ The patient may present immediately if the history of foreign body is known. If 
 
 ## TREATMENT
 
-Pieces of paper or cotton swabs can be easily removed with a pair of forceps. Rounded foreign bodies can be removed by passing a blunt hook (a Eustachian catheter is a good instrument) past the foreign body and gently drag-ging it forward along the floor. In babies and uncooperative children, general anaesthesia with cuffed endotracheal tube is used. The patient is placed in Rose's position; a pack is inserted into the nasopharynx and the foreign body retrieved with a forceps or a hook. Foreign bodies lodged far behind in the nose may need to be pushed into the nasopharynx before removal. A nasal endoscope of Proper size (0° or 30°, 2.7 mm or 4 mm) is very useful to locate the foreign body and carefully remove it.
+Pieces of paper or cotton swabs can be easily removed with a pair of forceps. Rounded foreign bodies can be removed by passing a blunt hook (a Eustachian catheter is a good instrument) past the foreign body and gently dragging it forward along the floor. In babies and uncooperative children, general anaesthesia with cuffed endotracheal tube is used. The patient is placed in Rose's position; a pack is inserted into the nasopharynx and the foreign body retrieved with a forceps or a hook. Foreign bodies lodged far behind in the nose may need to be pushed into the nasopharynx before removal. A nasal endoscope of proper size (0° or 30°, 2.7 mm or 4 mm) is very useful to locate the foreign body and carefully remove it.
 
 ## COMPLICATIONS
 
@@ -68,7 +68,7 @@ In the first 3 or 4 days, maggots produce intense irritation, sneezing, lacrimat
 
 ## TREATMENT
 
-All visible maggots should be picked up with forceps Many of them try to retreat into darker cavities when light to examine the nose falls on them. Instillation of chloroform water and oil kills them. Nasal douche with warm saline is used to remove slough, crusts and dead maggots A patient with maggots should be isolated with a mos-quito net to avoid contact with flies which can perpetuate this cycle. All patients should receive instruction for nasal hygiene before leaving the hospital.
+All visible maggots should be picked up with forceps Many of them try to retreat into darker cavities when light to examine the nose falls on them. Instillation of chloroform water and oil kills them. Nasal douche with warm saline is used to remove slough, crusts and dead maggots A patient with maggots should be isolated with a mosquito net to avoid contact with flies which can perpetuate this cycle. All patients should receive instruction for nasal hygiene before leaving the hospital.
 
 [p. 191]
 
@@ -98,7 +98,7 @@ Leakage of CSF into the nose is called CSF rhinorrhoea. It may be clear fluid or
 
 ## PHYSIOLOGY
 
-CSF forms a jacket of fluid round the brain and spinal cord acting as a buffer against sudden jerks. It is secreted by choroid plexuses in the lateral, third and fourth ventricles and is absorbed into the dural venous sinuses by arachnoid villi. Villi have one-way valve mechanism allowing CSF of the subarachnoid space to be absorbed into the blood and then to general circulation but not vice versa. Total volume of CSF varies from 90 to 150 mL. It is secreted at the rate of about 20 mL/h (350—500 mL/day). Thus, total CSF is replaced three to five times every day. Normal CSF pressure at lumbar puncture in an adult is 60—250 mm of 1-120. CSF pressure rises on coughing, sneezing, nose blowing, straining on stools or lifting heavy weight, activities which should be avoided in cases of CSF leak or after it has been repaired.
+CSF forms a jacket of fluid round the brain and spinal cord acting as a buffer against sudden jerks. It is secreted by choroid plexuses in the lateral, third and fourth ventricles and is absorbed into the dural venous sinuses by arachnoid villi. Villi have one-way valve mechanism allowing CSF of the subarachnoid space to be absorbed into the blood and then to general circulation but not vice versa. Total volume of CSF varies from 90 to 150 mL. It is secreted at the rate of about 20 mL/h (350–500 mL/day). Thus, total CSF is replaced three to five times every day. Normal CSF pressure at lumbar puncture in an adult is 60–250 mm of 1-120. CSF pressure rises on coughing, sneezing, nose blowing, straining on stools or lifting heavy weight, activities which should be avoided in cases of CSF leak or after it has been repaired.
 
 ## AETIOLOGY
 
@@ -108,7 +108,7 @@ Inflammations: Mucocoeles of sinuses, sinunasal pol- 0 yposis, fungal infection 
 
 Neoplasms: Tumours, both benign and malignant, invading the skull base.
 
-Congenital lesions: Meningocoele, meningoencephalo-coeles and gliomas can have associated skull base defect.
+Congenital lesions: Meningocoele, meningoencephalocoeles and gliomas can have associated skull base defect.
 
 Idiopathic: Where cause is unknown and the patient has spontaneous leak.
 
@@ -153,7 +153,7 @@ Another protein called beta trace protein is also specific for CSF and is widely
 
 ## LOCALIZATION OF SITE
 
-1. High-resolution CT scan: Cuts are taken at 1—2 mm. Both coronal and axial cuts are important to see the bony defects. Axial cuts show any defects of frontal or sphenoid sinus.
+1. High-resolution CT scan: Cuts are taken at 1–2 mm. Both coronal and axial cuts are important to see the bony defects. Axial cuts show any defects of frontal or sphenoid sinus.
 
 2. MRI: T2-weighted image MRI is useful in depicting the site of leak. It requires that CSF leak is active at the time of scan. It is a noninvasive test. It is indicated also if encephalocoele or intracranial pathology is suspected.
 
@@ -165,7 +165,7 @@ Another protein called beta trace protein is also specific for CSF and is widely
 
 ## TREATMENT
 
-Early cases of posttraumatic CSF rhinorrhoea can be managed by conservative measures such as bed rest, elevating the head of the bed, stool softeners, and avoidance of nose blowing, sneezing and straining. Prophylactic antibiotics can be used to prevent meningitis. Acetazol-amide decreases CSF formation. These measures can be combined with lumbar drain if indicated.
+Early cases of posttraumatic CSF rhinorrhoea can be managed by conservative measures such as bed rest, elevating the head of the bed, stool softeners, and avoidance of nose blowing, sneezing and straining. Prophylactic antibiotics can be used to prevent meningitis. Acetazolamide decreases CSF formation. These measures can be combined with lumbar drain if indicated.
 
 Surgical repair can be done by the following:
 

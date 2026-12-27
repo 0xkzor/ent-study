@@ -66,7 +66,7 @@ Sixty to seventy-five per cent of facial paralysis is due to the Bell palsy. It 
   - Leukaemia
   - Demyelinating disease
 
-Secondary ischaemia is the result of primary ischaemia which causes increased capillary permeability leading to exudation of fluid, oedema and compression of microcir-culation of the nerve.
+Secondary ischaemia is the result of primary ischaemia which causes increased capillary permeability leading to exudation of fluid, oedema and compression of microcirculation of the nerve.
 
 3. Hereditary The fallopian canal is narrow because of hereditary predisposition and this makes the nerve susceptible to early compression with the slightest oedema. Ten per cent of the cases of Bell palsy have a positive family history.
 
@@ -108,7 +108,7 @@ Medical management
 
 Other drugs. Vasodilators, vitamins, mast cell inhibitors and antihistaminics have not been found useful.
 
-Surgical treatment Nerve decompression relieves pressure on the nerve fibres and thus improves the microcir-culation of the nerve. Vertical and tympanic segments of nerve are decompressed. Some workers have suggested total decompression including labyrinthine segment by postaural and middle fossa approach.
+Surgical treatment Nerve decompression relieves pressure on the nerve fibres and thus improves the microcirculation of the nerve. Vertical and tympanic segments of nerve are decompressed. Some workers have suggested total decompression including labyrinthine segment by postaural and middle fossa approach.
 
 ![FIGURE 14.8](../../images/01-diseases-of-ear/ch14_p113_fig14-8.jpg)
 
@@ -224,7 +224,7 @@ It is caused by cerebrovascular accidents (haemorrhage, thrombosis or embolism),
 
 All the muscles of the face on the involved side are paralyzed. The patient is unable to frown, close the eye, purse the lips or whistle.
 
-A lesion at the level of nucleus is identified by associated paralysis of the Vlth nerve.
+A lesion at the level of nucleus is identified by associated paralysis of the VIth nerve.
 
 A lesion at cerebellopontine angle is identified by the presence of vestibular and auditory defects and involvement of other cranial nerves such as the Vth, IXth, Xth and Xlth.
 

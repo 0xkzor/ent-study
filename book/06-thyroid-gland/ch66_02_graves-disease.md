@@ -83,7 +83,7 @@ Chernobyl accident, and Hiroshima and Nagasaki.
 
 Ionizing radiation causes gene mutation.
 
-2. Familial: Five to ten per cent of patients with papillary thyroid carcinoma (PTC) have family history of thyroid cancer. Cowden syndrome consists of multiple hamarto-mas, breast tumours, skin tags and follicular or papillary cancer. Gardner's syndrome consists of familial co-
+2. Familial: Five to ten per cent of patients with papillary thyroid carcinoma (PTC) have family history of thyroid cancer. Cowden syndrome consists of multiple hamartomas, breast tumours, skin tags and follicular or papillary cancer. Gardner's syndrome consists of familial co-
 
 Ionic polyposis with thyroid cancer. Papillary carcinoma is seen in areas with adequate iodine intake unlike follicular carcinoma which is more common in low-iodine intake areas with endemic goitre. Tumour may be multicentric in origin either because of intrathyroidal lymphatic spread or de novo multicentric origin.
 
@@ -109,7 +109,7 @@ Ultrasound of the thyroid and the neck is important to car propl
 
 Pr pable clinically with no capsular invasion or cervical sente nodes and mostly discovered incidentally at the opera-dista lion, is treated with lobectomy with isthmusectomy.
 
-2. Intrathyroidal tumour more than 1.5 cm with no nod- ule on contralateral side and no palpable neck nodes, also requires a lobectomy with isthmusectomy.
+2. Intrathyroidal tumour more than 1.5 cm with no nodule on contralateral side and no palpable neck nodes, also requires a lobectomy with isthmusectomy.
 
 3. Gross disease in both lobes seen on preoperative ultra-cell sound or on palpation at the time of operation with ma no cervical nodes requires a total or near total thyroid-or ectomy.
 
@@ -175,11 +175,11 @@ Treatment is unsatisfactory. Median survival is only a few months. Surgery, radi
 
 It arises from the parafollicular C cells of the thyroid which are neuroectodermal in origin. Hence, it may be associated with other tumours of neuroectodermal origin as in MEN type IIA and MEN type 11B. Most medullary carcinomas are located in the middle and upper thirds of thyroid lobes which are derived from the ultimobranchial bodies having C cells. They comprise about 5% of thyroid malignancies.
 
-Clinically, medullary carcinoma presents with a neck mass with cervical nodes in the age group of 50—60 years. Both sexes may be equally involved. As tumour is aggressive and invades locally, it causes pain, dyspnoea, dysphagia and hoarseness. Distant metastases may be seen in the mediastinum, lung and bone at the time of presentation in about half the cases.
+Clinically, medullary carcinoma presents with a neck mass with cervical nodes in the age group of 50–60 years. Both sexes may be equally involved. As tumour is aggressive and invades locally, it causes pain, dyspnoea, dysphagia and hoarseness. Distant metastases may be seen in the mediastinum, lung and bone at the time of presentation in about half the cases.
 
 Medullary carcinoma can be sporadic (more common) or familial. The latter may be associated with MEN types IIA and 11B (see Table 66.5) or without any endocrinopathy (Fig. 66.6).
 
-Parafollicular cells secrete calcitonin and a carcinoem-bryonic antigen. Levels of calcitonin have been used in the diagnosis of medullary carcinoma and in postsurgical follow-up for recurrent or residual tumours.
+Parafollicular cells secrete calcitonin and a carcinoembryonic antigen. Levels of calcitonin have been used in the diagnosis of medullary carcinoma and in postsurgical follow-up for recurrent or residual tumours.
 
 Sporadic carcinoma presents as a unifocal lesion and is not associated with other endocrinal pathologies.
 

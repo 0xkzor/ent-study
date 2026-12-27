@@ -12,7 +12,7 @@ Competencies covered EN 4.2,AN 40.4, EN 4.9, EN 2.13, EN 3.4
 
 ## NORMAL PINNA
 
-The configuration of a normal pinna is essential to understand and describe its deformities and their reconstruction. The normal adult pinna has a height of about 6 cm and a width of about 55% of its height. The vertical axis is set back by about 200. On an average, a pinna protrudes from the mastoid surface forming an angle of 15—30°. Protrusion more than 30° makes the pinna outstanding and is called the protruding or the prominent ear.
+The configuration of a normal pinna is essential to understand and describe its deformities and their reconstruction. The normal adult pinna has a height of about 6 cm and a width of about 55% of its height. The vertical axis is set back by about 200. On an average, a pinna protrudes from the mastoid surface forming an angle of 15–30°. Protrusion more than 30° makes the pinna outstanding and is called the protruding or the prominent ear.
 
 The lateral surface of the pinna is marked by several eminences and depressions as shown in Fig. 8.1. The concha is a deep depression divided into two parts by the crus of the helix. The upper part is called the cymba conchae and the lower part, the cavum conchae.
 
@@ -23,6 +23,10 @@ The pinna may be afflicted by congenital, traumatic, inflammatory or neoplastic 
 Upper and lower Helix crura of antihelix Triangular fossa Scapha Cymba conchae Crus of helix Antihelix Cavum conchae Antitragus Lobule
 
 **Fig. 8.1 A normal pinna.**
+
+*(no picture cut out for this figure: see the page picture [pages/p056.jpg](../../pages/p056.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p056.jpg](../../pages/p056.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p056.jpg](../../pages/p056.jpg))*
 
@@ -46,7 +50,7 @@ The developmental abnormalities of the pinna may be just minor variations from t
 
 [p. 57]
 
-with anomalies of external auditory canal, middle and in- ternal ear. The condition may be unilateral or bilateral.
+with anomalies of external auditory canal, middle and internal ear. The condition may be unilateral or bilateral.
 
 Hearing loss is frequent. Peanut ear is a form of microtia.
 
@@ -72,6 +76,10 @@ Satyr ear: The term Satyr ear is derived from a Greek mythological human charact
 
 *(no picture cut out for this figure: see the page picture [pages/p057.jpg](../../pages/p057.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p057.jpg](../../pages/p057.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p057.jpg](../../pages/p057.jpg))*
+
 and vertical parts meet is drawn into an apex like that of a horse's pinna. Antihelix has a third crus which meets the helix scapha is flat (Fig. 8.4B).
 
 9. Deformities of Ear Lobule They are the absence of lobule, large lobule, bifid lobule or a pixed (attached) lobule.
@@ -92,7 +100,7 @@ and vertical parts meet is drawn into an apex like that of a horse's pinna. Anti
 
 ## B. TRAUMA TO THE AURICLE
 
-1. Haematoma of the Auricle It is the collection of blood between the auricular cartilage and its perichondrium. Often it is the result of blunt trauma seen in boxers, wres-tlers and rugby players. Extravasated blood may clot and then organize, resulting in a typical deformity called cau-lijlower ear (pugilistic or boxer's ear) (Fig. 8.7). If haematoma gets infected, severe perichondritis may set in.
+1. Haematoma of the Auricle It is the collection of blood between the auricular cartilage and its perichondrium. Often it is the result of blunt trauma seen in boxers, wrestlers and rugby players. Extravasated blood may clot and then organize, resulting in a typical deformity called cau-lijlower ear (pugilistic or boxer's ear) (Fig. 8.7). If haematoma gets infected, severe perichondritis may set in.
 
 Treatment is an aspiration of the haematoma under strict aseptic precautions and a pressure dressing, carefully packing all concavities of the auricle to prevent reaccumulation. Aspiration may need to be repeated. When aspiration fails, incision and drainage should be done and the pressure applied by dental rolls tied with through and through sutures. All cases should receive prophylactic antibiotics.
 
@@ -112,7 +120,7 @@ Treatment is an aspiration of the haematoma under strict aseptic precautions and
 
 Treatment of a frostbitten ear consists of
 
-(a) rewarming with moist cotton pledgets at a temperature of 38—42°C,
+(a) rewarming with moist cotton pledgets at a temperature of 38–42°C,
 
 (b) application of 0.5% silver nitrate soaks for superficial infection,
 
@@ -220,7 +228,7 @@ Furuncle (Localized Acute Otitis Externa) A furuncle is a staphylococcal infecti
 
 The patient usually presents with severe pain and tenderness which are out of proportion to the size of the furuncle. Movements of the pinna are painful. Jaw movements, as in chewing, also cause pain in the ear. A furuncle of posterior meatal wall causes oedema over the mastoid with obliteration of the retroauricular groove. Periauricular lymph nodes (anterior, posterior and inferior) may also be enlarged and tender.
 
-Treatment in early cases, without an abscess formation, consists of systemic antibiotics, analgesics and local heat. An ear pack of 10% ichthammol glycerine provides splintage and reduces pain. Hygroscopic action of glycerine reduces oedema, while ichthammol is mildly antiseptic. If abscess has formed, incision and drainage should be done. In case of recurrent furunculosis, diabetes should be excluded, and attention paid to the patient's nasal vesti-bules which may harbour staphylococci and the infection transferred by the patient's fingers. Staphylococcal infections of the skin as a possible source should also be excluded and suitably treated.
+Treatment in early cases, without an abscess formation, consists of systemic antibiotics, analgesics and local heat. An ear pack of 10% ichthammol glycerine provides splintage and reduces pain. Hygroscopic action of glycerine reduces oedema, while ichthammol is mildly antiseptic. If abscess has formed, incision and drainage should be done. In case of recurrent furunculosis, diabetes should be excluded, and attention paid to the patient's nasal vestibules which may harbour staphylococci and the infection transferred by the patient's fingers. Staphylococcal infections of the skin as a possible source should also be excluded and suitably treated.
 
 Diffuse Otitis Externa It is diffuse inflammation of meatal skin which may spread to involve the pinna and epidermal layer of tympanic membrane.
 
@@ -236,9 +244,9 @@ Acute phase is characterized by hot burning sensation in the ear, followed by pa
 
 (i) Ear toilet: It is the most important single factor in the treatment of diffuse otitis externa. All exudate and debris should be meticulously and gently removed. Special attention should be paid to anteroinferior meatal recess, which forms a blind pocket where discharge is accumulated. Ear toilet can be done by dry mopping, suction clearance or irrigating the canal with warm, sterile normal saline.
 
-(ii) Medicated wicks: After thorough toilet, a gauze wick soaked in antibiotic steroid preparation is inserted in the ear canal and patient advised to keep it moist by instilling the same drops twice or thrice a day. Wick is changed daily for 2-3 days when it can be substituted by ear drops. Local steroid drops help to relieve oedema, erythema and prevent itching. Aluminium acetate (8%) or silver nitrate (3%) are mild astringents [p. 61] and can be used in the form of a wick to form a pro- tective coagulum to dry-up an oozing meatus.
+(ii) Medicated wicks: After thorough toilet, a gauze wick soaked in antibiotic steroid preparation is inserted in the ear canal and patient advised to keep it moist by instilling the same drops twice or thrice a day. Wick is changed daily for 2-3 days when it can be substituted by ear drops. Local steroid drops help to relieve oedema, erythema and prevent itching. Aluminium acetate (8%) or silver nitrate (3%) are mild astringents [p. 61] and can be used in the form of a wick to form a protective coagulum to dry-up an oozing meatus.
 
-(iii) Antibiotics: Broad-spectrum systemic antibiotics are used when there is cellulitis and acute tender lymph- adenitis.
+(iii) Antibiotics: Broad-spectrum systemic antibiotics are used when there is cellulitis and acute tender lymphadenitis.
 
 (iv) Analgesics. For relief of pain.
 
@@ -248,7 +256,7 @@ A gauze wick soaked in 10% ichthammol glycerine and inserted into the canal help
 
 When the meatal skin is thickened to the point of obstruction and resists all forms of medical treatment, i.e. chronic stenotic otitis externa, it is surgically excised, bony meatus is widened with a drill and lined by split-skin graft.
 
-Malignant (Necrotizing) Otitis Externa It is an inflammatory condition caused by pseudomonas infection usually in the elderly diabetics, or in those on immunosuppressive drugs. Its early manifestations resemble diffuse otitis externa but there is excruciating pain and appearance of granulations in the ear canal. Facial paralysis is common. Infection may spread to the skull base and jugular foramen causing multiple cranial nerve palsies. Anteriorly, infection spreads to temporomandibular fossa, posteriorly to the mastoid and medially into the middle ear and petrous bone. Diagnosis Severe otalgia in an elderly diabetic patient with granulation tissue in the external ear canal at its cartilaginous-bony junction should alert the physician of necrotizing otitis externa. CT scan and MRI may show bony destruction and extent of soft tissue involvement. Gallium-67 is useful in diagnosis and follow-up of the patient. It is taken up by monocytes and reticuloendothe-lial cells, and is indicative of soft tissue infection. It can be repeated every 3 weeks to monitor the disease and response to the treatment. Technetium 99 bone scan reveals bone infection but test remains positive for a year or so and therefore cannot be used to monitor the disease.
+Malignant (Necrotizing) Otitis Externa It is an inflammatory condition caused by pseudomonas infection usually in the elderly diabetics, or in those on immunosuppressive drugs. Its early manifestations resemble diffuse otitis externa but there is excruciating pain and appearance of granulations in the ear canal. Facial paralysis is common. Infection may spread to the skull base and jugular foramen causing multiple cranial nerve palsies. Anteriorly, infection spreads to temporomandibular fossa, posteriorly to the mastoid and medially into the middle ear and petrous bone. Diagnosis Severe otalgia in an elderly diabetic patient with granulation tissue in the external ear canal at its cartilaginous-bony junction should alert the physician of necrotizing otitis externa. CT scan and MRI may show bony destruction and extent of soft tissue involvement. Gallium-67 is useful in diagnosis and follow-up of the patient. It is taken up by monocytes and reticuloendothelial cells, and is indicative of soft tissue infection. It can be repeated every 3 weeks to monitor the disease and response to the treatment. Technetium 99 bone scan reveals bone infection but test remains positive for a year or so and therefore cannot be used to monitor the disease.
 
 Treatment Consists of:
 

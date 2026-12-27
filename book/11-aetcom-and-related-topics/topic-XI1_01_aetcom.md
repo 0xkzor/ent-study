@@ -20,7 +20,7 @@ The four principles of ethics laid down by Beauchamp and Childress are autonomy,
 
 3. Nonmaleficence: It means "no harm in the first place." the patient may take treatment when benefits of procedure/treatment outweigh the risks the patient may take. The patient takes informed decision to undertake the treatment after discussion of risks and benefits.
 
-4. Justice: The patients should be treated equally and there should be equal access to treatment. Sometimes it comes in conflict, when equal access to treatment is not possible such as place of residence, hospital budget, insurance Coverage and religion, culture triage in emergency care, The above. four principles have gained more impor-lance because of the advances In biology and medicine such as euthanasia, abortion, surrogacy, organ donation. cloning, gene therapy, human genetic engineering, drug and vaccine trials.
+4. Justice: The patients should be treated equally and there should be equal access to treatment. Sometimes it comes in conflict, when equal access to treatment is not possible such as place of residence, hospital budget, insurance Coverage and religion, culture triage in emergency care, The above. four principles have gained more importance because of the advances In biology and medicine such as euthanasia, abortion, surrogacy, organ donation. cloning, gene therapy, human genetic engineering, drug and vaccine trials.
 
 AETCOM
 

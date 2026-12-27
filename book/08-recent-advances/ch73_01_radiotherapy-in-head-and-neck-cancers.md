@@ -44,13 +44,13 @@ Energy of photon beams (X-rays and y-rays) is expressed in kilovolts (kV) or meg
 
 X-ray energies used are:
 
-- Diagnostic X-ray: 20—50 kV
+- Diagnostic X-ray: 20–50 kV
 
-- Superficial X-ray: 50—200 kV
+- Superficial X-ray: 50–200 kV
 
 - Orthovoltage X-ray: 200-500 kV
 
-- Supervoltage X-ray: 500—1000 kV Megavoltage X-ray: 1—25 MV Currently megavoltage is used in radiotherapy.
+- Supervoltage X-ray: 500–1000 kV Megavoltage X-ray: 1–25 MV Currently megavoltage is used in radiotherapy.
 
 ## MECHANISM OF ACTION OF RADIOTHERAPY
 
@@ -107,7 +107,7 @@ These compounds are designed to reduce damage to the normal tissues by scavengin
 
 Conventional radiotherapy involves delivering 2 Gy/day for 5 days in a week. It comes to five fractions, i.e. 1000 Gy in a week.
 
-Hyperfractionation is delivering multiple daily doses of such a size that the overall treatment time is about the same as in conventional radiotherapy. Dose of each fraction is reduced typically to a dose 1.1—1.2 Gy/fraction, 2 fractions/day are given. A total dose of 74—80 Gy can be used. The studies conducted on hyperfraction gave better locoregional control of disease and decreased delayed side effects. However, acute toxicity was significantly more.
+Hyperfractionation is delivering multiple daily doses of such a size that the overall treatment time is about the same as in conventional radiotherapy. Dose of each fraction is reduced typically to a dose 1.1–1.2 Gy/fraction, 2 fractions/day are given. A total dose of 74–80 Gy can be used. The studies conducted on hyperfraction gave better locoregional control of disease and decreased delayed side effects. However, acute toxicity was significantly more.
 
 Accelerated fractionation uses multiple daily radiation fractions, and dose of each fraction is also increased. Thus the total treatment time is reduced to give the total dose. However, with this schedule incidence of severe late side effects increased, and survival of patient decreased and this was attributed to these complications.
 
@@ -141,7 +141,7 @@ Disadvantages of Preoperative Radiotherapy
 
 2. It cannot be given in cases where surgical margins are reported positive after surgery, as the patient has already received radiation.
 
-3. Preoperative dose is usually 4500 cGy delivered in 4—5 weeks. It is sufficient to eradicate nearly 90% of micrometastases. Higher doses interfere with wound healing.
+3. Preoperative dose is usually 4500 cGy delivered in 4–5 weeks. It is sufficient to eradicate nearly 90% of micrometastases. Higher doses interfere with wound healing.
 
 ## POSTOPERATIVE RADIOTHERAPY
 
@@ -179,7 +179,7 @@ Disadvantages of Postoperative Radiotherapy
 
 3. Tumour cells are squeezed into blood vessels and lymphatics at the time of surgery, increasing the chances of distant metastases.
 
-4. There are a few complications of flap necrosis, wound dehiscence and infection, as surgery is done on nonra-diated tissues.
+4. There are a few complications of flap necrosis, wound dehiscence and infection, as surgery is done on nonradiated tissues.
 
 ## PALLIATIVE RADIOTHERAPY
 
@@ -221,7 +221,7 @@ With developments in radiotherapy planning, it has become possible to shape beam
 
 ## INTENSITY-MODULATED RADIATION THERAPY
 
-Highly precise and conformal inverse planning aims at the maximum dose delivery to the tumour and sparing the critical organs in radiation field such as spinal cord' parotids, brainstem, etc. It uses 3D scans of the body to guide the beams of radiation to the tumour from several different angles. At each of these angles, the intensity Of [p. 429] the radiation is varied (modulated) and the shape of the beam is changed to match the shape of the tumour. lhese adjustments enable the prescribed amount of radiation to be delivered to each part of the tumour, while minimizing exposure to the surrounding healthy tissue.
+Highly precise and conformal inverse planning aims at the maximum dose delivery to the tumour and sparing the critical organs in radiation field such as spinal cord, parotids, brainstem, etc. It uses 3D scans of the body to guide the beams of radiation to the tumour from several different angles. At each of these angles, the intensity of [p. 429] the radiation is varied (modulated) and the shape of the beam is changed to match the shape of the tumour. lhese adjustments enable the prescribed amount of radiation to be delivered to each part of the tumour, while minimizing exposure to the surrounding healthy tissue.
 
 ## IMAGE-GUIDED RADIATION THERAPY
 

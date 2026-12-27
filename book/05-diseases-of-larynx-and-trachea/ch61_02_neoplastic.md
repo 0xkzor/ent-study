@@ -36,7 +36,7 @@ Besides surgery, various medical therapies are being used an adjuvants. Interfer
 
 2. Adult-Onset Papilloma
 
-Usually, it is single, smaller in size, less aggressive and does not recur after surgical removal. It is common in males (2:1) in the age group of 30—50 years and usually arises from the anterior half of vocal cord or anterior commissure. Treatment is the same as for juvenile type.
+Usually, it is single, smaller in size, less aggressive and does not recur after surgical removal. It is common in males (2:1) in the age group of 30–50 years and usually arises from the anterior half of vocal cord or anterior commissure. Treatment is the same as for juvenile type.
 
 ## B. CHONDROMA
 

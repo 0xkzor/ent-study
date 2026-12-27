@@ -60,7 +60,7 @@ then spreads to destroy the bony confines of the maxillary sinus and invades the
 
 Disease is common in 40-60 age group with preponderance in males.
 
-- Early features of maxillary sinus malignancy are nasal stuffiness, bloodstained nasal discharge, facial paraes-thesias or pain and epiphora. lhese symptoms may be missed or simply treated as sinusitis.
+- Early features of maxillary sinus malignancy are nasal stuffiness, bloodstained nasal discharge, facial paraesthesias or pain and epiphora. lhese symptoms may be missed or simply treated as sinusitis.
 
 - Late features will depend on the direction of spread and extent of growth. Spread of disease may be direct, lym-
 
@@ -118,7 +118,7 @@ There is no universally accepted classification for maxillary carcinoma.
 
 1. Ohngren's classification: An imaginary plane is drawn' extending between medial canthus of eye and the angle of mandible (Fig. 40.7). Growths situated above this plane (suprastructural) have a poorer prognosis than those below it (intrastructural).
 
-2. AJCC (American Joint Committee on Cancer) classification (Tables 40.1—40.3): AJCC classification is only for squamous cell carcinoma and does not include nonepithelial tumours of lymphoid tissue, soft tissue'
+2. AJCC (American Joint Committee on Cancer) classification (Tables 40.1–40.3): AJCC classification is only for squamous cell carcinoma and does not include nonepithelial tumours of lymphoid tissue, soft tissue'
 
 [p. 243]
 

@@ -4,80 +4,29 @@
 
 [p. 467]
 
-## SECTION
+## SECTION X
 
 ## OPERATIVE SURGERY
 
 ## SECTION OUTLINE
 
-Consent for Operation 469
-
-87
-
-78 Myringotomy (Syn. Tympanostomy) 471
-
-Septoplasty 489
-
-88
-
-79 Ear Surgery and Approaches 473
-
-89
-
-80 Cortical Mastoidectomy 475
-
-90
-
-81 Radical Mastoidectomy 477
-
-91
-
-Direct Laryngoscopy 497
-
-82 Modified Radical
-
-Bronchoscopy 499
-
-92
-
-Mastoidectomy 479
-
-Oesophagoscopy 501
-
-93
-
-83 Myringoplasty 480
-
-Tonsillectomy 503
-
-94
-
-84 Proof Puncture (Syn. Antral
-
-Adenoidectomy 507
-
-95
-
-Lavage) 482
-
-Some Imaging Techniques in
-
-96
-
-85 Intranasal Inferior Meatal
-
-### ENT 509
-
-Antrostomy 484
-
-86 Caldwell—Luc (Anterior Antrostomy)
-
-Operation 485
-
-submucous Resection of Nasal
-
-Septum (SMR Operation) 487
-
-Diagnostic Nasal Endoscopy 492
-
-Endoscopic Sinus Surgery 494
+- Consent for Operation — page 469
+- 78 Myringotomy (Syn. Tympanostomy) — page 471
+- 79 Ear Surgery and Approaches — page 473
+- 80 Cortical Mastoidectomy — page 475
+- 81 Radical Mastoidectomy — page 477
+- 82 Modified Radical Mastoidectomy — page 479
+- 83 Myringoplasty — page 480
+- 84 Proof Puncture (Syn. Antral Lavage) — page 482
+- 85 Intranasal Inferior Meatal Antrostomy — page 484
+- 86 Caldwell–Luc (Anterior Antrostomy) Operation — page 485
+- 87 Submucous Resection of Nasal Septum (SMR Operation) — page 487
+- 88 Septoplasty — page 489
+- 89 Diagnostic Nasal Endoscopy — page 492
+- 90 Endoscopic Sinus Surgery — page 494
+- 91 Direct Laryngoscopy — page 497
+- 92 Bronchoscopy — page 499
+- 93 Oesophagoscopy — page 501
+- 94 Tonsillectomy — page 503
+- 95 Adenoidectomy — page 507
+- 96 Some Imaging Techniques in ENT — page 509

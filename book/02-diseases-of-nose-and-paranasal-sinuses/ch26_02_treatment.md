@@ -62,7 +62,7 @@ iii. Workers in certain occupations, e.g. chromium plating, dichromate or soda a
 
 4. Idiopathic
 
-In many cases, there is no history of trauma or previous disease and the patient may even be unaware of the exis-tence of a perforation.
+In many cases, there is no history of trauma or previous disease and the patient may even be unaware of the existence of a perforation.
 
 ## CLINICAL FEATURES
 

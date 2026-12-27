@@ -12,7 +12,7 @@ Competency covered EN 4.36
 
 ## MUMPS (VIRAL PAROTITIS)
 
-It is a viral infection caused by paramyxovirus. Disease is contracted by droplet infection and fomites. Children are most often affected but adults can also contract the disease. Incubation period is 2—3 weeks (7—23 days). The patient is infective even before the appearance of clinical manifestations and remains so 7—10 days after parotid swelling subsides. Virus is excreted through salivary, nasal and urinary excretions.
+It is a viral infection caused by paramyxovirus. Disease is contracted by droplet infection and fomites. Children are most often affected but adults can also contract the disease. Incubation period is 2–3 weeks (7–23 days). The patient is infective even before the appearance of clinical manifestations and remains so 7–10 days after parotid swelling subsides. Virus is excreted through salivary, nasal and urinary excretions.
 
 ## CLINICAL FEATURES
 
@@ -80,7 +80,7 @@ This usually involves parotid gland which shows recurrent bacterial infection. D
 
 ## SIALECTASIS
 
-As the name implies, there is dilatation of the ductal system, leading to stasis of secretions, which predisposes to infection. Clinically, sialectasis resembles chronic recurrent sialadenitis, but can be differentiated from it by Sia _ lography. Different degrees of dilatation of the ductal system—punctuate, globular or cavitary types—may be seen. Sialectasis may be congenital, associated with granulomatous disease or autoimmune disease such as Sjogren syndrome.
+As the name implies, there is dilatation of the ductal system, leading to stasis of secretions, which predisposes to infection. Clinically, sialectasis resembles chronic recurrent sialadenitis, but can be differentiated from it by sialography. Different degrees of dilatation of the ductal system—punctuate, globular or cavitary types—may be seen. Sialectasis may be congenital, associated with granulomatous disease or autoimmune disease such as Sjogren syndrome.
 
 ## GRANULOMATOUS INFECTIONS OF SALIVARY GLANDS
 
@@ -104,7 +104,7 @@ Uveoparotid fever is due to sarcoidosis of the parotid. It is characterized by f
 
 ## ACTINOMYCOSIS
 
-It is an uncommon infection and follows dental infections or manipulations. It presents as a parotid swelling or fistulae of the skin which discharge sulphur granules Diagnosis can be made with Gram stain showing non-acid-fast Gram-positive organisms. Penicillin, erythro • mycin and tetracycline are effective, but the treatment has to be prolonged for months.
+It is an uncommon infection and follows dental infections or manipulations. It presents as a parotid swelling or fistulae of the skin which discharge sulphur granules. Diagnosis can be made with Gram stain showing non-acid-fast Gram-positive organisms. Penicillin, erythromycin and tetracycline are effective, but the treatment has to be prolonged for months.
 
 [p. 273]
 
@@ -130,11 +130,19 @@ Lymphoepithelial sialadenitis is an autoimmune disorder involving exocrine gland
 
 2. Secondary Sjogren syndrome consists of three major components: (i) keratoconjunctivitis sicca (due to in- VOIvement of lacrimal gland); (ii) xerostomia (due to involvement of salivary glands and minor mucous
 
-**Fig. 45.2 (A) An adult having submandibular sialadenitis (arrow). (B) X-ray lateral view shows a radio-opaque stone in the subman- dibular gland (arrow).**
+**Fig. 45.2 (A) An adult having submandibular sialadenitis (arrow). (B) X-ray lateral view shows a radio-opaque stone in the submandibular gland (arrow).**
+
+*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 
 **Fig. 45.3 A radio-opaque stone seen in the right submandibular duct (arrow) in occlusal view.**
+
+*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 

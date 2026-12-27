@@ -114,7 +114,7 @@ Animation 7: Otosclerosis and its management 14 Facial Nerve and Its Disorders, 
 
 ### Animation 8: Bell's palsy
 
-Animation 9: Anatomy and functions of facial nerve 15 Méniöre's Disease, 1 19
+Animation 9: Anatomy and functions of facial nerve 15 Ménière's Disease, 1 19
 
 Contents
 
@@ -344,7 +344,7 @@ Endoscopic Sinus Surgery, 494 Direct Laryngoscopy, 497
 
 96
 
-SECTION Xl AETCOM AND OTHER RELATED
+SECTION XI AETCOM AND OTHER RELATED
 
 ## TOPICS TO QUALIFY AS INDIAN MEDICAL GRADUATE, 523 AETCOM, 525
 
@@ -438,7 +438,7 @@ Number
 
 383, 398
 
-4, 11, 13—15,
+4, 11, 13–15,
 
 25, 83,
 
@@ -490,7 +490,7 @@ Number
 
 455
 
-4—5
+4–5
 
 28, 37
 

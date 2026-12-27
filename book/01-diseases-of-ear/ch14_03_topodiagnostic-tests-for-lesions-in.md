@@ -60,30 +60,24 @@ They are characterized by involuntary twitching of facial muscles on one or both
 
 **Fig. 14.13 Hemifacial spasm. Note all the facial muscles and platysma in the spasm. Picture taken during paroxysm of clonic contractions.**
 
-Labels in the figure: oedema or intraneural haematoma.; proximated ends..
-
 through posterior fossa craniotomy has met with high success rate in these cases. Idiopathic type has been treated by selective section of the branches of facial nerve in the parotid or by puncturing the facial nerve with a needle in its tympanic segment.
 
-Botulinum toxin has been used in the affected muscle.
+Botulinum toxin has been used in the affected muscle. It blocks the neuromuscular junction by preventing release of acetylcholine.
 
-It blocks the neuromuscular junction by preventing release of acetylcholine.
+2. **Blepharospasm** Twitchings and spasms are limited to orbiculars oculi muscles on both sides. The eyes are closed due to muscle spasms causing functional blindness. The cause is uncertain, but probably lies in the basal ganglia. It is treated by selective section of nerves supplying muscles around the eye on both sides.
 
-2. Blepharospasm Twitchings and spasms are limited to
+Botulinum-A toxin injected into the periorbital muscles gives relief for 3–6 months. Injection can be repeated, if necessary.
 
 ## SURGERY OF FACIAL NERVE
 
-1. Decompression The nerve may be compressed by oedema, haematoma or a fractured bone in its intratemporal part. The bony canal is exposed and uncapped. The sheath of nerve is also slit to relieve pressure due to
+1. **Decompression** The nerve may be compressed by oedema, haematoma or a fractured bone in its intratemporal part. The bony canal is exposed and uncapped. The sheath of nerve is also slit to relieve pressure due to oedema or intraneural haematoma.
 
-2. End-to-end anastomosis is done when the gap between severed ends of the nerves is only a few millimetres. It is a suitable procedure for extratemporal part of the nerve. There should not be any tension in the ap-
+2. **End-to-end anastomosis** This is done when the gap between severed ends of the nerves is only a few millimetres. It is a suitable procedure for extratemporal part of the nerve. There should not be any tension in the approximated ends.
 
-3. Nerve graft (cable graft) When the gap between severed ends cannot be closed by end-to-end anastomosis, a nerve graft is more suitable than extensive rerouting or mobilization of nerve. Nerve graft is taken from greater auricular, lateral cutaneous nerve of thigh or the sural nerve. In the bony canal, the graft may not require any suturing.
+3. **Nerve graft (cable graft)** When the gap between severed ends cannot be closed by end-to-end anastomosis, a nerve graft is more suitable than extensive rerouting or mobilization of nerve. Nerve graft is taken from greater auricular, lateral cutaneous nerve of thigh or the sural nerve. In the bony canal, the graft may not require any suturing.
 
-4. Hypoglossal-facial anastomosis Hypoglossal nerve is anastomosed to the severed peripheral end of the facial nerve. It improves the muscle tone and permits some movements of facial muscles, but at the expense of atrophy of tongue on that side. However, disability of tongue due to atrophy is not so severe and the patient adjusts to the difficulty in chewing and articulation after a few weeks.
+4. **Hypoglossal-facial anastomosis** Hypoglossal nerve is anastomosed to the severed peripheral end of the facial nerve. It improves the muscle tone and permits some movements of facial muscles, but at the expense of atrophy of tongue on that side. However, disability of tongue due to atrophy is not so severe and the patient adjusts to the difficulty in chewing and articulation after a few weeks.
 
-5. Masseteric-facial nerve anastomosis This procedure may be done in place of hypoglossal-facial anastomosis with similar results but less morbidity. The masseteric orbiculars oculi muscles on both sides. The eyes are nerve, branch of V 3 of trigeminal is anastomosed to the closed due to muscle spasms causing functional blind- distal stump of facial nerve. ness. The cause is uncertain, but probably lies in the basal ganglia. It is treated by selective section of nerves supply- 6. Plastic procedures "they are used to improve cosmetic ing muscles around the eye on both sides.
+5. **Masseteric-facial nerve anastomosis** This procedure may be done in place of hypoglossal-facial anastomosis with similar results but less morbidity. The masseteric nerve, branch of V3 of trigeminal is anastomosed to the distal stump of facial nerve.
 
-appearance when nerve grafting is not feasible or has failed.
-
-Botulinum-A toxin injected into the periorbital repeated, mus- procedures include facial slings, face lift operation or if necessary.
-
-slings of masseter and temporalis muscle. F1he latter also gives some movement to face in addition to symmetry.
+6. **Plastic procedures** They are used to improve cosmetic appearance when nerve grafting is not feasible or has failed. The procedures include facial slings, face lift operation or slings of masseter and temporalis muscle. The latter also gives some movement to face in addition to symmetry.

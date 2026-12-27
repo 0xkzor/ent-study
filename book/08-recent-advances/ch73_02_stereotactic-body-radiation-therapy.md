@@ -16,7 +16,7 @@ ART is defined as changing the radiation treatment plan delivered to a patient d
 
 ## TREATMENT MACHINES
 
-e main machines are cobalt 60 (the source is radioactive isotope cobalt which emits 'Y-rays) and Linear Accelerator (emits X-rays and electrons). Some centres are equipped with Gamma Knife, CyberKnife and Tomo-therapy. Proton beam therapy is an advanced modality of radiotherapy treatment. It has a unique physical characteristic known as the Bragg peak effect. It allows for delivery of high dose of radiation to the tumour site, while sparing the healthy tissues surrounding the tumour due to rapid dose fall. Protons are produced by cyclotron or Synchrotron. Heavy particles (carbon ions, neutrons)
+e main machines are cobalt 60 (the source is radioactive isotope cobalt which emits 'Y-rays) and Linear Accelerator (emits X-rays and electrons). Some centres are equipped with Gamma Knife, CyberKnife and Tomotherapy. Proton beam therapy is an advanced modality of radiotherapy treatment. It has a unique physical characteristic known as the Bragg peak effect. It allows for delivery of high dose of radiation to the tumour site, while sparing the healthy tissues surrounding the tumour due to rapid dose fall. Protons are produced by cyclotron or Synchrotron. Heavy particles (carbon ions, neutrons)
 
 erapy is not yet available in India.
 
@@ -28,9 +28,9 @@ The protons are produced from the hydrogen gas obtained from deionized water or 
 
 ## DOSE AND FRACTIONATION
 
-- Conventional dose of radiotherapy: 1.8—2.0 Gy/day for 5 days in a week (Monday to Friday).
+- Conventional dose of radiotherapy: 1.8–2.0 Gy/day for 5 days in a week (Monday to Friday).
 
-- Definitive (curative) radiotherapy: 66—74 Gy/33—37 fractions/6-7 weeks.
+- Definitive (curative) radiotherapy: 66–74 Gy/33–37 fractions/6-7 weeks.
 
 - Postoperative radiotherapy for negative margins: 60 Gy/ 30 fractions/6 weeks.
 
@@ -40,7 +40,7 @@ Hypofractionation or hyperfractionation schedules are also being practiced in a 
 
 Hypofractionation treatment is with higher dose per fraction (2.5-3 Gy/fraction), so as to reduce the total number of fractions and time of radiation.
 
-Hyperfractionation patients are treated with 2—3 fractions/day (1.2 Gy/fraction).
+Hyperfractionation patients are treated with 2–3 fractions/day (1.2 Gy/fraction).
 
 ## CONCURRENT CHEMOTHERAPY IN HEAD AND NECK CANCER
 
@@ -92,19 +92,19 @@ external beam radiotherapy in early T₁ or T₂ tumours or to recurrences, e.g.
 
 *BCC, Basal cell cancer; CCRT, concurrent chemoradiotherapy; CSOM, chronic suppurative otitis media; NHL, non-Hodgkin's lymphoma; PNS, paranasal sinuses; RND, radical neck dissection; RT, radiotherapy; SCC, squamous cell cancer.*
 
-Glomus tumours: They include paragangliomas, chemo-dectomas or carotid body tumours. They arise from the carotid body cells in the jugular bulb or middle ear (from tympanic nerve of Jacobson or auricular nerve of Arnold). Treatment is surgical resection followed by postoperative radiotherapy or alternatively SRS in a single fraction or hypofractionated SRS. The local control is very good, 90% or more.
+Glomus tumours: They include paragangliomas, chemodectomas or carotid body tumours. They arise from the carotid body cells in the jugular bulb or middle ear (from tympanic nerve of Jacobson or auricular nerve of Arnold). Treatment is surgical resection followed by postoperative radiotherapy or alternatively SRS in a single fraction or hypofractionated SRS. The local control is very good, 90% or more.
 
 Haemangioblastomas: They are benign vascular tumours, most commonly seen as cerebellar tumours in adults. are associated with Von Hippel—Lindau disease. Treatment is with maximal safe resection or SRs.
 
-Haemangiopericytomas: They are sarcomatous lesions from smooth muscle around the vessels and mostly seen in the base of skull, nose or orbit. They are highly Vascular and locally invasive tumours. The treatment is Preoperative embolization, followed by maximal safe resection and postoperative radiotherapy. If the tumour is small, SRS is performed and a dose of 12—20 Gy can e given in I or 2 fractions with a local control of Juvenile nasopharyngeal angiofibromas: They are usually seen in pubertal adolescent boys, present com-m Only with nasal obstruction and epistaxis. They therapy.
+Haemangiopericytomas: They are sarcomatous lesions from smooth muscle around the vessels and mostly seen in the base of skull, nose or orbit. They are highly Vascular and locally invasive tumours. The treatment is Preoperative embolization, followed by maximal safe resection and postoperative radiotherapy. If the tumour is small, SRS is performed and a dose of 12–20 Gy can e given in I or 2 fractions with a local control of Juvenile nasopharyngeal angiofibromas: They are usually seen in pubertal adolescent boys, present com-m Only with nasal obstruction and epistaxis. They therapy.
 
-often contain androgen receptors and may regress with oestrogen therapy. If present extracranially, embolization is followed by surgery but for residual or intracranial tumours, radiotherapy is recommended with a dose of 30—50 Gy in 2—3 fractions. A local control of 80% can be achieved, as tumours regress slowly over 2 years.
+often contain androgen receptors and may regress with oestrogen therapy. If present extracranially, embolization is followed by surgery but for residual or intracranial tumours, radiotherapy is recommended with a dose of 30–50 Gy in 2–3 fractions. A local control of 80% can be achieved, as tumours regress slowly over 2 years.
 
-Nasal NK/T-cell lymphoma: Most commonly seen in men in the age group of 50 years, with symptoms of progressive ulceration and necrosis of nose and paranasal sinuses. The treatment of choice is radiotherapy (45—54 Gy) with adriamycin-based chemotherapy. The overall survival rate is 50%–60%.
+Nasal NK/T-cell lymphoma: Most commonly seen in men in the age group of 50 years, with symptoms of progressive ulceration and necrosis of nose and paranasal sinuses. The treatment of choice is radiotherapy (45–54 Gy) with adriamycin-based chemotherapy. The overall survival rate is 50%–60%.
 
 ## SIDE EFFECTS OF RADIATION
 
-Acute toxicity is due to effect of radiation on rapidly dividing tissues such as skin, mucosa and bone marrow. It depends on the dose and schedule of radiotherapy and accompanying chemotherapy. Late toxicity is due to late-responding tissues such as spinal cord, brain cells and connective tissues. It cor- relates with total dose and dose per fraction.
+Acute toxicity is due to effect of radiation on rapidly dividing tissues such as skin, mucosa and bone marrow. It depends on the dose and schedule of radiotherapy and accompanying chemotherapy. Late toxicity is due to late-responding tissues such as spinal cord, brain cells and connective tissues. It correlates with total dose and dose per fraction.
 
 Table 73.2 lists acute and delayed toxicities of radio-
 
@@ -156,4 +156,4 @@ Psychological counselling may be required from time to time during or after radi
 
 ## HOSPITAL ADMISSION
 
-Hospital admission may be required in cases of severe infection, nutritional deprivation, supportive treat- ment and for respiratory, vascular or neurological complications following acute or delayed effects Of
+Hospital admission may be required in cases of severe infection, nutritional deprivation, supportive treatment and for respiratory, vascular or neurological complications following acute or delayed effects Of

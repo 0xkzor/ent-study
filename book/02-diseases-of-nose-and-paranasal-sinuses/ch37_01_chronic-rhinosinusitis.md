@@ -96,7 +96,7 @@ Labels in the figure: Ostial obstruction; Negative pressure in sinus; Hypoxia an
 
 7. Allergy: It causes oedema of the nasal mucosa and obstructs the sinus ostia.
 
-8. Biofilm: It is a protective mechanism by which micro-organisms form a polysaccharide film around their colonies. The film, though permitting nutrients to organisms and providing an exit for excretions, is imper-vious to antibiotics, leading to bacterial resistance, chronicity and refractoriness to treatment.
+8. Biofilm: It is a protective mechanism by which micro-organisms form a polysaccharide film around their colonies. The film, though permitting nutrients to organisms and providing an exit for excretions, is impervious to antibiotics, leading to bacterial resistance, chronicity and refractoriness to treatment.
 
 Pathophysiology CRS is a multifactorial disease. The causative factors form a vicious cycle depicted in Fig. 37.2. The cycle runs in both clockwise and anticlockwise directions.
 

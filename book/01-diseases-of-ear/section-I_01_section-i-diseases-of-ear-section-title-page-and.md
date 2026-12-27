@@ -4,110 +4,31 @@
 
 [p. 1]
 
-## SECTION
+## SECTION I
 
 ## DISEASES OF EAR
 
 ## SECTION OUTLINE
 
-Anatomy of Ear 3
-
-12
-
-1
-
-### Media 90
-
-Peripheral Receptors and
-
-2
-
-### Otosclerosis 103
-
-Physiology of Auditory and
-
-13
-
-Vestibular Systems 16
-
-14
-
-Audiology and Acoustics 23
-
-3
-
-Assessment of Hearing 25
-
-4
-
-16
-
-Hearing Loss 34
-
-5
-
-17
-
-### Mastoid 128
-
-Assessment of Vestibular
-
-6
-
-Functions 47
-
-18
-
-Disorders of Vestibular System 52
-
-7
-
-19
-
-Diseases of External Ear 56
-
-8
-
-20
-
-### Impaired 141
-
-Eustachian Tube and Its
-
-9
-
-Disorders 67
-
-21
-
-Disorders of Middle Ear 73
-
-10
-
-22
-
-### Tinnitus 151
-
-Cholesteatoma and Chronic
-
-11
-
-### Otitis Media 79
-
-Complications of Suppurative Otitis
-
-Facial Nerve and Its Disorders 107
-
-Méniére's Disease 1 1 9
-
-Tumours of External Ear 125
-
-Tumours of Middle Ear and
-
-Acoustic Neuroma 132
-
-The Deaf Child 1 35
-
-Rehabilitation of the Hearing
-
-Otalgia (Earache) 149
+- 1 Anatomy of Ear — page 3
+- 2 Peripheral Receptors and Physiology of Auditory and Vestibular Systems — page 16
+- 3 Audiology and Acoustics — page 23
+- 4 Assessment of Hearing — page 25
+- 5 Hearing Loss — page 34
+- 6 Assessment of Vestibular Functions — page 47
+- 7 Disorders of Vestibular System — page 52
+- 8 Diseases of External Ear — page 56
+- 9 Eustachian Tube and Its Disorders — page 67
+- 10 Disorders of Middle Ear — page 73
+- 11 Cholesteatoma and Chronic Otitis Media — page 79
+- 12 Complications of Suppurative Otitis Media — page 90
+- 13 Otosclerosis — page 103
+- 14 Facial Nerve and Its Disorders — page 107
+- 15 Ménière's Disease — page 119
+- 16 Tumours of External Ear — page 125
+- 17 Tumours of Middle Ear and Mastoid — page 128
+- 18 Acoustic Neuroma — page 132
+- 19 The Deaf Child — page 135
+- 20 Rehabilitation of the Hearing Impaired — page 141
+- 21 Otalgia (Earache) — page 149
+- 22 Tinnitus — page 151

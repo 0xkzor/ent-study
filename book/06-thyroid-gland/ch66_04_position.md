@@ -52,7 +52,7 @@ Wound is irrigated with saline or Betadine solution. Suction drainage is used to
 
 ### Closure of Wound
 
-Anaesthetist performs Valsalva manoeuvre by intermittent positive pressure for any venous ooze and if none is observed, wound is repaired. Strap muscles are approximated with 3/0 Vicryl. Platysma is also approximated and subcutaneous sutures applied with 3/0 Vicryl and then subcu-ticular sutures used for good cosmetic result. Steri-Strips are then applied to further strengthen the incision lines.
+Anaesthetist performs Valsalva manoeuvre by intermittent positive pressure for any venous ooze and if none is observed, wound is repaired. Strap muscles are approximated with 3/0 Vicryl. Platysma is also approximated and subcutaneous sutures applied with 3/0 Vicryl and then subcuticular sutures used for good cosmetic result. Steri-Strips are then applied to further strengthen the incision lines.
 
 ### Complications
 
@@ -66,8 +66,8 @@ Anaesthetist performs Valsalva manoeuvre by intermittent positive pressure for a
 
 5. Wound infection.
 
-6. Hypocalcaemia: Removal or devascularization of parathyroid glands causes numbness and tingling of lips, hands and feet. In such cases calcium level may be less than 8.0 mg/dL. Critical period is 24—96 h after operation. Always check for serum calcium levels postoperatively and compare with the preoperative baseline value. It may require calcium and vitamin D supplementation by oral or i.v. route depending on the severity of hypocalcaemia.
+6. Hypocalcaemia: Removal or devascularization of parathyroid glands causes numbness and tingling of lips, hands and feet. In such cases calcium level may be less than 8.0 mg/dL. Critical period is 24–96 h after operation. Always check for serum calcium levels postoperatively and compare with the preoperative baseline value. It may require calcium and vitamin D supplementation by oral or i.v. route depending on the severity of hypocalcaemia.
 
 7. Pneumothorax: Due to injury to pleura in the lower neck.
 
-8. Hypothyroidism: It is usually seen 4—6 weeks after operation. This would require long-term thyroid replacement.
+8. Hypothyroidism: It is usually seen 4–6 weeks after operation. This would require long-term thyroid replacement.

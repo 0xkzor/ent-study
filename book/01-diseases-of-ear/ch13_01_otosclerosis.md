@@ -50,7 +50,7 @@ Age of onset Hearing loss usually starts between 20 and 30 years of age and is r
 
 The disease may be associated with osteogenesis imperfecta with history of multiple fractures. The triad of symptoms of osteogenesis imperfecta, otosclerosis and blue sclera is called van der Hoeve syndrome. Lesions of Otic capsule seen in osteogenesis imperfecta are histologically indistinguishable from those of otosclerosis and both are due to genes encoding type I collagen.
 
-Viral infection Electron microscopic and immunohis-tochemical studies have shown RNA related to measles [p. 104] virus. It is likely that otosclerosis is a viral disease as has been suggested for Paget's disease.
+Viral infection Electron microscopic and immunohistochemical studies have shown RNA related to measles [p. 104] virus. It is likely that otosclerosis is a viral disease as has been suggested for Paget's disease.
 
 ## TYPES OF OTOSCLEROSIS
 
@@ -140,9 +140,9 @@ Speech discrimination score should be 60% or more. Contraindications to Stapes S
 
 1. The only hearing ear. Hearing aid is better in such cases.
 
-2. Associated Méniére's disease. When there is history of vertigo with clinical evidence of Méniére's disease in an otosclerotic patient, there are more chances of sensorineural hearing loss after stapedectomy.
+2. Associated Ménière's disease. When there is history of vertigo with clinical evidence of Ménière's disease in an otosclerotic patient, there are more chances of sensorineural hearing loss after stapedectomy.
 
-3. Young children. Recurrent eustachian tube dysfunction is common in children. It can displace the prosthesis or cause acute otitis media. Also the growth of otosclerotic focus is faster in children leading to reclo-sure of oval window.
+3. Young children. Recurrent eustachian tube dysfunction is common in children. It can displace the prosthesis or cause acute otitis media. Also the growth of otosclerotic focus is faster in children leading to reclosure of oval window.
 
 [p. 106]
 

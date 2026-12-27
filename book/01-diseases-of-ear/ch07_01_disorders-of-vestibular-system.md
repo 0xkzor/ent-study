@@ -20,7 +20,7 @@ Table 7.1 lists the common causes of vertigo of peripheral and central origin.
 
 1. PERIPHERAL VESTIBULAR DISORDERS
 
-1. Méniére's Disease (Endolymphatic Hydrops) It is characterized by vertigo, fluctuating hearing loss, tinnitus and sense of pressure in the involved ear. Vertigo is of sudden onset, lasts for a few minutes to 24 h or so. (The disease has been discussed on p. 119).
+1. Ménière's Disease (Endolymphatic Hydrops) It is characterized by vertigo, fluctuating hearing loss, tinnitus and sense of pressure in the involved ear. Vertigo is of sudden onset, lasts for a few minutes to 24 h or so. (The disease has been discussed on p. 119).
 
 2. Benign Paroxysmal Positional Vertigo (BPPV) It is The characterized by vertigo when the head is placed in a certain critical position such as picking an object from the overhead shelf. There is no hearing loss or other neurologic
 
@@ -52,7 +52,7 @@ Eighty per cent of the patients will be cured by a single manoeuvre. If the pati
 
 of cochlear and vestibular functions. Vertigo in this condition is due to an acute vestibular failure. There is severe nausea and vomiting. Nystagmus is seen towards the opposite side due to destruction of the affected labyrinth.
 
-3. Vestibular Neuronitis It is characterized by severe vertigo of 5. Vestibulotoxic Drugs Several drugs cause ototoxicity sudden onset with no cochlear symptoms. Attacks may last from by damaging the hair cells of the inner ear. Some primar- ily affect the cochlear while others affect the vestibular attacks vestibular ganglion. Management of acute attack is similar labyrinth. Aminoglycoside antibiotics particularly strep-
+3. Vestibular Neuronitis It is characterized by severe vertigo of 5. Vestibulotoxic Drugs Several drugs cause ototoxicity sudden onset with no cochlear symptoms. Attacks may last from by damaging the hair cells of the inner ear. Some primarily affect the cochlear while others affect the vestibular attacks vestibular ganglion. Management of acute attack is similar labyrinth. Aminoglycoside antibiotics particularly strep-
 
 ![FIGURE 7.1](../../images/01-diseases-of-ear/ch07_p053_fig7-1.jpg)
 
@@ -60,15 +60,15 @@ of cochlear and vestibular functions. Vertigo in this condition is due to an acu
 
 to that in Ménière's disease. The disease is usually self-limiting.
 
-4. Labyrinthitis It has been discussed in detail on p. 96. • Circumscribed labyrinthitis is seen in cases of unsafe type of chronic suppurative otitis media (CSOM) and fistula test is positive. • Serous labyrinthitis is caused by trauma or infection (viral or bacterial) adjacent to inner ear but without actual invasion. There is severe vertigo and sensorineural hearing loss. A partial or full recovery of inner ear functions is possible if treated early. Purulent labyrinthitis is a complication ofCSOM. There is actual bacterial invasion of the inner ear with a total loss tomycin, gentamicin and kanamycin have been shown to affect hair cells of the crista ampullaris and to some extent those of the maculae. Certain other drugs which cause dizziness or unsteadiness are antihypertensives, labyrinthine sedatives, oestrogen preparations, diuretics, antimicrobials (nalidixic acid, metronidazole) and antimalarials. However, their mode of action may be different.
+4. Labyrinthitis It has been discussed in detail on p. 96. • Circumscribed labyrinthitis is seen in cases of unsafe type of chronic suppurative otitis media (CSOM) and fistula test is positive. • Serous labyrinthitis is caused by trauma or infection (viral or bacterial) adjacent to inner ear but without actual invasion. There is severe vertigo and sensorineural hearing loss. A partial or full recovery of inner ear functions is possible if treated early. Purulent labyrinthitis is a complication of CSOM. There is actual bacterial invasion of the inner ear with a total loss tomycin, gentamicin and kanamycin have been shown to affect hair cells of the crista ampullaris and to some extent those of the maculae. Certain other drugs which cause dizziness or unsteadiness are antihypertensives, labyrinthine sedatives, oestrogen preparations, diuretics, antimicrobials (nalidixic acid, metronidazole) and antimalarials. However, their mode of action may be different.
 
 6. Head Trauma Head injury may cause concussion of labyrinth, completely disrupt the bony labyrinth or even the VIIIth nerve, or cause a perilymph fistula. Severe acoustic trauma, such as the one caused by an explosion, can also disturb the vestibular end organs and result in vertigo. cQct)
 
 [p. 54]
 
-7. Perilymph Fistula In this condition, perilymph leaks into the middle ear through the oval or round window. It can follow as a complication of stapedectomy, or ear surgery when stapes is accidentally dislocated. It can also result from sudden pressure changes in the middle ear (e.g. barotrauma, diving, forceful Valsalva) or raised intracranial pressure (weightlifting or vigorous coughing). A perilymph fistula causes intermittent vertigo and fluctuating sensorineural hearing loss, sometimes with tinnitus and sense of fullness in the ear (compare Méniére's disease).
+7. Perilymph Fistula In this condition, perilymph leaks into the middle ear through the oval or round window. It can follow as a complication of stapedectomy, or ear surgery when stapes is accidentally dislocated. It can also result from sudden pressure changes in the middle ear (e.g. barotrauma, diving, forceful Valsalva) or raised intracranial pressure (weightlifting or vigorous coughing). A perilymph fistula causes intermittent vertigo and fluctuating sensorineural hearing loss, sometimes with tinnitus and sense of fullness in the ear (compare Ménière's disease).
 
-8. Syphilis Syphilis of inner ear, both acquired and congenital, causes dizziness in addition to sensorineural hearing loss. Late congenital syphilis usually manifesting between 8 and 20 years, mimics Méniére's disease with episodes of acute vertigo, sensorineural hearing loss and tinnitus. Hennebert's sign, i.e. a positive fistula test in the presence of an intact tympanic membrane, is present in congenital syphilis. Neurosyphilis (tertiary acquired) can cause central type of vestibular dysfunction.
+8. Syphilis Syphilis of inner ear, both acquired and congenital, causes dizziness in addition to sensorineural hearing loss. Late congenital syphilis usually manifesting between 8 and 20 years, mimics Ménière's disease with episodes of acute vertigo, sensorineural hearing loss and tinnitus. Hennebert's sign, i.e. a positive fistula test in the presence of an intact tympanic membrane, is present in congenital syphilis. Neurosyphilis (tertiary acquired) can cause central type of vestibular dysfunction.
 
 9. Acoustic Neuroma It has been classified in peripheral vestibular disorders as it arises from CN VIII within internal acoustic meatus. It causes only unsteadiness or vague sensation of motion. Severe episodic vertigo, as seen in the end organ disease, is usually missing (for details refer Chapter 18).
 
@@ -102,11 +102,11 @@ Headache is usually unilateral and of the throbbing type. Basilar artery migrain
 
 4. Cerebellar Disease Cerebellum may be affected by haemorrhage (hypertension), infarction (occlusion of arterial supply), infection (otogenic cerebellar abscess) or tumours (glioma, teratoma or haemangioma). Acute cerebellar disease may cause severe vertigo, vomiting and ataxia simulating an acute peripheral labyrinthine disorder. Tumours are slow growing and produce classical features of cerebellar disease, i.e. incoordination, past-pointing, adiadochokinesia, rebound phenomenon and wide-based gait.
 
-5. Multiple Sclerosis It is a demyelinating disease affecting young adults. Vertigo and dizziness are common complaints. There are other multiple neurological signs and symptoms, e.g. blurring or loss of vision, diplopia, dysarthria, paraesthesia and ataxia. Spontaneous nystagmus may be seen. Acquired pendular nystagmus, dissoci-ated nystagmus and vertical upbeat nystagmus are important features in diagnosis.
+5. Multiple Sclerosis It is a demyelinating disease affecting young adults. Vertigo and dizziness are common complaints. There are other multiple neurological signs and symptoms, e.g. blurring or loss of vision, diplopia, dysarthria, paraesthesia and ataxia. Spontaneous nystagmus may be seen. Acquired pendular nystagmus, dissociated nystagmus and vertical upbeat nystagmus are important features in diagnosis.
 
 6. Tumours of Brainstem and Floor of I Vth Ventricle Gliomas and astrocytomas may arise from pons and midbrain; medulloblastoma, ependymomas, epidermoid cysts or teratomas may arise from floor of IVth ventricle. These tumours cause other neurological signs and symptoms in addition to vertigo and dizziness. Positional vertigo and nystagmus may also be the presenting features. CT scan and magnetic resonance imaging are useful in their diagnosis.
 
-7. Epilepsy Vertigo may occur as an aura in temporal lobe epilepsy. The history of seizure and/or unconsciousness following the aura may help in the diagnosis. Sometimes, vertigo is the only symptom of epilepsy, which may pose a difficult diagnostic problem. Electroencephalogra-phy may show abnormalities during the attack.
+7. Epilepsy Vertigo may occur as an aura in temporal lobe epilepsy. The history of seizure and/or unconsciousness following the aura may help in the diagnosis. Sometimes, vertigo is the only symptom of epilepsy, which may pose a difficult diagnostic problem. Electroencephalography may show abnormalities during the attack.
 
 8. Cervical Vertigo Vertigo may follow injuries of neck 7-10 days after the accident. It is usually provoked with movements of neck to the side of injury. Examination shows tenderness of neck, spasms of cervical muscles and limitation of neck movements. X-rays show loss of cervical lordosis. Exact mechanism of cervical vertigo is not known. It may be due to disturbed vertebrobasilar circulation, involvement of sympathetic vertebral plexus or alteration of tonic neck reflexes.
 

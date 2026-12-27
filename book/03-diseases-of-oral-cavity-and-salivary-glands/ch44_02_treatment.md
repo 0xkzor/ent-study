@@ -10,7 +10,7 @@
 
 (c) Stage III and I V: Surgical resection, reconstruction with skin and/or myocutaneous flaps and postoperative radiotherapy to the site of lesion and nodes. Surgical resection is combined with neck dissection if nodes are clinically palpable.
 
-3. Carcinoma Oral Tongue (Table 44.1) It constitutes 5.87% of all body cancers in males and 1.94% of all body cancers in females. Head and neck cancers constitute 30% of all body cancers, and of these 25% affect the tongue only. Thus, along with other sites in the oral cavity, tongue cancer is very prevalent in India. Carcinoma involving anterior two-thirds of tongue is commonly seen in men in the age group of 50—70 years. It may also occur in younger age group and in females. It may also develop on a preexisting leukoplakia, long-standing dental ulcer or smoker and tobacco chewer (Fig. 44.12). Vast majority are squamous cell type.
+3. Carcinoma Oral Tongue (Table 44.1) It constitutes 5.87% of all body cancers in males and 1.94% of all body cancers in females. Head and neck cancers constitute 30% of all body cancers, and of these 25% affect the tongue only. Thus, along with other sites in the oral cavity, tongue cancer is very prevalent in India. Carcinoma involving anterior two-thirds of tongue is commonly seen in men in the age group of 50–70 years. It may also occur in younger age group and in females. It may also develop on a preexisting leukoplakia, long-standing dental ulcer or smoker and tobacco chewer (Fig. 44.12). Vast majority are squamous cell type.
 
 Site. Most common site is middle of the lateral border or the ventral aspect of the tongue (Fig. 44.13). Uncommonly, the tip or the dorsum may be involved.
 

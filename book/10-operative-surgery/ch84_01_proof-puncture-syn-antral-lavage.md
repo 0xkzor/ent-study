@@ -24,7 +24,7 @@ Acute maxillary sinusitis for fear of osteomyelitis.
 
 ## ANAESTHESIA
 
-In adults, local anaesthesia is preferred. A pack of 4% lignocaine with adrenaline is kept in inferior meatus for 10—15 min. In children, general anaesthesia is required. The area of middle meatus should be decongested to open the maxillary ostium for easy return of fluid.
+In adults, local anaesthesia is preferred. A pack of 4% lignocaine with adrenaline is kept in inferior meatus for 10–15 min. In children, general anaesthesia is required. The area of middle meatus should be decongested to open the maxillary ostium for easy return of fluid.
 
 ## POSITION
 
@@ -48,11 +48,11 @@ The lateral wall of inferior meatus is punctured with Lich-twitz. trocar and can
 
 1. Pack is removed after about an hour.
 
-2. Antibiotics should be given for 5—6 days in cases of suppuration.
+2. Antibiotics should be given for 5–6 days in cases of suppuration.
 
 3. Nasal decongestant drops should be used to improve patency of the ostium.
 
-4. Analgesics may be required for headache or postopera-live pain.
+4. Analgesics may be required for headache or postoperative pain.
 
 ## COMPLICATIONS
 
@@ -72,8 +72,12 @@ Note: This operation is now being performed less often. Most surgeons prefer to 
 
 Interior meatus
 
-**Fig. 84.1 Antral puncture.**
+**Fig. 84.1**
 
 *(no picture cut out for this figure: see the page picture [pages/p483.jpg](../../pages/p483.jpg))*
 
-Labels in the figure: Middle turbinate; Opening of; max. sinus in; middle meatus; Cannula.
+*(no picture cut out for this figure: see the page picture [pages/p483.jpg](../../pages/p483.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p483.jpg](../../pages/p483.jpg))*
+
+Labels in the figure: Middle turbinate; Opening of; max. sinus in; middle meatus; Cannula; Antral puncture..

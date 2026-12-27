@@ -88,6 +88,10 @@ The stapes has a head, neck, anterior and posterior crura, and a footplate. The 
 
 *(no picture cut out for this figure: see the page picture [pages/p009.jpg](../../pages/p009.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p009.jpg](../../pages/p009.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p009.jpg](../../pages/p009.jpg))*
+
 Labels in the figure: lcm-; Fig.; 1.15; A pneumatized petrous apex.; Malleus; Incus; Body; Head; Short; Neck; process; Anterior; Long; process; process; Lenticular; Lateral; process; process; Stapes; Handle; Head; Anterior; Posterior; crus; crus; Footplate.
 
 Ear ossicles and their parts.
@@ -130,7 +134,7 @@ Labels in the figure: Helicotrema; Stapes; Scala vestibuli; Scala tympani; Round
 
 2. Utricle and saccule
 
-The utricle lies in the posterior part of bony vestibule. It receives the five openings of the three semicircular ducts. It is also connected to the saccule through utriculosaccular duct. The sensory epithelium of the utricle is called macula and is concerned with linear acceleration and deceleration. The saccule also lies in the bony vestibule, anterior to the utricle and opposite the stapes footplate. Its sensory epithelium is also called the macula. Its exact function is not known. It probably also responds to linear acceleration and deceleration. In Méniére's disease, the distended saccule lies against the stapes footplate and can be surgically decompressed by perforating the footplate. (See Chapter 15 on Méniére's disease.)
+The utricle lies in the posterior part of bony vestibule. It receives the five openings of the three semicircular ducts. It is also connected to the saccule through utriculosaccular duct. The sensory epithelium of the utricle is called macula and is concerned with linear acceleration and deceleration. The saccule also lies in the bony vestibule, anterior to the utricle and opposite the stapes footplate. Its sensory epithelium is also called the macula. Its exact function is not known. It probably also responds to linear acceleration and deceleration. In Ménière's disease, the distended saccule lies against the stapes footplate and can be surgically decompressed by perforating the footplate. (See Chapter 15 on Ménière's disease.)
 
 3. Semicircular ducts
 
@@ -140,7 +144,7 @@ They are three in number and correspond exactly to the three bony canals. They o
 
 Endolymphatic duct is formed by the union of two ducts, one each from the saccule and the utricle. It passes through the vestibular aqueduct. Its terminal part is dilated to form endolymphatic sac, which lies between the two layers of dura on the posterior surface of the petrous bone.
 
-Endolymphatic sac is surgically important. It is exposed for drainage or shunt operation in Méniére's disease.
+Endolymphatic sac is surgically important. It is exposed for drainage or shunt operation in Ménière's disease.
 
 ## INNER EAR FLUIDS AND THEIR CIRCULATION
 

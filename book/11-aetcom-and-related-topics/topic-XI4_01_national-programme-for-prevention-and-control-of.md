@@ -14,7 +14,7 @@ Hearing loss is one of the most common challenges faced by the country. It aflZ�
 
 National Programme for Prevention and Control of Deafness (NPPCD) was launched with the purpose to identify, control and treat the ear disorders which cause the disease. It had been noticed that apart from severe to profound losses, a larger population also suffered from milder hearing losses and unilateral deafness which were often overlooked by the family and public.
 
-NPPCD was started by the Ministry of Health and Family Welfare as a pilot project in 2006—2007 (up to January 2007) covering 25 districts of 10 states and one union territory and later expanded in a phased manner. An objective was fixed to reduce the total burden of disease by 25% of existing burden by the 12th Five-Year Plan of the Government of India (2012-2017).'
+NPPCD was started by the Ministry of Health and Family Welfare as a pilot project in 2006–2007 (up to January 2007) covering 25 districts of 10 states and one union territory and later expanded in a phased manner. An objective was fixed to reduce the total burden of disease by 25% of existing burden by the 12th Five-Year Plan of the Government of India (2012-2017).'
 
 ## OBJECTIVES OF THE PROGRAMME
 

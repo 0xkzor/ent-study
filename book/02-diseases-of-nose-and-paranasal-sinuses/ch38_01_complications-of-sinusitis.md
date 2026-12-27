@@ -62,7 +62,7 @@ Mucocoele of sphenoid sinus or sphenoethmoidal mucocoele arises from slow expans
 
 Pyocoele or mucopyocoele is similar to mucocoele but its contents are purulent. It can result from infection of a mucocoele of any of the sinuses.
 
-Endoscopic surgery has replaced external operation of the sinuses for treatment of all mucocoele or mucopyo-coeles of various sinuses.
+Endoscopic surgery has replaced external operation of the sinuses for treatment of all mucocoele or mucopyocoeles of various sinuses.
 
 ## B. OSTEOMYELITIS
 
@@ -133,8 +133,6 @@ Frontal, ethmoid and sphenoid sinuses are closely related to anterior cranial fo
 Aetiology Infection of paranasal sinuses, particularly those of ethmoid and sphenoid and less commonly the
 
 [p. 234]
-
-## NOSE AND PARANASAL SINUSES
 
 ![FIGURE 38.7](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch38_p234_fig38-7.jpg)
 

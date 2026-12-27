@@ -22,7 +22,7 @@ def join(parts):
             out = (out + ' ' + p) if out else p
     return out.strip()
 
-DIAGRAM = ('• Lever ratio', 'Minimal loss (15', 'Tumour necrosis factor. Helps', 'Stasis of secretion in sinuses', 'Radiofrequency energy passed')
+DIAGRAM = ('Release of cytokines and recruitment', 'Tonsillar branches of ascending', '• Lever ratio', 'Minimal loss (15', 'Tumour necrosis factor. Helps', 'Stasis of secretion in sinuses', 'Radiofrequency energy passed')
 log = []; skipped = []
 for f in sorted(glob.glob('book/*/*.md')):
     if '13-book-index' in f.replace('\\', '/'): continue
@@ -39,7 +39,7 @@ for f in sorted(glob.glob('book/*/*.md')):
             if sum(is_body(x) for x in rest) >= max(2, 0.5 * len(rest)): start = i; break
         if start is None: continue
         keep, move = segs[:start], segs[start:]
-        # checked by eye 2026-12-27: these five are text inside a drawing (flowchart / diagram), not book text
+        # checked by eye 2026-12-27: these are text inside a drawing (flowchart / diagram), not book text
         if any(move[0].startswith(d) for d in DIAGRAM):
             skipped.append(f"{f}:{k+1} " + '; '.join(move)[:120]); continue
         text = join(move)

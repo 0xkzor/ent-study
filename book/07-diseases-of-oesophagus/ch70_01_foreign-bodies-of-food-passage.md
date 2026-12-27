@@ -92,13 +92,13 @@ Posteroanterior and lateral views of neck and similar views of the chest includi
 
 1. Endoscopic Removal Most of the FBs in oesophagus can be removed by oesophagoscopy under general anaesthesia. Both rigid and flexible scopes have been used to remove FBs from the oesophagus. Rigid oesophagoscope, appropriate for the size of the patient with proper type of forceps is preferred. Soft (meat pieces without bone, vegetable matter) and blunt objects can be removed with flexible scopes (see Table 70.1 for comparison of the two procedures).
 
-A hypopharyngeal speculum resembling a laryngoscope with long blade is less traumatic and more conve-nient to use for FBs lodged near the upper sphincter.
+A hypopharyngeal speculum resembling a laryngoscope with long blade is less traumatic and more convenient to use for FBs lodged near the upper sphincter.
 
 2. Cervical Oesophagotomy Impacted FBs or those with sharp hooks such as partial dentures located above thoracic inlet may require removal through an incision in the neck and opening of cervical oesophagus.
 
 3. Transthoracic Oesophagotomy For impacted FBs of thoracic oesophagus, chest is opened at the appropriate level.
 
-An FB which has passed the pylorus of stomach may pass through rest of the gastrointestinal tract without difficulty; stool should be examined daily for 3—4 days for spontaneous expulsion. The patient should take normal diet and no purgative should be administrated to hasten the passage of an FB. Operative interference is required when:
+An FB which has passed the pylorus of stomach may pass through rest of the gastrointestinal tract without difficulty; stool should be examined daily for 3–4 days for spontaneous expulsion. The patient should take normal diet and no purgative should be administrated to hasten the passage of an FB. Operative interference is required when:
 
 (a) The patient complains of pain and tenderness in abdomen.
 

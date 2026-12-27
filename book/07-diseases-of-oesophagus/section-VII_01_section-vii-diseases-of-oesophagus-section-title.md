@@ -4,20 +4,13 @@
 
 [p. 395]
 
-## SECTION
+## SECTION VII
+
+## DISEASES OF OESOPHAGUS
 
 ## SECTION OUTLINE
 
-67 Anatomy and Physiology of
-
-69 Dysphagia 404
-
-Oesophagus 397
-
-68 Disorders of Oesophagus 399
-
-## DISEASES OF
-
-## OESOPHAGUS
-
-70 Foreign Bodies of Food Passage 406
+- 67 Anatomy and Physiology of Oesophagus — page 397
+- 68 Disorders of Oesophagus — page 399
+- 69 Dysphagia — page 404
+- 70 Foreign Bodies of Food Passage — page 406

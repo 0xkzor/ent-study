@@ -4,15 +4,13 @@
 
 [p. 487]
 
-submucous Resection of
-
-Nasal Septum (SMR
+Submucous Resection of Nasal Septum (SMR Operation)
 
 Competency covered EN 3.5
 
 ## INDICATIONS
 
-Deviated nasal septum (DNS) causing symptoms of I. nasal obstruction and recurrent headaches.
+1. Deviated nasal septum (DNS) causing symptoms of nasal obstruction and recurrent headaches.
 
 2. DNS causing obstruction to ventilation of paranasal sinuses and middle ear, resulting in recurrent sinusitis and otitis media.
 
@@ -42,11 +40,9 @@ Reclining position with head-end of the table raised.
 
 ## STEPS OF OPERATION
 
-1. Infiltration of Nasal Septum It is done in its subperichondrial planes with 2% xylocaine and J •-50,000 adrenaline.
+1. Infiltration of Nasal Septum It is done in its subperichondrial planes with 2% xylocaine and 1:50,000 adrenaline.
 
-Incision A curvilinear incision with forward convexity is made at the mucocutaneous junction on the left side of the It cuts only through the mucosa and perichondrium.
-
-Operation)
+2. Incision A curvilinear incision with forward convexity is made at the mucocutaneous junction on the left side of the septum. It cuts only through the mucosa and perichondrium.
 
 3. Elevation of Mucoperichondrial and Mucoperiosteal Flap Plane of dissection is important. It should be beneath the perichondrium and periosteum (Fig. 87.1 A).
 
@@ -70,11 +66,9 @@ Operation)
 
 4. Antibiotic cover is given for 5-6 days.
 
-5. Nasal packs are gently removed after 24 h and thereafter, decongestant nasal drops and steam inhalations are given daily for 5—6 days.
+5. Nasal packs are gently removed after 24 h and thereafter, decongestant nasal drops and steam inhalations are given daily for 5–6 days.
 
 [p. 488]
-
-## 488 SECT!ON -
 
 ![FIGURE 87.1](../../images/10-operative-surgery/ch87_p488_fig87-1.jpg)
 

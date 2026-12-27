@@ -24,7 +24,7 @@ Five-year cure rate of about 30% can be expected.
 
 ## FRONTAL SINUS MALIGNANCY
 
-Frontal sinus malignancies are uncommon and are seen in the age group of 40—50 years with male predominance
+Frontal sinus malignancies are uncommon and are seen in the age group of 40–50 years with male predominance
 
 ### Clinical Features
 

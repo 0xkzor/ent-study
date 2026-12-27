@@ -4,40 +4,18 @@
 
 [p. 279]
 
-## SECTION
+## SECTION IV
 
 ## DISEASES OF PHARYNX
 
 ## SECTION OUTLINE
 
-51
-
-Anatomy and Physiology 47 of Pharynx 281
-
-52
-
-Adenoids and Other Inflammations
-
-53 48 of Nasopharynx 286
-
-54
-
-Tumours of Nasopharynx 289
-
-49
-
-Acute and Chronic
-
-55
-
-50
-
-Pharyngitis 300
-
-Acute and Chronic Tonsillitis 303
-
-Head and Neck Space Infections 309 Tumours of Oropharynx 317
-
-TUmours of Hypopharynx and Pharyngeal Pouch 322
-
-Snoring and Sleep Apnoea 325
+- 47 Anatomy and Physiology of Pharynx — page 281
+- 48 Adenoids and Other Inflammations of Nasopharynx — page 286
+- 49 Tumours of Nasopharynx — page 289
+- 50 Acute and Chronic Pharyngitis — page 300
+- 51 Acute and Chronic Tonsillitis — page 303
+- 52 Head and Neck Space Infections — page 309
+- 53 Tumours of Oropharynx — page 317
+- 54 Tumours of Hypopharynx and Pharyngeal Pouch — page 322
+- 55 Snoring and Sleep Apnoea — page 325

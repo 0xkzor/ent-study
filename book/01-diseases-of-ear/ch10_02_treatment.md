@@ -22,7 +22,7 @@ When fluid is thick and medical treatment alone does not help, fluid must be sur
 
 (a) Myringotomy and Aspiration of Fluid
 
-An incision is made in tympanic membrane and fluid aspirated with suction. Thick mucus may require instal-lation of saline or a mucolytic agent like chymotrypsin solution to liquefy mucus before it can be aspirated. Sometimes, two incisions are made in the tympanic membrane, one in the anteroinferior and the other in the anterosuperior quadrant to aspirate thick, glue-like secretions (Fig. 10.3) on "beer-can" principle.
+An incision is made in tympanic membrane and fluid aspirated with suction. Thick mucus may require installation of saline or a mucolytic agent like chymotrypsin solution to liquefy mucus before it can be aspirated. Sometimes, two incisions are made in the tympanic membrane, one in the anteroinferior and the other in the anterosuperior quadrant to aspirate thick, glue-like secretions (Fig. 10.3) on "beer-can" principle.
 
 (b) Grommet Insertion If myringotomy and aspiration combined with medical measures have not helped and fluid recurs, a grommet is inserted to provide continued aeration of middle ear (Fig. 10.4). It is left in place for weeks or months or till it is spontaneously extruded.
 
@@ -62,7 +62,7 @@ Management of such children involves:
 
 1. Finding the cause and eliminating it, if possible.
 
-2. Antimicrobial prophylaxis. Amoxicillin (20 mg/kg for 3—6 months) or sulphisoxazole have been used but they prevent only one and two bouts of otitis media in a year and have the disadvantage of creating antimicrobial resistance or hypersensitivity reaction and thus not preferred by many in favour of early insertion of tympanostomy tubes.
+2. Antimicrobial prophylaxis. Amoxicillin (20 mg/kg for 3–6 months) or sulphisoxazole have been used but they prevent only one and two bouts of otitis media in a year and have the disadvantage of creating antimicrobial resistance or hypersensitivity reaction and thus not preferred by many in favour of early insertion of tympanostomy tubes.
 
 3. Myringotomy and insertion of tympanostomy tube. If the child has four bouts of acute otitis media in 6 months or six bouts in 1 year, insertion of a tympanostomy tube is recommended.
 

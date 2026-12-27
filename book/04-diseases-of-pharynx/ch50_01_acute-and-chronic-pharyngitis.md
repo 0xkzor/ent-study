@@ -32,7 +32,7 @@ General Measures Bed rest, plenty of fluids, warm saline gargles or pharyngeal i
 
 Local discomfort in the throat in severe cases can be relieved by lignocaine viscous before meals to facilitate swallowing.
 
-Specific Treatment Streptococcal pharyngitis (Group A, beta-haemolyticus) is treated with penicillin G, 200,000- 250,000 units orally four times a day for 10 days or benzathine penicillin G, 600,000 units once i.m. for patient, 60 lb in weight and 1.2 million units once i.m. for patient >60 lb. In penicillin-sensitive individuals, erythromycin, 20—40 mg/kg body weight daily, in divided oral doses for 10 days is equally effective.
+Specific Treatment Streptococcal pharyngitis (Group A, beta-haemolyticus) is treated with penicillin G, 200,000- 250,000 units orally four times a day for 10 days or benzathine penicillin G, 600,000 units once i.m. for patient, 60 lb in weight and 1.2 million units once i.m. for patient >60 lb. In penicillin-sensitive individuals, erythromycin, 20–40 mg/kg body weight daily, in divided oral doses for 10 days is equally effective.
 
 Diphtheria is treated by diphtheria antitoxin and administration of penicillin or erythromycin (see p. 307). Gonococcal pharyngitis responds to conventional doses of penicillin or tetracycline.
 
@@ -88,7 +88,7 @@ A large number of factors are responsible:
 
 1. Persistent infection in the neighbourhood: In chronic rhinitis and sinusitis, purulent discharge constantly trickles down the pharynx and provides a constant Source of infection. This causes hypertrophy of the lateral pharyngeal bands.
 
-2. Mouth breathing: Breathing through the mouth exposes the pharynx to air which has not been filtered, humidi-fled and adjusted to body temperature thus making it more susceptible to infections. Mouth breathing is due to
+2. Mouth breathing: Breathing through the mouth exposes the pharynx to air which has not been filtered, humidified and adjusted to body temperature thus making it more susceptible to infections. Mouth breathing is due to
 
 Obstruction in the nose, e.g. nasal polypi, allergic or vasomotor rhinitis, turbinal hypertrophy, deviated septum or tumours.
 

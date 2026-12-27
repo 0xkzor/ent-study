@@ -118,7 +118,7 @@ Phase Differential Between Oval and Round Windows Sound waves striking the tympa
 
 **Fig. 2.3 Transformer action of the middle ear. Hydraulic effect of tympanic membrane and lever action of ossicles combine to compensate the sound energy lost during its transmission from air to liquid medium.**
 
-Labels in the figure: Axis of ossicular; movement; Stapes; • Effective vibratory; 45 mm2; area of TM; 3.2 mrn2; • Footplate area; • Areal ratio; 14:1; Tympanic; • Lever ratio (ossicles) 1.3:1; membrane; • Total transformer ratio 14 X 1.3; 18.2:1 (say 18:1).
+Labels in the figure: Axis of ossicular; movement; Stapes; • Effective vibratory; 45 mm2; area of TM; 3.2 mm2; • Footplate area; • Areal ratio; 14:1; Tympanic; • Lever ratio (ossicles) 1.3:1; membrane; • Total transformer ratio 14 X 1.3; 18.2:1 (say 18:1).
 
 windows simultaneously, they would cancel each other's effect with no movement of the perilymph and no hearing. This acoustic separation of windows is achieved by the presence of intact tympanic membrane and a cushion of air in the middle ear around the round window. Phase differential between the windows contributes 4 dB when the tympanic membrane is intact.
 
@@ -132,7 +132,7 @@ A sound wave, depending on its frequency, reaches maximum amplitude on a particu
 
 3. Neural Pathways
 
-Hair cells get innervation from the bipolar cells of spiral ganglion. Central axons of these cells collect to form the co- chlear nerve which goes to the ventral and dorsal cochlear nuclei. From there, both crossed and uncrossed fibres travel to the superior olivary nucleus, lateral lemniscus, inferior colliculus, medial geniculate body and finally reach the auditory cortex situated at the middle of superior temporal gyrus (Brodmann's area 41).
+Hair cells get innervation from the bipolar cells of spiral ganglion. Central axons of these cells collect to form the cochlear nerve which goes to the ventral and dorsal cochlear nuclei. From there, both crossed and uncrossed fibres travel to the superior olivary nucleus, lateral lemniscus, inferior colliculus, medial geniculate body and finally reach the auditory cortex situated at the middle of superior temporal gyrus (Brodmann's area 41).
 
 **Table 2.2: Natural resonance and efficiency of auditory apparatus**
 
@@ -149,7 +149,7 @@ Hair cells get innervation from the bipolar cells of spiral ganglion. Central ax
 
 ![FIGURE 2.4](../../images/01-diseases-of-ear/ch02_p019_fig2-4.jpg)
 
-**Fig. 2.4 Frequency localization in the cochiea. Higher frequencies are localized in the basal turn and then progressively decrease to- wards the apex. Base Apex**
+**Fig. 2.4 Frequency localization in the cochiea. Higher frequencies are localized in the basal turn and then progressively decrease towards the apex. Base Apex**
 
 Labels in the figure: 2000; 600; Apex; 4000; 1500; 100; 20,000; 1000; Base; 8000; +80 mV; —40 mV.
 
@@ -187,7 +187,7 @@ It is a DC potential and follows "envelope" of stimulating sound. It is produced
 
 **Fig. 2.6 Davis' battery model of cochlear transduction. Scala media has a DC potential of +80 mV. Stimulation of hair cells produces intracellular potential of —40 mV. This provides flow of current of 120 mV through the top of hair cells.**
 
-negative or positive. SP has been used in diagnosis of Méniére's disease. It is superimposed on VIIIth nerve action potential.
+negative or positive. SP has been used in diagnosis of Ménière's disease. It is superimposed on VIIIth nerve action potential.
 
 Both CM and SP are receptor potentials as seen in other sensory end organs. They differ from action potentials in that they (i) are graded rather than all or none phenomenon, (ii) have no latency, (iii) are not propagated and (iv) have no postresponse refractory period.
 
@@ -203,6 +203,6 @@ In the past, two theories of hearing were popular:
 
 (ii) Telephone theory or theory of Rutherford, also called theory of central analysis But now the theory of von Bekesy is widely accepted. It propounds that frequency analysis takes place peripherally at the cochlea and continues right up to the cortex. According to the resonance theory, if a tone is struck, the structures attuned to that frequency also vibrate. The basilar membrane stretching between osseous spiral lamina and lateral wall of cochlea has the smallest width near the basal turn of cochlea and progressively increases towards the apical turn (Fig. 2.5). The fibres of the basal turn are also maximally tense, and thus resonate in response to higher frequencies. As the length of fibres increases towards the apex of cochlea, lower frequencies start resonating. In other words, analysis of speech frequencies occurs peripherally at the level of the cochlea.
 
-In the telephone or Rutherford's theory, the cochlea simply collects the sound, converts it into electrical signals that are transmitted through the auditory nerve to the brain where the sound is analysed, i.e. the theory of central analysis. It is [p. 20] likened to the model of a telephone, where telephone receives sound or speech, and converts it into electrical impulses which pass through wires (auditory nerve fibres) to be recon-verted to sound at the level of the brain of the listener. Cochlea like a telephone does not analyse the sound.
+In the telephone or Rutherford's theory, the cochlea simply collects the sound, converts it into electrical signals that are transmitted through the auditory nerve to the brain where the sound is analysed, i.e. the theory of central analysis. It is [p. 20] likened to the model of a telephone, where telephone receives sound or speech, and converts it into electrical impulses which pass through wires (auditory nerve fibres) to be reconverted to sound at the level of the brain of the listener. Cochlea like a telephone does not analyse the sound.
 
 Travelling wave theory of von Bekesy is presently the most accepted theory. von Bekesy, while working on experimental models shared that sound waves travel along the basilar membrane. These sinusoidal waves peak at specific places according to the frequency of sound; the higher ones near the base of cochlea and the lower ones near the apex. Thus, it shows tonotopic localization at the level of the cochlea, and such tonotopic localizations have also been demonstrated at the level of inferior colliculus, medial geniculate body and the cortex, i.e. frequency analysis that takes place at the cochlea continues right up to the cortex.

@@ -146,7 +146,7 @@ Carcinoma Thyroid malignancies may present as a solitary nodule (see Table 66.6)
 
 Depends on diagnosis made (see Fig. 66.8).
 
-Suppressive Therapy for Nodules Enlargement of thyroid and formation of nodule(s) are dependent on trophic effect of TSH on thyroid cells. Suppressing TSH with exogenous T4 is assumed to reduce nodule formation. A nonrandomized study showed reduction of nodule in 30% of patients. But other studies which were randomized did not corroborate it. There is also no consen-sus how long to give therapy, how much to suppress TSH' whether nodule will decrease or only stabilize in size. Suppressive therapy has also the risk of cardiac arrhythmias and decrease in bone density in such patients who are usually euthyroid. In general suppressive therapy is not preferred.
+Suppressive Therapy for Nodules Enlargement of thyroid and formation of nodule(s) are dependent on trophic effect of TSH on thyroid cells. Suppressing TSH with exogenous T4 is assumed to reduce nodule formation. A nonrandomized study showed reduction of nodule in 30% of patients. But other studies which were randomized did not corroborate it. There is also no consensus how long to give therapy, how much to suppress TSH' whether nodule will decrease or only stabilize in size. Suppressive therapy has also the risk of cardiac arrhythmias and decrease in bone density in such patients who are usually euthyroid. In general suppressive therapy is not preferred.
 
 ## THYROID SURGERY
 

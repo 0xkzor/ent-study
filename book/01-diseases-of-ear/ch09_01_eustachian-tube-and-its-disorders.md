@@ -42,7 +42,7 @@ Labels in the figure: CN XI through vagus).; — Tympanic end; Bony part; Isthmu
 
 (d) Rupture of atrophic area of tympanic membrane if too much pressure is used.
 
-4. Toynbee's Test While the above three tests use a positive pressure, Toynbee's manoeuvre causes negative pressure. It is a more physiological test. It is performed by asking the patient to swallow while nose has been pinched. This draws air from the middle ear into the nasopharynx and causes inward movement of tympanic membrane, which is veri-fied by the examiner otoscopically or with a microscope.
+4. Toynbee's Test While the above three tests use a positive pressure, Toynbee's manoeuvre causes negative pressure. It is a more physiological test. It is performed by asking the patient to swallow while nose has been pinched. This draws air from the middle ear into the nasopharynx and causes inward movement of tympanic membrane, which is verified by the examiner otoscopically or with a microscope.
 
 5. Tympanometry (Also Called Inflation-Deflation Test) In this test, positive and negative pressures are created in the external ear canal and the patient swallows repeatedly. The ability of the tube to equilibrate positive and negative pressures to the ambient pressure indicates normal tubal function. The test can be done both in patients with perforated or intact tympanic membranes (see p. 28).
 
@@ -153,7 +153,7 @@ Principles of management of retraction pockets and atelectasis of middle ear wou
 
 In this condition, the eustachian tube is abnormally patent. Most of the time it is idiopathic but rapid weight loss, pregnancy especially third trimester, or multiple sclerosis can also cause it.
 
-Patient's chiefcomplaints are hearing his own voice (auto-phony), even his own breath sounds, which is very disturbing. Due to abnormal potency, pressure changes in the nasopharynx are easily transmitted to the middle ear so much so that the movements of tympanic can be seen with inspiration and expiration; these movements are further exaggerated if patient breathes after closing the opposite nostril.
+Patient's chiefcomplaints are hearing his own voice (autophony), even his own breath sounds, which is very disturbing. Due to abnormal potency, pressure changes in the nasopharynx are easily transmitted to the middle ear so much so that the movements of tympanic can be seen with inspiration and expiration; these movements are further exaggerated if patient breathes after closing the opposite nostril.
 
 Acute condition of patulous tube is self-limiting and does not require treatment. In others, weight gain, oral administration of potassium iodide is helpful but some long-standing cases may require cauterization of the tubes or insertion of a grommet.
 

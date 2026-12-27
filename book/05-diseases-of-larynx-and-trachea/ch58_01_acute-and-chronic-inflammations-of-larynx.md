@@ -96,7 +96,7 @@ The
 
 PE 28.6
 
-It inflammatory condition of the larynx, trachea and bronchi, more common than acute epiglottitis.
+It is an inflammatory condition of the larynx, trachea and bronchi, more common than acute epiglottitis.
 
 ## AETIOLOGY
 
@@ -108,7 +108,7 @@ The loose areolar tissue in the subglottic region swells up and causes respirato
 
 ## SYMPTOMATOLOGY
 
-Disease starts as upper respiratory infection with hoarseness and croupy cough. There is fever of 39—40°C. This may be followed by difficulty in breathing and inspiratory type of stridor. Respiratory difficulty may gradually increase with signs of upper airway obstruction, i.e. suprasternal and intercostal recession. Differences between acute epiglottitis and acute laryngo-tracheo-bronchitis are given in Table 58.1.
+Disease starts as upper respiratory infection with hoarseness and croupy cough. There is fever of 39–40°C. This may be followed by difficulty in breathing and inspiratory type of stridor. Respiratory difficulty may gradually increase with signs of upper airway obstruction, i.e. suprasternal and intercostal recession. Differences between acute epiglottitis and acute laryngo-tracheo-bronchitis are given in Table 58.1.
 
 ## TREATMENT
 
@@ -184,11 +184,11 @@ TREATMENT (See also Page 303)
 
 1. Diphtheria antitoxin: Dose depends on clinical severity and duration of illness, and varies from 20,000 to 100,000 units i.v. route as saline infusion after a test dose. It neutralizes free toxin circulating in the blood.
 
-2. Antibacterials: Benzylpenicillin, 500,000 units i.m. every 6 h for 7—10 days, or amoxicillins is effective against diphtheria bacilli. Erythromycin can be given to those who are allergic to penicillin.
+2. Antibacterials: Benzylpenicillin, 500,000 units i.m. every 6 h for 7–10 days, or amoxicillins is effective against diphtheria bacilli. Erythromycin can be given to those who are allergic to penicillin.
 
 3. Maintenance of airway: Tracheostomy may become essential. Direct laryngoscopy, removal of diphtheritic membrane and intubation can be done. Intubation relieves respiratory obstruction and can make subsequent tracheostomy easy.
 
-4. Complete bed rest: Complete bed rest for 2—4 weeks is essential to guard against effects of myocarditis.
+4. Complete bed rest: Complete bed rest for 2–4 weeks is essential to guard against effects of myocarditis.
 
 5. Contacts should be immunized.
 
@@ -238,7 +238,7 @@ often
 
 ## TREATMENT
 
-If there is airway obstruction, intubation of larynx or tracheostomy will be immediately required. Less severe cases are treated conservatively and treatment will depend on the cause. An injection of adrenaline (1:1000) 0.3—0.5 mL in., repeated in 15 min if necessary, is useful in allergic or angioneurotic oedema. Steroids are useful in epiglottitis, laryngo-tracheo-bronchitis or oedema due to traumatic, allergic or postradiation causes.
+If there is airway obstruction, intubation of larynx or tracheostomy will be immediately required. Less severe cases are treated conservatively and treatment will depend on the cause. An injection of adrenaline (1:1000) 0.3–0.5 mL in., repeated in 15 min if necessary, is useful in allergic or angioneurotic oedema. Steroids are useful in epiglottitis, laryngo-tracheo-bronchitis or oedema due to traumatic, allergic or postradiation causes.
 
 ## CHRONIC LARYNGITIS
 
@@ -296,7 +296,7 @@ Initially, there is hyperaemia, oedema and cellular infiltration in the submucos
 
 ### Clinical Features
 
-This disease mostly affects males (8:1) in the age group of 30—50 years.
+This disease mostly affects males (8:1) in the age group of 30–50 years.
 
 Hoarseness, constant desire to clear the throat, dry cough, tiredness of voice and discomfort in throat when the voice has been used for an extended period of time are the common presenting symptoms.
 

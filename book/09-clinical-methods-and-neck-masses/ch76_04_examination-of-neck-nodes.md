@@ -90,7 +90,7 @@ of cricoid cartilage (or where omohyoid muscle crosses the jugular vein) below.
 
 Level IV: tower Jugular Nodes
 
-They are located along the lower third of jugular vein; from lower border of cricoid cartilage to the clavicle. Vir-chow's node is included into this level.
+They are located along the lower third of jugular vein; from lower border of cricoid cartilage to the clavicle. Virchow's node is included into this level.
 
 - Facial
 

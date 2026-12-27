@@ -14,7 +14,7 @@ On laryngoscopy, vocal cords appear as fusiform swellings with pale translucent 
 
 ## TREATMENT
 
-1. Decortication of the vocal cords, i.e. removal of strip of epithelium, is done first on one side and 3—4 weeks later on the other.
+1. Decortication of the vocal cords, i.e. removal of strip of epithelium, is done first on one side and 3–4 weeks later on the other.
 
 2. Voice rest.
 
@@ -60,7 +60,7 @@ They would greatly depend on the stage of tuberculosis. Weakness of voice is the
 
 1. Hyperaemia of the vocal cord in its whole extent or confined to posterior part with impairment of adduction is the first sign.
 
-2. Swelling in the interarytenoid region giving a mamil-lated appearance.
+2. Swelling in the interarytenoid region giving a mamillated appearance.
 
 3. Ulceration of vocal cord giving mouse-nibbled appearance.
 

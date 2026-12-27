@@ -111,7 +111,7 @@ A normal healthy adult sleeps for 7-8 h. Sleep occurs in two phases: non-REM and
 - Decreased libido
 - Traffic accidents
 
-semiregular cycles, each cycle lasting for 90—120 min. There are thus three or four cycles of sleep.
+semiregular cycles, each cycle lasting for 90–120 min. There are thus three or four cycles of sleep.
 
 ### Non-REM Sleep
 
@@ -207,7 +207,7 @@ Treatment (Nonsurgical)
 
 [p. 328]
 
-4. Continuous positive airway pressure (CPAP): It provides pneumatic splint to airway and increases its cali-bre. Optimum airway pressure for device to open the airway is determined during sleep study and is usually kept at 5-20 cm 1-120. About 40% of patients find the use of CPAP device cumbersome and difficult to carry with them when travelling and thus stop using it.
+4. Continuous positive airway pressure (CPAP): It provides pneumatic splint to airway and increases its calibre. Optimum airway pressure for device to open the airway is determined during sleep study and is usually kept at 5-20 cm 1-120. About 40% of patients find the use of CPAP device cumbersome and difficult to carry with them when travelling and thus stop using it.
 
 When CPAP is not tolerated, a BiPAP (bilevel positive airway pressure) device is used. It delivers positive pressure at two fixed levels—a higher inspiratory and a lower expiratory pressure. Now an autotitrating PAP (APAP) is also available which continuously adjusts the pressure. their disadvantages are same as those of CPAP.
 

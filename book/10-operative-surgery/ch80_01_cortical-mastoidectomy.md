@@ -52,7 +52,7 @@ Incision cuts through soft tissues up to the periosteum. Temporalis muscle is no
 
 Periosteum is scraped from the surface of mastoid and posterosuperior margin of osseous meatus. Tendinous fibres of sternomastoid are sharply cut and scraped down. A self-retaining mastoid retractor is applied.
 
-3. Removal of Mastoid Cortex and Exposure of Antrum Mastoid cortex is removed with burr, or gouge and hammer. Mastoid antrum is exposed in the area of suprameatal triangle (MacEwen's triangle). In an adult, antrum lies 12—15 mm from the surface. Horizontal semicircular canal is identified. Keep in mind the presence of Korner's septum which would need removal to explore the antrum.
+3. Removal of Mastoid Cortex and Exposure of Antrum Mastoid cortex is removed with burr, or gouge and hammer. Mastoid antrum is exposed in the area of suprameatal triangle (MacEwen's triangle). In an adult, antrum lies 12–15 mm from the surface. Horizontal semicircular canal is identified. Keep in mind the presence of Korner's septum which would need removal to explore the antrum.
 
 4. Removal of Mastoid Air Cells All accessible mastoid air cells are removed leaving behind the bony plate of tegmen tympani above, sinus plate behind and posterior meatal wall in front.
 
@@ -74,7 +74,7 @@ Postenor meatal wall is left intact.
 
 1. Antibiotics started preoperatively are continued postoperatively for at least 1 week. Culture swab taken from the mastoid, during operation, may dictate a change in the antibiotic.
 
-2. Drain, if put, is removed in 24—48 h and sterile dressing done.
+2. Drain, if put, is removed in 24–48 h and sterile dressing done.
 
 3. Stitches are removed on the sixth day.
 

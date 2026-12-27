@@ -44,7 +44,7 @@ Medical
 
 2. Antihistaminics and oral nasal decongestants are helpful in relieving nasal obstruction, sneezing and rhinorrhoea.
 
-3. Topical steroid sprays (e.g. beclomethasone dipropio-nate, budesonide or fluticasone), used as sprays are useful to control symptoms.
+3. Topical steroid sprays (e.g. beclomethasone dipropionate, budesonide or fluticasone), used as sprays are useful to control symptoms.
 
 4. Systemic steroids can be given for a short time in very severe cases.
 
@@ -66,7 +66,7 @@ Nasal mucosa responds to several different stimuli producing symptoms of rhiniti
 
 [p. 199]
 
-1. Drug-Induced Rhinitis Several antihypertensive drugs such as reserpine, guanethidine, methyl dopa and propranolol are sympathetic blocking agents and cause nasal stuffiness. Some anticholinesterase drugs, e.g. neo-stigmine, used in the treatment of myasthenia gravis, have acetylcholine like action and cause nasal obstruction. Contraceptive pills also cause nasal obstruction because of oestrogens.
+1. Drug-Induced Rhinitis Several antihypertensive drugs such as reserpine, guanethidine, methyl dopa and propranolol are sympathetic blocking agents and cause nasal stuffiness. Some anticholinesterase drugs, e.g. neostigmine, used in the treatment of myasthenia gravis, have acetylcholine like action and cause nasal obstruction. Contraceptive pills also cause nasal obstruction because of oestrogens.
 
 2. Rhinitis Medicamentosa Topical decongestant nasal drops are notorious to cause rebound phenomenon. %eir 1 excessive use causes rhinitis. It is treated by withdrawal of nasal drops, short course of systemic steroid therapy and in some cases, surgical reduction of turbinates, if they have become hypertrophied.
 
@@ -74,7 +74,7 @@ Nasal mucosa responds to several different stimuli producing symptoms of rhiniti
 
 4. Honeymoon Rhinitis This usually follows sexual excitement leading to nasal stuffiness.
 
-5. Emotional Rhinitis Nose may react to several emotional stimuli. Psychological states like anxiety, tension, hostility, humiliation, resentment and grief are all known to cause rhinitis. Treatment is proper counselling for psychological adjustment. Imipramine, which has both antide-pressant and anticholinergic effects, has been found useful.
+5. Emotional Rhinitis Nose may react to several emotional stimuli. Psychological states like anxiety, tension, hostility, humiliation, resentment and grief are all known to cause rhinitis. Treatment is proper counselling for psychological adjustment. Imipramine, which has both antidepressant and anticholinergic effects, has been found useful.
 
 6. Rhinitis Due to Hypothyroidism Hypothyroidism leads to hypoactivity of the sympathetic system with predominance of parasympathetic activity causing nasal stuffiness and "colds". Replacement of thyroid hormone relieves the condition.
 

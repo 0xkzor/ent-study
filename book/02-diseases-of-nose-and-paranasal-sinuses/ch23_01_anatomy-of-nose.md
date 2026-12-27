@@ -6,7 +6,7 @@
 
 Anatomy of Nose
 
-Competencies covered EN 1.1, EN 1.2,AN 37.1
+Competencies covered EN 1.1, EN 1.2, AN 37.1
 
 ## EXTERNAL NOSE
 
@@ -18,11 +18,11 @@ It is pyramidal in shape with its root up and the base directed downwards. Vario
 
 Upper one-third of the external nose is bony while lower two-thirds are cartilaginous. The bony part consists of two nasal bones which meet in the midline and rest on the upper part of the nasal process of the frontal bones and are also held between the frontal processes of the maxillae (Fig. 23.2).
 
-Cartilaginous Part
+### Cartilaginous Part
 
 It consists of:
 
-Upper lateral cartilages: They extend from the undersurface of the nasal bones above, to the alar cartilages below. -They fuse with each other and with the upper border of the septal cartilage in the midline anteriorly. The lower free edge of upper lateral cartilage is seen intranasally as limen vestibule, nasal valve or limen nasi on each side.
+1. Upper lateral cartilages: They extend from the undersurface of the nasal bones above, to the alar cartilages below. They fuse with each other and with the upper border of the septal cartilage in the midline anteriorly. The lower free edge of upper lateral cartilage is seen intranasally as limen vestibule, nasal valve or limen nasi on each side.
 
 2. Lower lateral cartilages (alar cartilages): Each alar cartilage is U-shaped. It has a lateral crus which forms the ala and a medial crus which runs in the columella. Lateral crus overlaps lower edge of upper lateral cartilage on each side.
 
@@ -46,11 +46,9 @@ It is divided into right and left nasal cavities by nasal septum. Each nasal cav
 
 Anterior and inferior part of nasal cavity is called vestibule. It is lined by skin and contains sebaceous glands, hair follicles and the hair called vibrissae. Its upper limit on the lateral wall is marked by limen nasi (also called nasal valve).
 
-1. Nasal valve: Sometimes called internal nasal valve. The upper lateral cartilage meets the nasal septum in the midline forming an angle of 10–15°. This is the narrowest area in the nose and plays an important part in regulating the flow of air into the nose. Physi-ologicallv, it provides resistance to the flow of air and thus helping in filtration, warming and humidification of air. During hump removal and medialization of nasal dorsum in rhinoplasty, the function of this valve may get disturbed leading to nasal obstruction.
+1. Nasal valve: Sometimes called internal nasal valve. The upper lateral cartilage meets the nasal septum in the midline forming an angle of 10–15°. This is the narrowest area in the nose and plays an important part in regulating the flow of air into the nose. Physiologically, it provides resistance to the flow of air and thus helping in filtration, warming and humidification of air. During hump removal and medialization of nasal dorsum in rhinoplasty, the function of this valve may get disturbed leading to nasal obstruction.
 
 [p. 156]
-
-## DISEASES OF NOSE AND PARANASAL SINUSES
 
 Root of nose
 
@@ -76,9 +74,13 @@ Alar cartilage:
 
 *(no picture cut out for this figure: see the page picture [pages/p156.jpg](../../pages/p156.jpg))*
 
+*(no picture cut out for this figure: see the page picture [pages/p156.jpg](../../pages/p156.jpg))*
+
+*(no picture cut out for this figure: see the page picture [pages/p156.jpg](../../pages/p156.jpg))*
+
 Labels in the figure: Nasal bone; Frontal process; of maxilla; Lateral cartilage; Lesser alar; cartilages; Alar cartilage; Septal cartilage; Caudal border of.
 
-2. Nasal valve area: It is the cross-sectional area at the level of lower border of upper lateral cartilage, corresponding part of caudal septum and head of inferior turbinate and measures nearly 55—73 mm (Fig. 23.3).
+2. Nasal valve area: It is the cross-sectional area at the level of lower border of upper lateral cartilage, corresponding part of caudal septum and head of inferior turbinate and measures nearly 55–73 mm (Fig. 23.3).
 
 ![FIGURE 23.3](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch23_p156_fig23-3.jpg)
 
@@ -124,13 +126,11 @@ The ostia of various sinuses draining anterior to basal lamella form anterior gr
 
 Middle Meatus It shows several important structures which are Important in endoscopic surgery of the sinuses (Fig. 23.6).
 
-Uncinate process is a hook-like structure running in from anterosuperior to posteroinferior direction. Its posterosuperior border is sharp and runs parallel to anterior border of bulla ethmoidalis; the gap between the two is called hiatus semilunaris (inferior). It is a two- dimensional space of 1-2 mm width.
+Uncinate process is a hook-like structure running in from anterosuperior to posteroinferior direction. Its posterosuperior border is sharp and runs parallel to anterior border of bulla ethmoidalis; the gap between the two is called hiatus semilunaris (inferior). It is a two-dimensional space of 1-2 mm width.
 
-"Ibe anteroinferior border of uncinate process is at- tached to the lateral wall. Posteroinferior end of uncinate process is attached to inferior turbinate dividing the
+"Ibe anteroinferior border of uncinate process is attached to the lateral wall. Posteroinferior end of uncinate process is attached to inferior turbinate dividing the
 
 [p. 158]
-
-## AND PARANASAL SINUSES
 
 ![FIGURE 23.6](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch23_p158_fig23-6.jpg)
 
@@ -154,19 +154,19 @@ maxillary sinus are sometimes seen in the anterior or posterior fontanel (Fig. 2
 
 **Fig. 23.8 (A) Coronal section through middle meatus. Uncinate process forms the medial wall and floor of the infundibulum. (B) Coronal section showing relationships of uncinate process, bulla ethmoidalis, middle turbinate, maxillary sinus, orbit and cribriform plate.**
 
-Labels in the figure: Middle; turbinate; Hiatus; 9'; semilunaris; Bulla; Septum; ethmoidalis; Inferior; Infundibulum turbinate; Uncinate; process; B; Cribriform plate; Suprabullar recess; Bulla ethmoidalis; Lamina papyracea; Middle turbinate; Uncinate process; Max. sinus.
+Labels in the figure: Middle turbinate; Hiatus semilunaris; Bulla ethmoidalis; Septum; Inferior turbinate; Infundibulum; Uncinate process; A; B; Cribriform plate; Suprabullar recess; Bulla ethmoidalis; Lamina papyracea; Middle turbinate; Uncinate process; Max. sinus.
 
 ![FIGURE 23.9](../../images/02-diseases-of-nose-and-paranasal-sinuses/ch23_p159_fig23-9.jpg)
 
 **Fig. 23.9 Axial view showing middle meatus and its structure. Note also the retrobullar recess.**
 
-Labels in the figure: Nasolacrimal duct; Hiatus; semilunaris; Uncinate; process; Middle; Infundibulum; turbinate; Bulla; ethmoidalis; Retrobullar; recess; (or sinus lateralis).
+Labels in the figure: Nasolacrimal duct; Hiatus semilunaris; Middle turbinate; Uncinate process; Infundibulum; Bulla ethmoidalis; Retrobullar recess (or sinus lateralis).
 
 is also called hiatus semilunaris superior in contrast to hiatus semilunaris inferior referred to before.
 
 Atrium of the Middle Meatus It is a shallow depression lying in front of middle turbinate and above the nasal vestibule.
 
-Agger Nasi It is an elevation just anterior to the attachment of middle turbinate. When pneumatized it contains air cells, the agger nasi cells, which communicate with the frontal recess. An enlarged agger nasi cell may encroach On frontal recess area, constricting it and causing mechanical obstruction to frontal sinus drainage.
+Agger Nasi It is an elevation just anterior to the attachment of middle turbinate. When pneumatized it contains air cells, the agger nasi cells, which communicate with the frontal recess. An enlarged agger nasi cell may encroach on frontal recess area, constricting it and causing mechanical obstruction to frontal sinus drainage.
 
 Pneumatization of middle turbinate leads to an enlarged ballooned out middle turbinate called concha bullosa. It drains into frontal recess directly or through agger nasi cells. Haller cells are air cells situated in the roof of maxillary sinus. They are pneumatized from anterior or posterior ethmoid cells. Enlargement of Haller cells encroaches on ethmoid infundibulum, impeding draining of maxillary sinus.
 
@@ -174,15 +174,13 @@ Ostiomeatal Unit or Complex As the name indicates, it is an area where ostia of 
 
 Superior Turbinate It is also an ethmoturbinal and is situated posterior and superior to middle turbinate. It may also get pneumatized by one or more cells. It forms an important landmark to identify ostium of sphenoid sinus which lies medial to it.
 
-Superior Meatus It is a space below the superior turbinate. Posterior ethmoid cells open into it. The number of posterior ethmoid cells varies from I to 5. Onodi cell is a posterior ethmoidal cell which may grow posteriorly by the side of sphenoid sinus or superior to it for as much distance as 1.5 cm from the anterior surface of sphenoid. Onodi cell is surgically important as the optic nerve may be related to its lateral wall.
+Superior Meatus It is a space below the superior turbinate. Posterior ethmoid cells open into it. The number of posterior ethmoid cells varies from 1 to 5. Onodi cell is a posterior ethmoidal cell which may grow posteriorly by the side of sphenoid sinus or superior to it for as much distance as 1.5 cm from the anterior surface of sphenoid. Onodi cell is surgically important as the optic nerve may be related to its lateral wall.
 
 Sphenoethmoidal Recess It is situated above the superior turbinate. Sphenoid sinus opens into it.
 
 Supreme Turbinate It is sometimes present above the superior turbinate and has a narrow meatus beneath it.
 
 [p. 160]
-
-## AND PARANASAL SINUSES
 
 The ostium of sphenoid sinus is situated in the sphenoethmoidal recess medial to the superior or supreme turbinate. It can be located endoscopically about 1 cm above the upper margin of posterior choana close to the posterior border of the septum.
 

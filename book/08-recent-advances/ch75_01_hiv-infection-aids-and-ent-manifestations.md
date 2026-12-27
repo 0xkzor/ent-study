@@ -12,7 +12,7 @@ Competency covered EN 4.53
 
 ## ACQUIRED IMMUNODEFICIENCY SYNDROME,
 
-Acquired immunodeficiency syndrome is caused by retrovi-ruses. Those infecting the human beings are of two types: (i) HIV type I—which is the most common and very pathogenic and (ii) HIV type II—which is less common and less pathogenic. Once virus enters the body, it attacks T-lymphocytes and other cells which have CD4 surface marker. CD4 T-lymphocytes are normally associated with helper-inducer function of the immune system. With the fall in CD4 lymphocytes below 500 cells/mm³ (normal 600— 1500 cells/mm3), the immune system starts breaking down with the appearance of opportunistic infections and unusual malignancies, when it is called AIDS. When CD4-cell count falls below 200 cells/mm3, death occurs within 2-3 years.
+Acquired immunodeficiency syndrome is caused by retroviruses. Those infecting the human beings are of two types: (i) HIV type I—which is the most common and very pathogenic and (ii) HIV type II—which is less common and less pathogenic. Once virus enters the body, it attacks T-lymphocytes and other cells which have CD4 surface marker. CD4 T-lymphocytes are normally associated with helper-inducer function of the immune system. With the fall in CD4 lymphocytes below 500 cells/mm³ (normal 600— 1500 cells/mm3), the immune system starts breaking down with the appearance of opportunistic infections and unusual malignancies, when it is called AIDS. When CD4-cell count falls below 200 cells/mm3, death occurs within 2-3 years.
 
 ## MODES OF TRANSMISSION
 
@@ -86,7 +86,7 @@ After exposure, the disease runs through the following stages:
 
 2. Latent period: This is the asymptomatic period and may last for a variable period, on an average 10 years.
 
-In up to 5%–10% of cases latent period may be 15 years or more. They are called long-term survtvors or long-term nonprogressors. In some cases, about 10%, latent period is short, nearly 3 years. They are called rapid progressors. During this period no virus is detectable in plasma though it is replicating in the lymphoid tissue and the CD4 T-helper cell number and function is de-teriorating. Antibody test becomes positive in 2—4 months of infection.
+In up to 5%–10% of cases latent period may be 15 years or more. They are called long-term survtvors or long-term nonprogressors. In some cases, about 10%, latent period is short, nearly 3 years. They are called rapid progressors. During this period no virus is detectable in plasma though it is replicating in the lymphoid tissue and the CD4 T-helper cell number and function is de-teriorating. Antibody test becomes positive in 2–4 months of infection.
 
 3. Advanced disease: It starts after several years. The CD4 T-cell count falls below 200 cells/mm³ and patient becomes susceptible to opportunistic infections. There are clinical signs and symptoms of AIDS and death may occur within 2 years.
 
@@ -198,7 +198,7 @@ Diagnostic tests are based on identification of antibodies or viral antigens. An
 
 2. Western blot: It is a confirmatory test and specific for HIV antibodies.
 
-3. CD4 count: Normal count is 600—1500/mm3. Decreasing counts indicate immune compromise and the corresponding risk for development of opportunistic infections and malignancies. Disease has been classified according to CD4 counts such as (i) less than 500 cells/ mm3; (ii) 200—499 cells/mm³ or (iii) less than [p. 439] 200 cells/rnm3•, AIDS-defining illnesses appear when CD4 count fall below 200/mm³.
+3. CD4 count: Normal count is 600–1500/mm3. Decreasing counts indicate immune compromise and the corresponding risk for development of opportunistic infections and malignancies. Disease has been classified according to CD4 counts such as (i) less than 500 cells/ mm3; (ii) 200–499 cells/mm³ or (iii) less than [p. 439] 200 cells/rnm3•, AIDS-defining illnesses appear when CD4 count fall below 200/mm³.
 
 4. p24 antigen assay: It detects p24 core protein of HIV The test is positive even prior to seroconversion. High levels of p24 antigen are present before development of antibodies and are useful in those suspected of acute HIV syndrome.
 

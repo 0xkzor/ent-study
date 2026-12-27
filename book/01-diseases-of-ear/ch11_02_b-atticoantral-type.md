@@ -100,7 +100,7 @@ Features Indicating Complications in CSOM
 
 See Table 11.2 for the comparison of canal wall up and canal wall down procedures.
 
-Endoscopic assisted removal of limited cholesteo-toma can now be done using angled endoscopes and
+Endoscopic assisted removal of limited cholesteatoma can now be done using angled endoscopes and
 
 **Table 11.2: Comparison of canal wall up and canal wall down procedures**
 
@@ -165,7 +165,7 @@ Labels in the figure: Without cholesteatoma; Dry perforation; Wet perforation; �
 
 ## DIAGNOSIS
 
-In the presence of secondary pyogenic infection, tubercular otitis media may be indistinguishable from CSOM. Culture of ear discharge for tubercle bacilli, histopathological examination of granulations and X-ray or CT scan of chest, and other evidence of tuberculosis in the body help to confirm the diagnosis. Presently DNA probe and PCR (polymerase chain reaction) from the ear discharge can give early diagnosis in 3—7 days.
+In the presence of secondary pyogenic infection, tubercular otitis media may be indistinguishable from CSOM. Culture of ear discharge for tubercle bacilli, histopathological examination of granulations and X-ray or CT scan of chest, and other evidence of tuberculosis in the body help to confirm the diagnosis. Presently DNA probe and PCR (polymerase chain reaction) from the ear discharge can give early diagnosis in 3–7 days.
 
 ## TREATMENT
 

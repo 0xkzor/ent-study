@@ -18,4 +18,4 @@
 
 7. Investigate and treat the patient for any underlying local or general cause.
 
-Hereditary Haemorrhagic Telangiectasia (Fig. 33.3) It occurs on the anterior part of nasal septum and is the cause of recurrent bleeding. It can be treated by using Argon, KTP or Nd:YAG laser. The procedure may require to be repeated several times in a year as telangiectasia recurs in the surrounding mucosa. Some cases require sep-todermoplasty where anterior part of septal mucosa is excised and replaced by a split-skin graft.
+Hereditary Haemorrhagic Telangiectasia (Fig. 33.3) It occurs on the anterior part of nasal septum and is the cause of recurrent bleeding. It can be treated by using Argon, KTP or Nd:YAG laser. The procedure may require to be repeated several times in a year as telangiectasia recurs in the surrounding mucosa. Some cases require septodermoplasty where anterior part of septal mucosa is excised and replaced by a split-skin graft.

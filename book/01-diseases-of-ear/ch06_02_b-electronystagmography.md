@@ -12,7 +12,7 @@ The patient is asked to follow a series of vertical stripes on a drum moving fir
 
 ## D. ROTATION TEST
 
-The patient is seated in Barany's revolving chair with his head tilted 30° forward and then is rotated 10 turns in 20 s. The chair is stopped abruptly and nystagmus observed. Normally, there is nystagmus for 25—40 s. The test is useful as it can be performed in cases of congenital abnormalities where ear canal has failed to develop and it is not possible to perform the caloric test. Disadvantage of the test is that both labyrinths are simultaneously stimulated during the rotation process and cannot be tested individually. The test has now been made more sophisticated by using torsion swings, electronystagmography and computer analysis of the results.
+The patient is seated in Barany's revolving chair with his head tilted 30° forward and then is rotated 10 turns in 20 s. The chair is stopped abruptly and nystagmus observed. Normally, there is nystagmus for 25–40 s. The test is useful as it can be performed in cases of congenital abnormalities where ear canal has failed to develop and it is not possible to perform the caloric test. Disadvantage of the test is that both labyrinths are simultaneously stimulated during the rotation process and cannot be tested individually. The test has now been made more sophisticated by using torsion swings, electronystagmography and computer analysis of the results.
 
 ## E. GALVANIC TEST
 
@@ -44,6 +44,6 @@ From utricle → superior vestibular nerve → vestibular nuclei → medial long
 
 Air-conducted sounds primarily activate the saccule, while bone-conducted sounds activate both the saccule and the utricle.
 
-VEMP study is being used clinically and the equipment is also available but needs further research. VEMP is being used to find the origin of an acoustic neurons (from superior or inferior vestibular nerve), Méniére's disease, superior canal dehiscence, vestibular neuritis and localizations of lesions of posterior cranial fossa, i.e. from the upper or lower brainstem.
+VEMP study is being used clinically and the equipment is also available but needs further research. VEMP is being used to find the origin of an acoustic neurons (from superior or inferior vestibular nerve), Ménière's disease, superior canal dehiscence, vestibular neuritis and localizations of lesions of posterior cranial fossa, i.e. from the upper or lower brainstem.
 
 Vestibulo-ocular reflex is mediated through upper brainstem, while vestibulospinal arc is through the lower brainstem. VEMP studies are still in investigative state.

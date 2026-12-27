@@ -66,9 +66,9 @@ Positional nystagmus is elicited by Hallpike manoeuvre (vide infra)
 
 [p. 48]
 
-is negative because the pressure changes in the external auditory canal cannot be transmitted to the labyrinth. It is positive when there is erosion of horizontal semicircular canal as in cholesteatoma, or a surgically created window in the horizontal canal (fenestration operation), superior canal dehiscence, abnormal opening in the oval window (poststa-pedectomy fistula) or the round window (rupture of round window membrane). A positive fistula also implies that the labyrinth is still functioning; it is absent when labyrinth is dead. A false-negative fistula test has been seen in surgically confirmed cases of labyrinthine fistula.* It is also seen when cholesteatoma covers the site of fistula and does not allow pressure changes to be transmitted to the labyrinth.
+is negative because the pressure changes in the external auditory canal cannot be transmitted to the labyrinth. It is positive when there is erosion of horizontal semicircular canal as in cholesteatoma, or a surgically created window in the horizontal canal (fenestration operation), superior canal dehiscence, abnormal opening in the oval window (poststapedectomy fistula) or the round window (rupture of round window membrane). A positive fistula also implies that the labyrinth is still functioning; it is absent when labyrinth is dead. A false-negative fistula test has been seen in surgically confirmed cases of labyrinthine fistula.* It is also seen when cholesteatoma covers the site of fistula and does not allow pressure changes to be transmitted to the labyrinth.
 
-A false-positive fistula test (i.e. positive fistula test without the presence of a fistula) is seen in congenital syphilis and in about 25% cases of Méniére's disease and is called the Hennebert sign. In congenital syphilis, it is due to hypermobile stapes on inflammatory fibrous bands between the stapes footplate and saccule or utricle, while in Méniére's disease it is due to a distended saccule lying against the stapes footplate.
+A false-positive fistula test (i.e. positive fistula test without the presence of a fistula) is seen in congenital syphilis and in about 25% cases of Ménière's disease and is called the Hennebert sign. In congenital syphilis, it is due to hypermobile stapes on inflammatory fibrous bands between the stapes footplate and saccule or utricle, while in Ménière's disease it is due to a distended saccule lying against the stapes footplate.
 
 ## C. ROMBERG TEST
 
@@ -160,7 +160,7 @@ Response from the left ear = (L30 + L44) × 100 / (L30 + L44 + R30 + R44)
 
 Response from the right ear = (R30 + R44) × 100 / (L30 + L44 + R30 + R44),
 
-where L30 is the response from the left side with water at 30°C and L44 is response from the left ear after stimulation with warm water at 44°C. Less or no response from a particular side is indicative of depressed function of the ipsilateral labyrinth, vestibular nerve or vestibular nuclei and is seen in Méniére's disease, acoustic neuroma, postlaby-rinthectomy or vestibular nerve section.
+where L30 is the response from the left side with water at 30°C and L44 is response from the left ear after stimulation with warm water at 44°C. Less or no response from a particular side is indicative of depressed function of the ipsilateral labyrinth, vestibular nerve or vestibular nuclei and is seen in Ménière's disease, acoustic neuroma, postlabyrinthectomy or vestibular nerve section.
 
 (b) Directional Preponderance It takes into consideration the duration of nystagmus to the right or left irrespective of whether it is elicited from the right or left labyrinth. We know that right beating nystagmus is caused by L30 and R44 and left beating nystagmus is caused by R30 and L44. Therefore,
 
@@ -174,6 +174,6 @@ If the nystagmus is 25%—30% or more on one side than the other, it is called d
 
 Canal paresis and directional preponderance can also be seen together.
 
-Canal paresis on one side with directional preponderance to the opposite side is seen in unilateral Méniére's disease, while canal paresis with directional preponderance to ipsilateral side is seen in acoustic neuroma.
+Canal paresis on one side with directional preponderance to the opposite side is seen in unilateral Ménière's disease, while canal paresis with directional preponderance to ipsilateral side is seen in acoustic neuroma.
 
 3. Cold-Air Caloric Test This test is conducted when there is perforation of tympanic membrane because irrigation with water in such a case with perforation is contraindicated. The test uses the Dundas Grant tube, which is a coiled copper tube wrapped in cloth. The air in the tube is cooled by pouring ethyl chloride and then blown into the ear. It is only a rough qualitative test.
