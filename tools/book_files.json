@@ -1,0 +1,4454 @@
+[
+ {
+  "unit": "front",
+  "num": 0,
+  "title": "Front matter: cover, title page, contents and competency map",
+  "dir": "00-front-matter",
+  "file": "front_01_front-matter-cover-title-page-contents-and-compe.md",
+  "pages": [
+   "pdf 1",
+   "pdf 2",
+   "pdf 3",
+   "pdf 4",
+   "pdf 5",
+   "pdf 6",
+   "pdf 7",
+   "pdf 8",
+   "pdf 9",
+   "pdf 10"
+  ],
+  "heads": [
+   "EAR, NOSE",
+   "AND THROAT",
+   "ELSEVIER",
+   "DISEASES OF",
+   "EAR, NOSE AND THROAT",
+   "& HEAD AND NECK SURGERY",
+   "ELSEVIER",
+   "SECTION I DISEASES OF EAR, I"
+  ],
+  "pdf": [
+   1,
+   14
+  ],
+  "sec": "0"
+ },
+ {
+  "unit": "front",
+  "num": 0,
+  "title": "Front matter: cover, title page, contents and competency map",
+  "dir": "00-front-matter",
+  "file": "front_02_competency-map.md",
+  "pages": [
+   "pdf 10",
+   "pdf 11",
+   "pdf 12",
+   "pdf 13",
+   "pdf 14"
+  ],
+  "heads": [
+   "COMPETENCY MAP",
+   "COMPETENCY MAP",
+   "COMPETENCY MAP"
+  ],
+  "pdf": [
+   1,
+   14
+  ],
+  "sec": "0"
+ },
+ {
+  "unit": "ch01",
+  "num": 1,
+  "title": "Anatomy of Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch01_01_anatomy-of-ear.md",
+  "pages": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "heads": [
+   "THE EXTERNAL EAR AN 40.1",
+   "A. AURICLE OR PINNA",
+   "B. EXTERNAL ACOUSTIC (AUDITORY) CANAL",
+   "C. TYMPANIC MEMBRANE OR THE DRUMHEAD",
+   "RELATIONS OF EXTERNAL AUDITORY CANAL",
+   "NERVE SUPPLY OF EXTERNAL EAR",
+   "[THE MIDDLE EAR ANV40."
+  ],
+  "pdf": [
+   16,
+   26
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch01",
+  "num": 1,
+  "title": "Anatomy of Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch01_02_aditus-ad-antrum.md",
+  "pages": [
+   "8",
+   "9",
+   "12",
+   "14",
+   "15"
+  ],
+  "heads": [
+   "ADITUS AD ANTRUM",
+   "OSSICLES OF MIDDLE EAR",
+   "INNER EAR FLUIDS AND THEIR CIRCULATION",
+   "BLOOD SUPPLY OF LABYRINTH",
+   "DEVELOPMENT OF EAR",
+   "AURICLE",
+   "EXTERNAL AUDITORY CANAL (OR MEATUS)"
+  ],
+  "pdf": [
+   16,
+   26
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch01",
+  "num": 1,
+  "title": "Anatomy of Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch01_03_tympanic-membrane.md",
+  "pages": [
+   "15"
+  ],
+  "heads": [
+   "TYMPANIC MEMBRANE",
+   "MIDDLE EAR CLEFT",
+   "MEMBRANOUS INNER EAR"
+  ],
+  "pdf": [
+   16,
+   26
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch02",
+  "num": 2,
+  "title": "Peripheral Receptors and Physiology of Auditory and Vestibular Systems",
+  "dir": "01-diseases-of-ear",
+  "file": "ch02_01_peripheral-receptors-and-physiology-of-auditory.md",
+  "pages": [
+   "16",
+   "17",
+   "19"
+  ],
+  "heads": [
+   "AUDITORY SYSTEM",
+   "NERVE SUPPLY OF HAIR CELLS",
+   "AUDITORY NEURAL PATHWAYS AND THEIR NUCLEI",
+   "MECHANISM OF HEARING",
+   "ELECTRICAL POTENTIALS OF COCHLEA AND CN VIII",
+   "THEORIES OF HEARING"
+  ],
+  "pdf": [
+   27,
+   33
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch02",
+  "num": 2,
+  "title": "Peripheral Receptors and Physiology of Auditory and Vestibular Systems",
+  "dir": "01-diseases-of-ear",
+  "file": "ch02_02_vestibular-system.md",
+  "pages": [
+   "20",
+   "21",
+   "22"
+  ],
+  "heads": [
+   "VESTIBULAR SYSTEM",
+   "PERIPHERAL RECEPTORS",
+   "VESTIBULAR NERVE",
+   "CENTRAL VESTIBULAR CONNECTIONS",
+   "PHYSIOLOGY OF VESTIBULAR SYSTEM",
+   "SEMICIRCULAR CANALS",
+   "UTRICLE AND SACCULE",
+   "MAINTENANCE OF BODY EQUILIBRIUM"
+  ],
+  "pdf": [
+   27,
+   33
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch03",
+  "num": 3,
+  "title": "Audiology and Acoustics",
+  "dir": "01-diseases-of-ear",
+  "file": "ch03_01_audiology-and-acoustics.md",
+  "pages": [
+   "23",
+   "24"
+  ],
+  "heads": [],
+  "pdf": [
+   34,
+   35
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch04",
+  "num": 4,
+  "title": "Assessment of Hearing",
+  "dir": "01-diseases-of-ear",
+  "file": "ch04_01_assessment-of-hearing.md",
+  "pages": [
+   "25",
+   "26",
+   "27",
+   "28",
+   "30"
+  ],
+  "heads": [
+   "ASSESSMENT OF HEARING",
+   "A. CLINICAL TESTS OF HEARING",
+   "B. AUDIOMETRIC TESTS"
+  ],
+  "pdf": [
+   36,
+   43
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch04",
+  "num": 4,
+  "title": "Assessment of Hearing",
+  "dir": "01-diseases-of-ear",
+  "file": "ch04_02_c-special-tests-of-hearing.md",
+  "pages": [
+   "30",
+   "31",
+   "32",
+   "33"
+  ],
+  "heads": [
+   "C. SPECIAL TESTS OF HEARING"
+  ],
+  "pdf": [
+   36,
+   43
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch05",
+  "num": 5,
+  "title": "Hearing Loss",
+  "dir": "01-diseases-of-ear",
+  "file": "ch05_01_hearing-loss.md",
+  "pages": [
+   "34",
+   "35",
+   "36",
+   "37",
+   "38"
+  ],
+  "heads": [
+   "CLASSIFICATION",
+   "CONDUCTIVE HEARING LOSS AND ITS MANAGEMENT",
+   "AETIOLOGY",
+   "LESIONS OF CONDUCTIVE APPARATUS",
+   "MANAGEMENT",
+   "SENSORINEURAL HEARING LOSS AND ITS",
+   "MANAGEMENT",
+   "SECT!ON I - DISEASES OF"
+  ],
+  "pdf": [
+   44,
+   56
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch05",
+  "num": 5,
+  "title": "Hearing Loss",
+  "dir": "01-diseases-of-ear",
+  "file": "ch05_02_management.md",
+  "pages": [
+   "38",
+   "39",
+   "40",
+   "41"
+  ],
+  "heads": [
+   "MANAGEMENT",
+   "SPECIFIC FORMS OF HEARING LOSS",
+   "A. INFLAMMATIONS OF LABYRINTH",
+   "B. FAMILIAL PROGRESSIVE SENSORINEURAL HEARING LOSS",
+   "C. OTOTOXICITY",
+   "D. NOISE TRAUMA"
+  ],
+  "pdf": [
+   44,
+   56
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch05",
+  "num": 5,
+  "title": "Hearing Loss",
+  "dir": "01-diseases-of-ear",
+  "file": "ch05_03_e-autoimmune-immune-mediated-inner-ear-disease.md",
+  "pages": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45"
+  ],
+  "heads": [
+   "E. AUTOIMMUNE (IMMUNE-MEDIATED) INNER EAR DISEASE",
+   "F. SUDDEN HEARING LOSS",
+   "G. PRESBYCUSIS",
+   "NONORGANIC HEARING LOSS",
+   "SOCIAL AND LEGAL ASPECTS OF HEARING LOSS",
+   "HEARING LOSS AND DEAFNESS",
+   "IMPAIRMENT, DISABILITY AND HANDICAP"
+  ],
+  "pdf": [
+   44,
+   56
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch05",
+  "num": 5,
+  "title": "Hearing Loss",
+  "dir": "01-diseases-of-ear",
+  "file": "ch05_04_degree-of-handicap.md",
+  "pages": [
+   "45",
+   "46"
+  ],
+  "heads": [
+   "DEGREE OF HANDICAP"
+  ],
+  "pdf": [
+   44,
+   56
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch06",
+  "num": 6,
+  "title": "Assessment of Vestibular Functions",
+  "dir": "01-diseases-of-ear",
+  "file": "ch06_01_assessment-of-vestibular-functions.md",
+  "pages": [
+   "47",
+   "48",
+   "49",
+   "50"
+  ],
+  "heads": [
+   "A. SPONTANEOUS NYSTAGMUS",
+   "B. FISTULA TEST",
+   "C. ROMBERG TEST",
+   "D. GAIT",
+   "E. POST-POINTING AND FALLING",
+   "F. DIX-HALLPIKE MANOEUVRE (POSITIONAL TEST)",
+   "G. TEST OF CEREBELLAR DYSFUNCTION",
+   "H. HEAD THRUST TEST"
+  ],
+  "pdf": [
+   57,
+   61
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch06",
+  "num": 6,
+  "title": "Assessment of Vestibular Functions",
+  "dir": "01-diseases-of-ear",
+  "file": "ch06_02_b-electronystagmography.md",
+  "pages": [
+   "50"
+  ],
+  "heads": [
+   "B. ELECTRONYSTAGMOGRAPHY",
+   "C. OPTOKINETIC TEST",
+   "D. ROTATION TEST",
+   "E. GALVANIC TEST",
+   "F. POSTUROGRAPHY",
+   "G. DYNAMIC VISUAL ACUITY TEST",
+   "H. VESTIBULAR EVOKED MYOGENIC POTENTIALS"
+  ],
+  "pdf": [
+   57,
+   61
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch07",
+  "num": 7,
+  "title": "Disorders of Vestibular System",
+  "dir": "01-diseases-of-ear",
+  "file": "ch07_01_disorders-of-vestibular-system.md",
+  "pages": [
+   "52",
+   "53",
+   "54",
+   "55"
+  ],
+  "heads": [
+   "II. CENTRAL VESTIBULAR DISORDERS",
+   "OTHER CAUSES OF VERTIGO"
+  ],
+  "pdf": [
+   62,
+   65
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch08",
+  "num": 8,
+  "title": "Diseases of External Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch08_01_diseases-of-external-ear.md",
+  "pages": [
+   "56",
+   "57",
+   "58",
+   "59",
+   "60",
+   "62"
+  ],
+  "heads": [
+   "NORMAL PINNA",
+   "A. DISORDERS OF PINNA",
+   "B. TRAUMA TO THE AURICLE",
+   "C. INFLAMMATORY DISORDERS",
+   "D. TUMOURS",
+   "II. DISEASES OF EXTERNAL AUDITORY CANAL",
+   "A. CONGENITAL DISORDERS",
+   "B. TRAUMA TO EAR CANAL"
+  ],
+  "pdf": [
+   66,
+   76
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch08",
+  "num": 8,
+  "title": "Diseases of External Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch08_02_d-tumours.md",
+  "pages": [
+   "62",
+   "63",
+   "64",
+   "65",
+   "66"
+  ],
+  "heads": [
+   "D. TUMOURS",
+   "E. MISCELLANEOUS CONDITIONS"
+  ],
+  "pdf": [
+   66,
+   76
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch09",
+  "num": 9,
+  "title": "Eustachian Tube and Its Disorders",
+  "dir": "01-diseases-of-ear",
+  "file": "ch09_01_eustachian-tube-and-its-disorders.md",
+  "pages": [
+   "67",
+   "70",
+   "71",
+   "72"
+  ],
+  "heads": [
+   "ANATOMY",
+   "STRUCTURE",
+   "LINING OF THE EUSTACHIAN TUBE",
+   "NERVE SUPPLY",
+   "DISORDERS OF EUSTACHIAN TUBE",
+   "RETRACTION POCKETS AND EUSTACHIAN TUBE",
+   "PATULOUS EUSTACHIAN TUBE",
+   "I EXAMINATION OF EUSTACHIAN TUBE"
+  ],
+  "pdf": [
+   77,
+   80
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch10",
+  "num": 10,
+  "title": "Disorders of Middle Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch10_01_disorders-of-middle-ear.md",
+  "pages": [
+   "73",
+   "74",
+   "75",
+   "76"
+  ],
+  "heads": [
+   "ACUTE SUPPURATIVE OTITIS MEDIA N 4.3 AN 40.4 PE 28.",
+   "AETIOLOGY",
+   "ROUTES OF INFECTION",
+   "PREDISPOSING FACTORS",
+   "PATHOLOGY AND CLINICAL FEATURES",
+   "TREATMENT",
+   "ACUTE NECROTIZING OTITIS MEDIA",
+   "OTITIS MEDIA WITH EFFUSION"
+  ],
+  "pdf": [
+   81,
+   86
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch10",
+  "num": 10,
+  "title": "Disorders of Middle Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch10_02_treatment.md",
+  "pages": [
+   "76",
+   "77"
+  ],
+  "heads": [
+   "TREATMENT",
+   "BIOFILM",
+   "SEQUELAE OF CHRONIC SECRETORY OTITIS MEDIA",
+   "RECURRENT ACUTE OTITIS MEDIA",
+   "AERO-OTITIS MEDIA (OTITIC BAROTRAUMA)",
+   "MECHANISM",
+   "CLINICAL FEATURES",
+   "TREATMENT"
+  ],
+  "pdf": [
+   81,
+   86
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch11",
+  "num": 11,
+  "title": "Cholesteatoma and Chronic Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch11_01_cholesteatoma-and-chronic-otitis-media.md",
+  "pages": [
+   "79",
+   "80",
+   "81",
+   "82",
+   "83",
+   "84",
+   "85"
+  ],
+  "heads": [
+   "CHOLESTEATOMA",
+   "ORIGIN OF CHOLESTEATOMA",
+   "EXPANSION OF CHOLESTEATOMA AND DESTRUCTION OF BONE",
+   "CHRONIC SUPPURATIVE OTITIS MEDIA",
+   "EPIDEMIOLOGY",
+   "TYPES OF CSOM",
+   "A. TUBOTYMPANIC TYPE"
+  ],
+  "pdf": [
+   87,
+   97
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch11",
+  "num": 11,
+  "title": "Cholesteatoma and Chronic Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch11_02_b-atticoantral-type.md",
+  "pages": [
+   "85",
+   "86",
+   "87",
+   "88",
+   "89"
+  ],
+  "heads": [
+   "B. ATTICOANTRAL TYPE",
+   "TUBERCULAR OTITIS MEDIA",
+   "AETIOLOGY",
+   "PATHOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   87,
+   97
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch11",
+  "num": 11,
+  "title": "Cholesteatoma and Chronic Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch11_03_syphilitic-otitis-media.md",
+  "pages": [
+   "89"
+  ],
+  "heads": [
+   "SYPHILITIC OTITIS MEDIA"
+  ],
+  "pdf": [
+   87,
+   97
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch12",
+  "num": 12,
+  "title": "Complications of Suppurative Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch12_01_complications-of-suppurative-otitis-media.md",
+  "pages": [
+   "90",
+   "91",
+   "92",
+   "93",
+   "94",
+   "95"
+  ],
+  "heads": [
+   "FACTORS INFLUENCING THE DEVELOPMENT OF COMPLICATIONS",
+   "PATHWAYS OF SPREAD OF INFECTION",
+   "CLASSIFICATION",
+   "A. INTRATEMPORAL (WITHIN THE CONFINES OF TEMPORAL BONE)",
+   "B. INTRACRANIAL",
+   "SEQUELAE OF OTITIS MEDIA",
+   "OF OTITIS MEDIA"
+  ],
+  "pdf": [
+   98,
+   110
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch12",
+  "num": 12,
+  "title": "Complications of Suppurative Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch12_02_a-ii-masked-latent-mastoiditis.md",
+  "pages": [
+   "95",
+   "97",
+   "98"
+  ],
+  "heads": [
+   "A. (II) MASKED (LATENT) MASTOIDITIS",
+   "B. PETROSITIS (PETROUS APICITIS)",
+   "C. FACIAL PARALYSIS",
+   "D. LABYRINTHITIS",
+   "II. INTRACRANIAL COMPLICATIONS OF OTITIS MEDIA",
+   "A. EXTRADURAL ABSCESS",
+   "B. SUBDURAL ABSCESS",
+   "C. MENINGITIS"
+  ],
+  "pdf": [
+   98,
+   110
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch12",
+  "num": 12,
+  "title": "Complications of Suppurative Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch12_03_d-otogenic-brain-abscess.md",
+  "pages": [
+   "98",
+   "99",
+   "100",
+   "101",
+   "102"
+  ],
+  "heads": [
+   "D. OTOGENIC BRAIN ABSCESS",
+   "E. LATERAL SINUS THROMBOPHLEBITIS (SYN. SIGMOID SINUS THROMBOSIS)"
+  ],
+  "pdf": [
+   98,
+   110
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch12",
+  "num": 12,
+  "title": "Complications of Suppurative Otitis Media",
+  "dir": "01-diseases-of-ear",
+  "file": "ch12_04_f-otitic-hydrocephalus.md",
+  "pages": [
+   "102"
+  ],
+  "heads": [
+   "F. OTITIC HYDROCEPHALUS"
+  ],
+  "pdf": [
+   98,
+   110
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch13",
+  "num": 13,
+  "title": "Otosclerosis",
+  "dir": "01-diseases-of-ear",
+  "file": "ch13_01_otosclerosis.md",
+  "pages": [
+   "103",
+   "105",
+   "106"
+  ],
+  "heads": [
+   "ANATOMY OF LABYRINTH",
+   "AETIOLOGY",
+   "TYPES OF OTOSCLEROSIS",
+   "PATHOLOGY",
+   "SYMPTOMS",
+   "DIFFERENTIAL DIAGNOSIS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   111,
+   114
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch14",
+  "num": 14,
+  "title": "Facial Nerve and Its Disorders",
+  "dir": "01-diseases-of-ear",
+  "file": "ch14_01_facial-nerve-and-its-disorders.md",
+  "pages": [
+   "107",
+   "108",
+   "109",
+   "110",
+   "111",
+   "112"
+  ],
+  "heads": [
+   "ANATOMY AND FUNCTIONS OF FACIAL NERVE",
+   "NUCLEUS OF FACIAL NERVE",
+   "COURSE OF FACIAL NERVE",
+   "BRANCHES OF FACIAL NERVE",
+   "BLOOD SUPPLY OF FACIAL NERVE",
+   "SURGICAL LANDMARKS OF FACIAL NERVE",
+   "VARIATION AND ANOMALIES OF FACIAL",
+   "DISEASES OF EAR"
+  ],
+  "pdf": [
+   115,
+   126
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch14",
+  "num": 14,
+  "title": "Facial Nerve and Its Disorders",
+  "dir": "01-diseases-of-ear",
+  "file": "ch14_02_causes-of-facial-paralysis.md",
+  "pages": [
+   "112",
+   "113",
+   "114",
+   "115",
+   "116"
+  ],
+  "heads": [
+   "CAUSES OF FACIAL PARALYSIS",
+   "A. IDIOPATHIC",
+   "B. INFECTIONS",
+   "C. TRAUMA",
+   "D. NEOPLASMS",
+   "E. SYSTEMIC DISEASES AND FACIAL PARALYSIS",
+   ",LOCALIZATION OF FACIAL LESION",
+   "A. CENTRAL FACIAL PARALYSIS"
+  ],
+  "pdf": [
+   115,
+   126
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch14",
+  "num": 14,
+  "title": "Facial Nerve and Its Disorders",
+  "dir": "01-diseases-of-ear",
+  "file": "ch14_03_topodiagnostic-tests-for-lesions-in.md",
+  "pages": [
+   "116",
+   "117",
+   "118"
+  ],
+  "heads": [
+   "TOPODIAGNOSTIC TESTS FOR LESIONS IN",
+   "COMPLICATIONS FOLLOWING FACIAL PARALYSIS",
+   "HYPERKINETIC DISORDERS OF FACIAL NERVE",
+   "SURGERY OF FACIAL NERVE"
+  ],
+  "pdf": [
+   115,
+   126
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch15",
+  "num": 15,
+  "title": "Ménière's Disease",
+  "dir": "01-diseases-of-ear",
+  "file": "ch15_01_m-ni-re-s-disease.md",
+  "pages": [
+   "119",
+   "120",
+   "121",
+   "122",
+   "123"
+  ],
+  "heads": [
+   "PATHOLOGY",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "EXAMINATION",
+   "INVESTIGATIONS",
+   "MÉNIÉRE'S DISEASE VERSUS MÉNIÉRE'S SYNDROME",
+   "DIAGNOSIS OF MÉNIÉRE'S DISEASE"
+  ],
+  "pdf": [
+   127,
+   132
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch15",
+  "num": 15,
+  "title": "Ménière's Disease",
+  "dir": "01-diseases-of-ear",
+  "file": "ch15_02_staging-of-m-ni-re-s-disease.md",
+  "pages": [
+   "123"
+  ],
+  "heads": [
+   "STAGING OF MÉNIÉRE'S DISEASE",
+   "TREATMENT",
+   "A. GENERAL MEASURES",
+   "B. MANAGEMENT OF ACUTE ATTACK",
+   "C. MANAGEMENT OF CHRONIC PHASE",
+   "D. SURGICAL TREATMENT"
+  ],
+  "pdf": [
+   127,
+   132
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch16",
+  "num": 16,
+  "title": "Tumours of External Ear",
+  "dir": "01-diseases-of-ear",
+  "file": "ch16_01_tumours-of-external-ear.md",
+  "pages": [
+   "125",
+   "126",
+   "127"
+  ],
+  "heads": [
+   "TUMOURS OF AURICLE",
+   "BENIGN TUMOURS",
+   "MALIGNANT TUMOURS",
+   "TUMOURS OF EXTERNAL AUDITORY CANAL",
+   "BENIGN TUMOURS",
+   "MALIGNANT TUMOURS"
+  ],
+  "pdf": [
+   133,
+   135
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch17",
+  "num": 17,
+  "title": "Tumours of Middle Ear and Mastoid",
+  "dir": "01-diseases-of-ear",
+  "file": "ch17_01_tumours-of-middle-ear-and-mastoid.md",
+  "pages": [
+   "128",
+   "129",
+   "130",
+   "131"
+  ],
+  "heads": [
+   "CLASSIFICATION",
+   "PARAGANGLIOMA (GLOMUS TUMOUR)",
+   "AETIOLOGY AND PATHOLOGY",
+   "CLINICAL FEATURES",
+   "DIFFERENTIAL DIAGNOSIS OF GLOMUS TUMOUR",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "CARCINOMA OF MIDDLE EAR AND MASTOID"
+  ],
+  "pdf": [
+   136,
+   139
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch17",
+  "num": 17,
+  "title": "Tumours of Middle Ear and Mastoid",
+  "dir": "01-diseases-of-ear",
+  "file": "ch17_02_secondary-tumours.md",
+  "pages": [
+   "131"
+  ],
+  "heads": [
+   "SECONDARY TUMOURS"
+  ],
+  "pdf": [
+   136,
+   139
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch18",
+  "num": 18,
+  "title": "Acoustic Neuroma",
+  "dir": "01-diseases-of-ear",
+  "file": "ch18_01_acoustic-neuroma.md",
+  "pages": [
+   "132",
+   "133",
+   "134"
+  ],
+  "heads": [
+   "INCIDENCE",
+   "PATHOLOGY",
+   "ORIGIN AND GROWTH OF TUMOUR",
+   "CLASSIFICATION",
+   "CLINICAL FEATURES",
+   "I!NVESTIGATIONS AND DIAGNOSIS",
+   "DIFFERENTIAL DIAGNOSIS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   140,
+   142
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch19",
+  "num": 19,
+  "title": "The Deaf Child",
+  "dir": "01-diseases-of-ear",
+  "file": "ch19_01_the-deaf-child.md",
+  "pages": [
+   "135",
+   "136",
+   "137",
+   "138",
+   "139"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "A. PRENATAL CAUSES",
+   "B. PERINATAL CAUSES",
+   "C. POSTNATAL CAUSES",
+   "[EVALUATION OF A DEAF CHILD",
+   "FINDING THE CAUSE",
+   "ASSESSMENT OF HEARING IN INFANTS AND CHILDREN"
+  ],
+  "pdf": [
+   143,
+   148
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch19",
+  "num": 19,
+  "title": "The Deaf Child",
+  "dir": "01-diseases-of-ear",
+  "file": "ch19_02_management.md",
+  "pages": [
+   "139",
+   "140"
+  ],
+  "heads": [
+   "MANAGEMENT"
+  ],
+  "pdf": [
+   143,
+   148
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch20",
+  "num": 20,
+  "title": "Rehabilitation of Hearing Impaired",
+  "dir": "01-diseases-of-ear",
+  "file": "ch20_01_rehabilitation-of-hearing-impaired.md",
+  "pages": [
+   "141",
+   "142",
+   "143",
+   "144",
+   "145",
+   "146",
+   "147"
+  ],
+  "heads": [
+   "A. HEARING AIDS",
+   "I ION I — DISEASES OF EAR",
+   "B. IMPLANTS"
+  ],
+  "pdf": [
+   149,
+   156
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch20",
+  "num": 20,
+  "title": "Rehabilitation of Hearing Impaired",
+  "dir": "01-diseases-of-ear",
+  "file": "ch20_02_c-assistive-devices.md",
+  "pages": [
+   "147"
+  ],
+  "heads": [
+   "C. ASSISTIVE DEVICES",
+   "II. TRAINING",
+   "A. SPEECH READING",
+   "B. AUDITORY TRAINING",
+   "C. SPEECH CONSERVATION"
+  ],
+  "pdf": [
+   149,
+   156
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch21",
+  "num": 21,
+  "title": "Otalgia (Earache)",
+  "dir": "01-diseases-of-ear",
+  "file": "ch21_01_otalgia-earache.md",
+  "pages": [
+   "149",
+   "150"
+  ],
+  "heads": [
+   "II. REFERRED CAUSES"
+  ],
+  "pdf": [
+   157,
+   158
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch22",
+  "num": 22,
+  "title": "Tinnitus",
+  "dir": "01-diseases-of-ear",
+  "file": "ch22_01_tinnitus.md",
+  "pages": [
+   "151",
+   "152"
+  ],
+  "heads": [
+   "TYPES OF TINNITUS",
+   "TREATMENT OF TINNITUS",
+   "TINNITUS INSTRUMENT",
+   "TINNITUS RETRAINING THERAPY (TRT)"
+  ],
+  "pdf": [
+   159,
+   160
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "ch23",
+  "num": 23,
+  "title": "Anatomy of Nose",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch23_01_anatomy-of-nose.md",
+  "pages": [
+   "155",
+   "156",
+   "157",
+   "158",
+   "159",
+   "160"
+  ],
+  "heads": [
+   "EXTERNAL NOSE",
+   "OSTEOCARTILAGINOUS FRAMEWORK",
+   "NASAL MUSCULATURE",
+   "NASAL SKIN",
+   "INTERNAL NOSE",
+   "VESTIBULE OF NOSE",
+   "DISEASES OF NOSE AND PARANASAL SINUSES",
+   "AND PARANASAL SINUSES"
+  ],
+  "pdf": [
+   162,
+   168
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch23",
+  "num": 23,
+  "title": "Anatomy of Nose",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch23_02_lining-membrane-of-internal-nose.md",
+  "pages": [
+   "160"
+  ],
+  "heads": [
+   "LINING MEMBRANE OF INTERNAL NOSE",
+   "NERVE SUPPLY",
+   "BLOOD SUPPLY",
+   "LYMPHATIC DRAINAGE"
+  ],
+  "pdf": [
+   162,
+   168
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch24",
+  "num": 24,
+  "title": "Physiology of Nose",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch24_01_physiology-of-nose.md",
+  "pages": [
+   "162",
+   "163"
+  ],
+  "heads": [
+   "RESPIRATION",
+   "AIR-CONDITIONING OF INSPIRED AIR",
+   "PROTECTION OF LOWER AIRWAY",
+   "VOCAL RESONANCE",
+   "NASAL REFLEXES",
+   "OLFACTION"
+  ],
+  "pdf": [
+   169,
+   171
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch25",
+  "num": 25,
+  "title": "Diseases of External Nose and Nasal Vestibule",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch25_01_diseases-of-external-nose-and-nasal-vestibule.md",
+  "pages": [
+   "165",
+   "166",
+   "167",
+   "168",
+   "169"
+  ],
+  "heads": [
+   "DISEASES OF EXTERNAL NOSE",
+   "CELLULITIS",
+   "NASAL DEFORMITIES",
+   "TUMOURS",
+   "DISEASES OF NASAL VESTIBULE",
+   "FURUNCLE OR BOIL (FIG. 25.9)",
+   "VESTIBULITIS",
+   "STENOSIS AND ATRESIA OF THE NARES"
+  ],
+  "pdf": [
+   172,
+   176
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch26",
+  "num": 26,
+  "title": "Nasal Septum and Its Diseases",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch26_01_nasal-septum-and-its-diseases.md",
+  "pages": [
+   "170",
+   "171",
+   "172",
+   "173",
+   "174"
+  ],
+  "heads": [
+   "ANATOMY",
+   "FRACTURES OF NASAL SEPTUM",
+   "AETIOPATHOGENESIS",
+   "TREATMENT",
+   "COMPLICATIONS",
+   "DEVIATED NASAL SEPTUM (DNS)",
+   "AETIOLOGY",
+   "TYPES OF DNS (FIG. 26.4)"
+  ],
+  "pdf": [
+   177,
+   182
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch26",
+  "num": 26,
+  "title": "Nasal Septum and Its Diseases",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch26_02_treatment.md",
+  "pages": [
+   "174",
+   "175"
+  ],
+  "heads": [
+   "TREATMENT",
+   "COMPLICATIONS",
+   "PERFORATION OF NASAL SEPTUM",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "TREATMENT"
+  ],
+  "pdf": [
+   177,
+   182
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch27",
+  "num": 27,
+  "title": "Acute and Chronic Rhinitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch27_01_acute-and-chronic-rhinitis.md",
+  "pages": [
+   "176",
+   "177",
+   "178",
+   "180"
+  ],
+  "heads": [
+   "ACUTE RHINITIS",
+   "VIRAL RHINITIS",
+   "BACTERIAL RHINITIS",
+   "IRRITATIVE RHINITIS",
+   "CHRONIC RHINITIS",
+   "CHRONIC SIMPLE RHINITIS",
+   "HYPERTROPHIC RHINITIS",
+   "ATROPHIC RHINITIS (OZAENA)"
+  ],
+  "pdf": [
+   183,
+   187
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch27",
+  "num": 27,
+  "title": "Acute and Chronic Rhinitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch27_02_rhinitis-sicca.md",
+  "pages": [
+   "180"
+  ],
+  "heads": [
+   "RHINITIS SICCA",
+   "RHINITIS CASEOSA"
+  ],
+  "pdf": [
+   183,
+   187
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch28",
+  "num": 28,
+  "title": "Granulomatous Diseases of Nose",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch28_01_granulomatous-diseases-of-nose.md",
+  "pages": [
+   "181",
+   "182",
+   "183",
+   "184",
+   "185",
+   "186"
+  ],
+  "heads": [
+   "BACTERIAL INFECTIONS",
+   "RHINOSCLEROMA",
+   "TUBERCULOSIS",
+   "LUPUS VULGARIS",
+   "LEPROSY",
+   "SYPHILIS",
+   "FUNGAL INFECTIONS",
+   "ASPERGILLOSIS"
+  ],
+  "pdf": [
+   188,
+   195
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch28",
+  "num": 28,
+  "title": "Granulomatous Diseases of Nose",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch28_02_leishmaniasis.md",
+  "pages": [
+   "186",
+   "188"
+  ],
+  "heads": [
+   "LEISHMANIASIS",
+   "INFLAMMATORY",
+   "WEGENER'S GRANULOMATOSIS",
+   "SARCOIDOSIS",
+   "T/NK-CELL LYMPHOMA"
+  ],
+  "pdf": [
+   188,
+   195
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch29",
+  "num": 29,
+  "title": "Miscellaneous Disorders of Nasal Cavity",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch29_01_miscellaneous-disorders-of-nasal-cavity.md",
+  "pages": [
+   "189",
+   "190",
+   "191",
+   "192"
+  ],
+  "heads": [
+   "FOREIGN BODIES",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "TREATMENT",
+   "COMPLICATIONS",
+   "RHINOLITH",
+   "AETIOLOGY",
+   "CLINICAL FEATURES"
+  ],
+  "pdf": [
+   196,
+   200
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch30",
+  "num": 30,
+  "title": "Allergic Rhinitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch30_01_allergic-rhinitis.md",
+  "pages": [
+   "194",
+   "195",
+   "196"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "PATHOGENESIS",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS",
+   "I INVESTIGATIONS",
+   "COMPLICATIONS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   201,
+   204
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch31",
+  "num": 31,
+  "title": "Vasomotor and Other Forms of Nonallergic Rhinitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch31_01_vasomotor-and-other-forms-of-nonallergic-rhiniti.md",
+  "pages": [
+   "198",
+   "199"
+  ],
+  "heads": [
+   "VASOMOTOR RHINITIS (VMR)",
+   "PATHOGENESIS",
+   "SYMPTOMS",
+   "COMPLICATIONS",
+   "TREATMENT",
+   "OTHER FORMS OF NONALLERGIC RHINITIS"
+  ],
+  "pdf": [
+   205,
+   206
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch32",
+  "num": 32,
+  "title": "Nasal Polypi",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch32_01_nasal-polypi.md",
+  "pages": [
+   "200",
+   "201",
+   "202",
+   "203",
+   "204"
+  ],
+  "heads": [
+   "ANTROCHOANAL POLYP (SYN. KILLIAN",
+   "AETIOLOGY",
+   "SYMPTOMS",
+   "DIFFERENTIAL DIAGNOSIS",
+   "TREATMENT",
+   "BILATERAL ETHMOIDAL POLYPI",
+   "AETIOLOGY",
+   "PATHOGENESIS"
+  ],
+  "pdf": [
+   207,
+   211
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch33",
+  "num": 33,
+  "title": "Epistaxis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch33_01_epistaxis.md",
+  "pages": [
+   "205",
+   "206",
+   "207",
+   "209",
+   "210"
+  ],
+  "heads": [
+   "BLOOD SUPPLY OF NOSE (FIGS 33.1 AND 33.2)",
+   "NASAL SEPTUM",
+   "LATERAL WALL",
+   "LITTLE'S AREA",
+   "WOODRUFF'S PLEXUS",
+   "CAUSES OF EPISTAXIS",
+   "A. LOCAL CAUSES",
+   "B. GENERAL CAUSES"
+  ],
+  "pdf": [
+   212,
+   217
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch33",
+  "num": 33,
+  "title": "Epistaxis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch33_02_general-measures-in-epistaxis.md",
+  "pages": [
+   "210"
+  ],
+  "heads": [
+   "GENERAL MEASURES IN EPISTAXIS"
+  ],
+  "pdf": [
+   212,
+   217
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch34",
+  "num": 34,
+  "title": "Trauma to the Face",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch34_01_trauma-to-the-face.md",
+  "pages": [
+   "211",
+   "212",
+   "213",
+   "214",
+   "215",
+   "216"
+  ],
+  "heads": [
+   "GENERAL MANAGEMENT",
+   "SOFT TISSUE INJURIES AND THEIR MANAGEMENT",
+   "FACIAL LACERATIONS",
+   "PAROTID GLAND AND DUCT",
+   "FACIAL NERVE",
+   "[BONE INJURIES AND THEIR MANAGEMENT",
+   "1. FRACTURES OF UPPER THIRD OF FACE",
+   "A. FRONTAL SINUS"
+  ],
+  "pdf": [
+   218,
+   224
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch34",
+  "num": 34,
+  "title": "Trauma to the Face",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch34_02_fractures-of-mandible.md",
+  "pages": [
+   "216",
+   "217"
+  ],
+  "heads": [
+   "FRACTURES OF MANDIBLE",
+   "OROANTRAL FISTULA"
+  ],
+  "pdf": [
+   218,
+   224
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch35",
+  "num": 35,
+  "title": "Anatomy and Physiology of Paranasal Sinuses",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch35_01_anatomy-and-physiology-of-paranasal-sinuses.md",
+  "pages": [
+   "218",
+   "219",
+   "221"
+  ],
+  "heads": [
+   "ANATOMY OF PARANASAL SINUSES AN 37.4",
+   "MUCOUS MEMBRANE OF PARANASAL SINUSES",
+   "DEVELOPMENT OF PARANASAL SINUSES",
+   "LYMPHATIC DRAINAGE",
+   "PHYSIOLOGY OF PARANASAL SINUSES",
+   "VENTILATION OF SINUSES",
+   "MUCOCILIARY CLEARANCE OF SINUSES",
+   "FUNCTIONS OF PARANASAL SINUSES"
+  ],
+  "pdf": [
+   225,
+   228
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch36",
+  "num": 36,
+  "title": "Acute Rhinosinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch36_01_acute-rhinosinusitis.md",
+  "pages": [
+   "222",
+   "223",
+   "224",
+   "225"
+  ],
+  "heads": [
+   "DEFINITION",
+   "CLASSIFICATION",
+   "ACUTE VIRAL RHINOSINUSITIS",
+   "ACUTE BACTERIAL RHINOSINUSITIS",
+   "ACUTE MAXILLARY SINUSITIS",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS"
+  ],
+  "pdf": [
+   229,
+   232
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch36",
+  "num": 36,
+  "title": "Acute Rhinosinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch36_02_complications.md",
+  "pages": [
+   "225"
+  ],
+  "heads": [
+   "COMPLICATIONS",
+   "ACUTE SPHENOID SINUSITIS",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "DIFFERENTIAL DIAGNOSIS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   229,
+   232
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch37",
+  "num": 37,
+  "title": "Chronic Rhinosinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch37_01_chronic-rhinosinusitis.md",
+  "pages": [
+   "226",
+   "227",
+   "228",
+   "229"
+  ],
+  "heads": [
+   "DEFINITION",
+   "AETIOLOGY",
+   "OLDER SURGICAL TECHNIQUES FOR CHRONIC SINUSITIS",
+   "CHRONIC MAXILLARY SINUSITIS",
+   "CHRONIC FRONTAL SINUSITIS",
+   "CHRONIC ETHMOID SINUSITIS",
+   "CHRONIC SPHENOIDITIS",
+   "FUNGAL INFECTIONS OF SINUSES"
+  ],
+  "pdf": [
+   233,
+   237
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch37",
+  "num": 37,
+  "title": "Chronic Rhinosinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch37_02_functional-endoscopic-surgery.md",
+  "pages": [
+   "229",
+   "230"
+  ],
+  "heads": [
+   "FUNCTIONAL ENDOSCOPIC SURGERY",
+   "BALLOON SINUPLASTY"
+  ],
+  "pdf": [
+   233,
+   237
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch38",
+  "num": 38,
+  "title": "Complications of Sinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch38_01_complications-of-sinusitis.md",
+  "pages": [
+   "231",
+   "232",
+   "233",
+   "234"
+  ],
+  "heads": [
+   "A. MUCOCOELE OF PARANASAL SINUSES AND MUCOUS RETENTION CYSTS",
+   "B. OSTEOMYELITIS",
+   "CAVERNOUS SINUS THROMBOSIS",
+   "NOSE AND PARANASAL SINUSES",
+   "IV. DESCENDING INFECTIONS"
+  ],
+  "pdf": [
+   238,
+   242
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch38",
+  "num": 38,
+  "title": "Complications of Sinusitis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch38_02_v-focal-infections.md",
+  "pages": [
+   "235"
+  ],
+  "heads": [
+   "V. FOCAL INFECTIONS"
+  ],
+  "pdf": [
+   238,
+   242
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch39",
+  "num": 39,
+  "title": "Benign and Malignant Neoplasms of Nasal Cavity",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch39_01_benign-and-malignant-neoplasms-of-nasal-cavity.md",
+  "pages": [
+   "236",
+   "237",
+   "238",
+   "239"
+  ],
+  "heads": [
+   "BENIGN TUMOURS",
+   "MALIGNANT TUMOURS EN 2.1"
+  ],
+  "pdf": [
+   243,
+   246
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch40",
+  "num": 40,
+  "title": "Neoplasms of Paranasal Sinuses",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch40_01_neoplasms-of-paranasal-sinuses.md",
+  "pages": [
+   "240",
+   "241",
+   "242",
+   "243",
+   "244",
+   "245"
+  ],
+  "heads": [
+   "BENIGN NEOPLASMS",
+   "MALIGNANT NEOPLASMS",
+   "CARCINOMA OF MAXILLARY SINUS"
+  ],
+  "pdf": [
+   247,
+   252
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch40",
+  "num": 40,
+  "title": "Neoplasms of Paranasal Sinuses",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch40_02_ethmoid-sinus-malignancy.md",
+  "pages": [
+   "245"
+  ],
+  "heads": [
+   "ETHMOID SINUS MALIGNANCY",
+   "FRONTAL SINUS MALIGNANCY",
+   "SPHENOID SINUS MALIGNANCY"
+  ],
+  "pdf": [
+   247,
+   252
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch41",
+  "num": 41,
+  "title": "Proptosis",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "ch41_01_proptosis.md",
+  "pages": [
+   "246",
+   "247",
+   "248",
+   "249"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "EVALUATION OF PROPTOSIS",
+   "MANAGEMENT"
+  ],
+  "pdf": [
+   253,
+   256
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "ch42",
+  "num": 42,
+  "title": "Anatomy of Oral Cavity",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch42_01_anatomy-of-oral-cavity.md",
+  "pages": [
+   "253"
+  ],
+  "heads": [
+   "APPLIED ANATOMY",
+   "LYMPHATIC DRAINAGE OF ORAL CAVITY"
+  ],
+  "pdf": [
+   258,
+   258
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch43",
+  "num": 43,
+  "title": "Common Disorders of Oral Cavity",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch43_01_common-disorders-of-oral-cavity.md",
+  "pages": [
+   "254",
+   "256",
+   "257"
+  ],
+  "heads": [
+   "ULCERS OF ORAL CAVITY",
+   "A. INFECTION",
+   "B. IMMUNE DISORDERS",
+   "C. TRAUMA",
+   "D. NEOPLASMS",
+   "E. SKIN DISORDERS",
+   "F. BLOOD DISORDERS",
+   "G. DRUG ALLERGY"
+  ],
+  "pdf": [
+   259,
+   265
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch43",
+  "num": 43,
+  "title": "Common Disorders of Oral Cavity",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch43_02_submucous-fibrosis.md",
+  "pages": [
+   "258",
+   "259",
+   "260"
+  ],
+  "heads": [
+   "SUBMUCOUS FIBROSIS",
+   "AETIOLOGY",
+   "PATHOGENESIS",
+   "PATHOLOGY",
+   "CLINICAL FEATURES",
+   "TREATMENT",
+   "ODONTOGENIC CYSTS"
+  ],
+  "pdf": [
+   259,
+   265
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch44",
+  "num": 44,
+  "title": "Benign and Malignant Lesions of Oral Cavity",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch44_01_benign-and-malignant-lesions-of-oral-cavity.md",
+  "pages": [
+   "261",
+   "262",
+   "263",
+   "264",
+   "265",
+   "266"
+  ],
+  "heads": [
+   "CLASSIFICATION",
+   "SOLID TUMOURS",
+   "CYSTIC LESIONS",
+   "II. PREMALIGNANT LESIONS DE 4.1, DE 4.2, DE 4.3",
+   "CARCINOMA ORAL CAVITY"
+  ],
+  "pdf": [
+   266,
+   275
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch44",
+  "num": 44,
+  "title": "Benign and Malignant Lesions of Oral Cavity",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch44_02_treatment.md",
+  "pages": [
+   "266",
+   "267",
+   "268",
+   "269"
+  ],
+  "heads": [
+   "TREATMENT",
+   "SYMPTOMATOLOGY",
+   "I AND SALIVARY",
+   "NONSQUAMOUS MALIGNANT LESIONS",
+   "CHEMOPREVENTION"
+  ],
+  "pdf": [
+   266,
+   275
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch45",
+  "num": 45,
+  "title": "Non-neoplastic Disorders of Salivary Glands",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch45_01_non-neoplastic-disorders-of-salivary-glands.md",
+  "pages": [
+   "271",
+   "272",
+   "273",
+   "274"
+  ],
+  "heads": [
+   "MUMPS (VIRAL PAROTITIS",
+   "CLINICAL FEATURES",
+   "COMPLICATIONS",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "PREVENTION",
+   "ACUTE SUPPURATIVE PAROTITIS",
+   "CLINICAL FEATURES"
+  ],
+  "pdf": [
+   276,
+   279
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch46",
+  "num": 46,
+  "title": "Neoplasms of Salivary Glands",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "ch46_01_neoplasms-of-salivary-glands.md",
+  "pages": [
+   "275",
+   "277"
+  ],
+  "heads": [
+   "BENIGN TUMOURS",
+   "PLEOMORPHIC ADENOMA",
+   "ADENOLYMPHOMA (PAPILLARY CYSTADENOMA LYMPHOMATOSUM, WARTHIN TUMOUR)",
+   "ONCOCYTOMA (OXYPHIL ADENOMA)",
+   "HAEMANGIOMAS",
+   "LYMPHANGIOMAS",
+   "MALIGNANT TUMOURS",
+   "MUCOEPIDERMOID CARCINOMA"
+  ],
+  "pdf": [
+   280,
+   282
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "ch47",
+  "num": 47,
+  "title": "Anatomy and Physiology of Pharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch47_01_anatomy-and-physiology-of-pharynx.md",
+  "pages": [
+   "281",
+   "282",
+   "283",
+   "284"
+  ],
+  "heads": [
+   "PHARYNX IN GENERAL",
+   "KILLIAN'S DEHISCENCE",
+   "PHARYNGEAL SPACES",
+   "DIVISIONS OF PHARYNX",
+   "NASOPHARYNX (EPIPHARYNX)",
+   "OROPHARYNX",
+   "HYPOPHARYNX (LARYNGOPHARYNX)"
+  ],
+  "pdf": [
+   284,
+   288
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch48",
+  "num": 48,
+  "title": "Adenoids and Other Inflammations of Nasopharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch48_01_adenoids-and-other-inflammations-of-nasopharynx.md",
+  "pages": [
+   "286",
+   "287",
+   "288"
+  ],
+  "heads": [
+   "ADENOIDS",
+   "ANATOMY AND PHYSIOLOGY",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "ACUTE NASOPHARYNGITIS",
+   "AETIOLOGY"
+  ],
+  "pdf": [
+   289,
+   291
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch49",
+  "num": 49,
+  "title": "Tumours of Nasopharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch49_01_tumours-of-nasopharynx.md",
+  "pages": [
+   "289",
+   "290",
+   "291",
+   "292",
+   "293"
+  ],
+  "heads": [
+   "BENIGN TUMOURS",
+   "NASOPHARYNGEAL FIBROMA (JUVENILE NASOPHARYNGEAL ANGIOFIBROMA)",
+   "AETIOLOGY",
+   "SITE OF ORIGIN",
+   "SPREAD OF TUMOUR",
+   "PATHOLOGY AND GROWTH OF TUMOUR, AND ROLE HORMONES AND GENES IN GROWTH",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS"
+  ],
+  "pdf": [
+   292,
+   302
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch49",
+  "num": 49,
+  "title": "Tumours of Nasopharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch49_02_treatment.md",
+  "pages": [
+   "293",
+   "294",
+   "295",
+   "296",
+   "297",
+   "298",
+   "299"
+  ],
+  "heads": [
+   "TREATMENT",
+   "OTHER BENIGN TUMOURS OF NASOPHARYNX",
+   "MALIGNANT TUMOURS",
+   "NASOPHARYNGEAL CANCER"
+  ],
+  "pdf": [
+   292,
+   302
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch49",
+  "num": 49,
+  "title": "Tumours of Nasopharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch49_03_tumours-of.md",
+  "pages": [
+   "299"
+  ],
+  "heads": [
+   "TUMOURS OF,",
+   "OTHER MALIGNANT TUMOURS OF NASOPHARYNX"
+  ],
+  "pdf": [
+   292,
+   302
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch50",
+  "num": 50,
+  "title": "Acute and Chronic Pharyngitis",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch50_01_acute-and-chronic-pharyngitis.md",
+  "pages": [
+   "300",
+   "301",
+   "302"
+  ],
+  "heads": [
+   "ACUTE PHARYNGITIS",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "VIRAL INFECTIONS CAUSING PHARYNGITIS",
+   "FUNGAL PHARYNGITIS",
+   "MISCELLANEOUS CAUSES OF PHARYNGITIS"
+  ],
+  "pdf": [
+   303,
+   305
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch51",
+  "num": 51,
+  "title": "Acute and Chronic Tonsillitis",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch51_01_acute-and-chronic-tonsillitis.md",
+  "pages": [
+   "303",
+   "304",
+   "305",
+   "306"
+  ],
+  "heads": [
+   "APPLIED ANATOMY OF PALATINE (FAUCIAL) TONSILS",
+   "BLOOD SUPPLY",
+   "VENOUS DRAINAGE",
+   "LYMPHATIC DRAINAGE",
+   "NERVE SUPPLY",
+   "FUNCTIONS OF TONSILS",
+   "ACUTE TONSILLITIS EN 2.1, EN 4.39",
+   "AETIOLOGY"
+  ],
+  "pdf": [
+   306,
+   311
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch51",
+  "num": 51,
+  "title": "Acute and Chronic Tonsillitis",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch51_02_faucial-diphtheria.md",
+  "pages": [
+   "306",
+   "307",
+   "308"
+  ],
+  "heads": [
+   "FAUCIAL DIPHTHERIA",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "COMPLICATIONS",
+   "TREATMENT",
+   "CHRONIC TONSILLITIS",
+   "AETIOLOGY",
+   "CLINICAL FEATURES"
+  ],
+  "pdf": [
+   306,
+   311
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch52",
+  "num": 52,
+  "title": "Head and Neck Space Infections",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch52_01_head-and-neck-space-infections.md",
+  "pages": [
+   "309",
+   "310",
+   "311",
+   "312",
+   "313"
+  ],
+  "heads": [
+   "PAROTID ABSCESS",
+   "AETIOLOGY",
+   "BACTERIOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "LUDWIG'S ANGINA",
+   "APPLIED ANATOMY"
+  ],
+  "pdf": [
+   312,
+   319
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch52",
+  "num": 52,
+  "title": "Head and Neck Space Infections",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch52_02_treatment.md",
+  "pages": [
+   "313",
+   "314",
+   "315",
+   "316"
+  ],
+  "heads": [
+   "TREATMENT",
+   "CHRONIC RETROPHARYNGEAL ABSCESS (PREVERTEBRAL ABSCESS)",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "TREATMENT",
+   "PARAPHARYNGEAL ABSCESS",
+   "APPLIED ANATOMY",
+   "AETIOLOGY"
+  ],
+  "pdf": [
+   312,
+   319
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch53",
+  "num": 53,
+  "title": "Tumours of Oropharynx",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch53_01_tumours-of-oropharynx.md",
+  "pages": [
+   "317",
+   "318",
+   "319",
+   "320",
+   "321"
+  ],
+  "heads": [
+   "BENIGN TUMOURS",
+   "PAPILLOMA",
+   "HAEMANGIOMA",
+   "PLEOMORPHIC ADENOMA",
+   "MALIGNANT TUMOURS",
+   "A. CARCINOMA OF POSTERIOR ONE-THIRD OR BASE OF TONGUE",
+   "B. CARCINOMA TONSIL AND TONSILLAR FOSSA",
+   "C. CARCINOMA OF FAUCIAL (PALATINE) ARCH"
+  ],
+  "pdf": [
+   320,
+   324
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch54",
+  "num": 54,
+  "title": "Tumours of Hypopharynx and Pharyngeal Pouch",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch54_01_tumours-of-hypopharynx-and-pharyngeal-pouch.md",
+  "pages": [
+   "322",
+   "323",
+   "324"
+  ],
+  "heads": [
+   "TUMOURS OF HYPOPHARYNX",
+   "A. CARCINOMA PIRIFORM SINUS",
+   "B. CARCINOMA POSTCRICOID REGION",
+   "C. CARCINOMA POSTERIOR PHARYNGEAL WALL",
+   "PHARYNGEAL POUCH",
+   "AETIOLOGY",
+   "PATHOLOGY",
+   "CLINICAL FEATURES"
+  ],
+  "pdf": [
+   325,
+   327
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch55",
+  "num": 55,
+  "title": "Snoring and Sleep Apnoea",
+  "dir": "04-diseases-of-pharynx",
+  "file": "ch55_01_snoring-and-sleep-apnoea.md",
+  "pages": [
+   "325",
+   "326",
+   "327",
+   "328"
+  ],
+  "heads": [
+   "SNORING",
+   "DEFINITION OF TERMS",
+   "MECHANISM OF SNORING",
+   "AETIOLOGY",
+   "SITES OF SNORING",
+   "SYMPTOMATOLOGY",
+   "TREATMENT",
+   "SLEEP APNOEA"
+  ],
+  "pdf": [
+   328,
+   331
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "ch56",
+  "num": 56,
+  "title": "Anatomy and Physiology of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch56_01_anatomy-and-physiology-of-larynx.md",
+  "pages": [
+   "331",
+   "332",
+   "333",
+   "334"
+  ],
+  "heads": [
+   "ANATOMY OF LARYNX",
+   "LARYNGEAL CARTILAGES",
+   "LARYNGEAL JOINTS",
+   "LARYNGEAL MEMBRANES",
+   "MUSCLES OF LARYNX",
+   "CAVITY OF LARYNX",
+   "MUCOUS MEMBRANE OF LARYNX"
+  ],
+  "pdf": [
+   333,
+   338
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch56",
+  "num": 56,
+  "title": "Anatomy and Physiology of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch56_02_lymphatic-drainage.md",
+  "pages": [
+   "334",
+   "335"
+  ],
+  "heads": [
+   "LYMPHATIC DRAINAGE",
+   "NERVE SUPPLY (SEE P. 347)",
+   "EMBRYOLOGICAL DEVELOPMENT",
+   "PAEDIATRIC LARYNX",
+   "PHYSIOLOGY OF LARYNX EN 1.2",
+   "A. PROTECTION OF LOWER AIRWAYS",
+   "B. PHONATION",
+   "C. RESPIRATION"
+  ],
+  "pdf": [
+   333,
+   338
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch57",
+  "num": 57,
+  "title": "Laryngotracheal Trauma",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch57_01_laryngotracheal-trauma.md",
+  "pages": [
+   "336"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "PATHOLOGY",
+   "CLINICAL FEATURES",
+   "DIAGNOSTIC EVALUATION",
+   "TREATMENT",
+   "CONSERVATIVE",
+   "SURGICAL",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   339,
+   340
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch58",
+  "num": 58,
+  "title": "Acute and Chronic Inflammations of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch58_01_acute-and-chronic-inflammations-of-larynx.md",
+  "pages": [
+   "338",
+   "339",
+   "340",
+   "341",
+   "342"
+  ],
+  "heads": [
+   "ACUTE LARYNGITIS EN 4.44",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "TREATMENT",
+   "ACUTE EPIGLOTTITIS (SYN. SUPRAGLOTTIC LARYNGITIS) 28.",
+   "AETIOLOGY",
+   "CLINICAL FEATURES",
+   "EXAMINATION"
+  ],
+  "pdf": [
+   341,
+   346
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch58",
+  "num": 58,
+  "title": "Acute and Chronic Inflammations of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch58_02_polypoid-degeneration-of-vocal-cords-reinke-oede.md",
+  "pages": [
+   "342",
+   "343"
+  ],
+  "heads": [
+   "POLYPOID DEGENERATION OF VOCAL CORDS (REINKE OEDEMA)",
+   "CLINICAL FEATURES",
+   "TREATMENT",
+   "PACHYDERMIA LARYNGIS",
+   "ATROPHIC LARYNGITIS (LARYNGITIS SICCA)'",
+   "TUBERCULOSIS OF LARYNX",
+   "AETIOLOGY",
+   "PATHOLOGY"
+  ],
+  "pdf": [
+   341,
+   346
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch59",
+  "num": 59,
+  "title": "Congenital Lesions of Larynx and Stridor",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch59_01_congenital-lesions-of-larynx-and-stridor.md",
+  "pages": [
+   "344",
+   "345",
+   "346"
+  ],
+  "heads": [
+   "CONGENITAL LESIONS OF LARYNX",
+   "STRIDOR",
+   "AETIOLOGY",
+   "MANAGEMENT",
+   "INVESTIGATIONS",
+   "TREATMENT"
+  ],
+  "pdf": [
+   347,
+   349
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch60",
+  "num": 60,
+  "title": "Laryngeal Paralysis",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch60_01_laryngeal-paralysis.md",
+  "pages": [
+   "347",
+   "348",
+   "349",
+   "350",
+   "351"
+  ],
+  "heads": [
+   "NERVE SUPPLY OF LARYNX AN38.1",
+   "CLASSIFICATION OF LARYNGEAL PARALYSIS",
+   "CAUSES OF LARYNGEAL PARALYSIS",
+   "RECURRENT LARYNGEAL NERVE PARALYSIS",
+   "A. UNILATERAL",
+   "B, BILATERAL (BILATERAL ABDUCTOR PARALYSIS)",
+   "PARALYSIS OF SUPERIOR LARYNGEAL",
+   "A. UNILATERAL"
+  ],
+  "pdf": [
+   350,
+   354
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch60",
+  "num": 60,
+  "title": "Laryngeal Paralysis",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch60_02_b-bilateral.md",
+  "pages": [
+   "351"
+  ],
+  "heads": [
+   "B. BILATERAL",
+   "CONGENITAL VOCAL CORD PARALYSIS",
+   "PHONOSURGERY"
+  ],
+  "pdf": [
+   350,
+   354
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch61",
+  "num": 61,
+  "title": "Benign Tumours and Lesions of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch61_01_benign-tumours-and-lesions-of-larynx.md",
+  "pages": [
+   "352",
+   "353",
+   "354",
+   "355",
+   "356"
+  ],
+  "heads": [
+   "NON-NEOPLASTIC TUMOURS EN 4.44",
+   "A. SOLID NON-NEOPLASTIC LESIONS",
+   "B. CYSTIC LESIONS"
+  ],
+  "pdf": [
+   355,
+   360
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch61",
+  "num": 61,
+  "title": "Benign Tumours and Lesions of Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch61_02_neoplastic.md",
+  "pages": [
+   "356",
+   "357"
+  ],
+  "heads": [
+   "NEOPLASTIC",
+   "A. SQUAMOUS PAPILLOMAS",
+   "B. CHONDROMA",
+   "C. HAEMANGIOMA",
+   "D. GRANULAR CELL TUMOUR",
+   "E. GLANDULAR TUMOURS",
+   "F. RARE BENIGN LARYNGEAL TUMOURS"
+  ],
+  "pdf": [
+   355,
+   360
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch62",
+  "num": 62,
+  "title": "Cancer Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch62_01_cancer-larynx.md",
+  "pages": [
+   "358",
+   "359",
+   "360",
+   "361",
+   "362",
+   "363"
+  ],
+  "heads": [
+   "EPIDEMIOLOGY",
+   "AETIOLOGY",
+   "TNM CLASSIFICATION AND STAGING",
+   "HISTOPATHOLOGY",
+   "DIAGNOSIS OF LARYNGEAL CANCER"
+  ],
+  "pdf": [
+   361,
+   368
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch62",
+  "num": 62,
+  "title": "Cancer Larynx",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch62_02_treatment-of-laryngeal-cancer.md",
+  "pages": [
+   "363",
+   "365"
+  ],
+  "heads": [
+   "TREATMENT OF LARYNGEAL CANCER",
+   "GLOTTIC CARCINOMA",
+   "VOCAL REHABILITATION AFTER TOTAL LARYNGECTOMY",
+   "OLFACTORY REHABILITATION"
+  ],
+  "pdf": [
+   361,
+   368
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch63",
+  "num": 63,
+  "title": "Voice and Speech Disorders",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch63_01_voice-and-speech-disorders.md",
+  "pages": [
+   "366",
+   "367",
+   "368"
+  ],
+  "heads": [
+   "HOARSENESS",
+   "AETIOLOGY",
+   "EVALUATION OF HOARSENESS",
+   "DYSPHONIA PLICA VENTRICULARIS (VENTRICULAR DYSPHONIA)",
+   "FUNCTIONAL APHONIA (HYSTERICAL APHONIA)",
+   "PUBERPHONIA (MUTATIONAL FALSETTO",
+   "PHONASTHENIA",
+   "DYSPHONIA"
+  ],
+  "pdf": [
+   369,
+   371
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch64",
+  "num": 64,
+  "title": "Tracheostomy and Other Procedures for Airway Management",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch64_01_tracheostomy-and-other-procedures-for-airway-man.md",
+  "pages": [
+   "369",
+   "370",
+   "371",
+   "372",
+   "373"
+  ],
+  "heads": [
+   "TRACHEOSTOMY",
+   "FUNCTIONS OF TRACHEOSTOMY",
+   "INDICATIONS OF TRACHEOSTOMY",
+   "TYPES OF TRACHEOSTOMY",
+   "TECHNIQUE",
+   "STEPS OF OPERATION",
+   "TRACHEOSTOMY IN INFANTS AND CHILDREN",
+   "POSTOPERATIVE CARE"
+  ],
+  "pdf": [
+   372,
+   377
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch64",
+  "num": 64,
+  "title": "Tracheostomy and Other Procedures for Airway Management",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch64_02_procedures-for-immediate-airway-management.md",
+  "pages": [
+   "373"
+  ],
+  "heads": [
+   "PROCEDURES FOR IMMEDIATE AIRWAY MANAGEMENT",
+   "PERCUTANEOUS DILATATIONAL TRACHEOSTOMY"
+  ],
+  "pdf": [
+   372,
+   377
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch65",
+  "num": 65,
+  "title": "Foreign Bodies of Air Passages",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "ch65_01_foreign-bodies-of-air-passages.md",
+  "pages": [
+   "375",
+   "376",
+   "377",
+   "378"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "NATURE OF FOREIGN BODIES",
+   "CLINICAL FEATURES",
+   "MANAGEMENT"
+  ],
+  "pdf": [
+   378,
+   381
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "ch66",
+  "num": 66,
+  "title": "Thyroid Gland and Its Disorders",
+  "dir": "06-thyroid-gland",
+  "file": "ch66_01_thyroid-gland-and-its-disorders.md",
+  "pages": [
+   "381",
+   "382",
+   "383",
+   "384",
+   "385"
+  ],
+  "heads": [
+   "SURGICAL ANATOMY OF THYROID GLAND",
+   "CAPSULES OF THYROID",
+   "POSTERIOR SUSPENSORY LIGAMENT OR LIGAMENT OF BERRY",
+   "ANTERIOR SUSPENSORY LIGAMENT",
+   "SUPERIOR LARYNGEAL NERVE",
+   "RECURRENT LARYNGEAL NERVE",
+   "NONRECURRENT LARYNGEAL NERVE",
+   "ARTERIES"
+  ],
+  "pdf": [
+   383,
+   395
+  ],
+  "sec": "VI"
+ },
+ {
+  "unit": "ch66",
+  "num": 66,
+  "title": "Thyroid Gland and Its Disorders",
+  "dir": "06-thyroid-gland",
+  "file": "ch66_02_graves-disease.md",
+  "pages": [
+   "385",
+   "386",
+   "387",
+   "388"
+  ],
+  "heads": [
+   "GRAVES' DISEASE",
+   "MALIGNANT DISORDERS OF THYROID",
+   "PAPILLARY THYROID CARCINOMA",
+   "AND ITS DISORDERS",
+   "FOLLICULAR CARCINOMA",
+   "HURTHLE CELL CARCINOMA",
+   "ANAPLASTIC CARCINOMA",
+   "MEDULLARY CARCINOMA"
+  ],
+  "pdf": [
+   383,
+   395
+  ],
+  "sec": "VI"
+ },
+ {
+  "unit": "ch66",
+  "num": 66,
+  "title": "Thyroid Gland and Its Disorders",
+  "dir": "06-thyroid-gland",
+  "file": "ch66_03_lymphoma.md",
+  "pages": [
+   "388",
+   "389",
+   "390",
+   "391",
+   "392"
+  ],
+  "heads": [
+   "LYMPHOMA",
+   "METASTASES TO THYROID",
+   "THYROID NODULE AND ITS MANAGEMENT'",
+   "EVALUATION OF THYROID NODULE",
+   "MANAGEMENT OF THYROID NODULE",
+   "THYROID SURGERY",
+   "INDICATIONS",
+   "THYROID,"
+  ],
+  "pdf": [
+   383,
+   395
+  ],
+  "sec": "VI"
+ },
+ {
+  "unit": "ch66",
+  "num": 66,
+  "title": "Thyroid Gland and Its Disorders",
+  "dir": "06-thyroid-gland",
+  "file": "ch66_04_position.md",
+  "pages": [
+   "392"
+  ],
+  "heads": [
+   "POSITION",
+   "STEPS OF OPERATION"
+  ],
+  "pdf": [
+   383,
+   395
+  ],
+  "sec": "VI"
+ },
+ {
+  "unit": "ch67",
+  "num": 67,
+  "title": "Anatomy and Physiology of Oesophagus",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "ch67_01_anatomy-and-physiology-of-oesophagus.md",
+  "pages": [
+   "397",
+   "398"
+  ],
+  "heads": [
+   "APPLIED ANATOMY",
+   "NERVE SUPPLY",
+   "LYMPHATIC DRAINAGE",
+   "APPLIED PHYSIOLOGY",
+   "EN 1.2 PHYSIOLOGY OF SWALLOWING"
+  ],
+  "pdf": [
+   397,
+   398
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "ch68",
+  "num": 68,
+  "title": "Disorders of Oesophagus",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "ch68_01_disorders-of-oesophagus.md",
+  "pages": [
+   "399",
+   "400",
+   "402"
+  ],
+  "heads": [
+   "ACUTE OESOPHAGITIS",
+   "PERFORATION OF OESOPHAGUS",
+   "AETIOLOGY",
+   "DIAGNOSIS",
+   "TREATMENT",
+   "CORROSIVE BURNS OF OESOPHAGUS",
+   "AETIOLOGY",
+   "PATHOLOGY"
+  ],
+  "pdf": [
+   399,
+   403
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "ch68",
+  "num": 68,
+  "title": "Disorders of Oesophagus",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "ch68_02_neoplasms-of-oesophagus.md",
+  "pages": [
+   "402",
+   "403"
+  ],
+  "heads": [
+   "NEOPLASMS OF OESOPHAGUS",
+   "BENIGN NEOPLASMS",
+   "CARCINOMA OESOPHAGUS"
+  ],
+  "pdf": [
+   399,
+   403
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "ch69",
+  "num": 69,
+  "title": "Dysphagia",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "ch69_01_dysphagia.md",
+  "pages": [
+   "404",
+   "405"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "PREOESOPHAGEAL CAUSES",
+   "OESOPHAGEAL CAUSES",
+   "INVESTIGATIONS"
+  ],
+  "pdf": [
+   404,
+   405
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "ch70",
+  "num": 70,
+  "title": "Foreign Bodies of Food Passage",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "ch70_01_foreign-bodies-of-food-passage.md",
+  "pages": [
+   "406",
+   "407",
+   "408",
+   "409"
+  ],
+  "heads": [
+   "AETIOLOGY",
+   "SITE OF LODGEMENT OF FOREIGN BODY",
+   "SYMPTOMS",
+   "MANAGEMENT",
+   "COMPLICATIONS OF OESOPHAGEAL FOREIGN BODY",
+   "DISC BATTERIES",
+   "SOME CAVEATS IN OESOPHAGEAL FOREIGN BODY"
+  ],
+  "pdf": [
+   406,
+   409
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "ch71",
+  "num": 71,
+  "title": "Laser Surgery, Radiofrequency Surgery, Hyperbaric Oxygen Therapy, Coblation and Narrow Band Imaging",
+  "dir": "08-recent-advances",
+  "file": "ch71_01_laser-surgery-radiofrequency-surgery-hyperbaric.md",
+  "pages": [
+   "413",
+   "414",
+   "415",
+   "416"
+  ],
+  "heads": [
+   "A. LASERS",
+   "OF LASERS",
+   "EFFECTS OF LASER ON TISSUES",
+   "PROPERTIES AND EFFECTS OF LASERS",
+   "ELECTROMAGNETIC SPECTRUM AND LASERS",
+   "LASERS FOR USE IN EAR SURGERY",
+   "OPERATIONAL PARAMETERS OF LASERS",
+   "ADVANTAGES AND DISADVANTAGES OF LASERS"
+  ],
+  "pdf": [
+   411,
+   419
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch71",
+  "num": 71,
+  "title": "Laser Surgery, Radiofrequency Surgery, Hyperbaric Oxygen Therapy, Coblation and Narrow Band Imaging",
+  "dir": "08-recent-advances",
+  "file": "ch71_02_precautions-in-the-use-of-lasers.md",
+  "pages": [
+   "417",
+   "418",
+   "419",
+   "420",
+   "421"
+  ],
+  "heads": [
+   "PRECAUTIONS IN THE USE OF LASERS",
+   "B. PHOTODYNAMIC THERAPY",
+   "II. RADIOFREQUENCY SURGERY IN ENT",
+   "INDICATIONS FOR HBOT",
+   "PATIENTS SELECTION CRITERIA FOR SSNHL",
+   "CLINICAL MANAGEMENT",
+   "COST IMPACT",
+   "IV. COBLATION"
+  ],
+  "pdf": [
+   411,
+   419
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch72",
+  "num": 72,
+  "title": "Cryosurgery",
+  "dir": "08-recent-advances",
+  "file": "ch72_01_cryosurgery.md",
+  "pages": [
+   "422",
+   "423"
+  ],
+  "heads": [
+   "MECHANISM OF TISSUE DESTRUCTION",
+   "TECHNIQUE",
+   "USES OF CRYOTHERAPY",
+   "ADVANTAGES OF CRYOTHERAPY",
+   "DISADVANTAGES OF CRYOTHERAPY"
+  ],
+  "pdf": [
+   420,
+   421
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch73",
+  "num": 73,
+  "title": "Radiotherapy in Head and Neck Cancers",
+  "dir": "08-recent-advances",
+  "file": "ch73_01_radiotherapy-in-head-and-neck-cancers.md",
+  "pages": [
+   "424",
+   "425",
+   "426",
+   "427",
+   "428"
+  ],
+  "heads": [
+   "RADIATION",
+   "TYPES OF RADIATION BEAMS",
+   "MECHANISM OF ACTION OF RADIOTHERAPY",
+   "RADIOSENSITIZERS AND RADIOPROTECTORS",
+   "RADIOSENSITIZERS",
+   "RADIOPROTECTORS",
+   "INDICATIONS OF RADIOTHERAPY IN HEAD AND NECK CANCER",
+   "DEFINITIVE RADIOTHERAPY"
+  ],
+  "pdf": [
+   422,
+   430
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch73",
+  "num": 73,
+  "title": "Radiotherapy in Head and Neck Cancers",
+  "dir": "08-recent-advances",
+  "file": "ch73_02_stereotactic-body-radiation-therapy.md",
+  "pages": [
+   "429",
+   "430",
+   "431",
+   "432"
+  ],
+  "heads": [
+   "STEREOTACTIC BODY RADIATION THERAPY",
+   "STEREOTACTIC RADIOSURGERY",
+   "ADAPTIVE RADIOTHERAPY",
+   "TREATMENT MACHINES",
+   "PROTON THERAPY",
+   "DOSE AND FRACTIONATION",
+   "CONCURRENT CHEMOTHERAPY IN HEAD AND NECK CANCER",
+   "BRACHYTHERAPY IN HEAD AND NECK"
+  ],
+  "pdf": [
+   422,
+   430
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch74",
+  "num": 74,
+  "title": "Chemotherapy for Head and Neck Cancer",
+  "dir": "08-recent-advances",
+  "file": "ch74_01_chemotherapy-for-head-and-neck-cancer.md",
+  "pages": [
+   "433",
+   "434",
+   "435"
+  ],
+  "heads": [
+   "OF CHEMOTHERAPY",
+   "SINGLE AGENT VS MULTIDRUG COMBINATION THERAPY",
+   "DRUGS USED IN CANCER THERAPY",
+   "PRETREATMENT WORK-UP OF THE PATIENT",
+   "TOXICITY OF ANTICANCER DRUGS"
+  ],
+  "pdf": [
+   431,
+   433
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch75",
+  "num": 75,
+  "title": "HIV Infection/AIDS and ENT Manifestations",
+  "dir": "08-recent-advances",
+  "file": "ch75_01_hiv-infection-aids-and-ent-manifestations.md",
+  "pages": [
+   "436",
+   "437",
+   "438"
+  ],
+  "heads": [
+   "ACQUIRED IMMUNODEFICIENCY SYNDROME,",
+   "MODES OF TRANSMISSION",
+   "HISTORY AND EPIDEMIOLOGY OF HIV INFECTION IN INDIA",
+   "LIFE CYCLE OF HIV",
+   "COURSE OF DISEASE",
+   "ENT MANIFESTATIONS OF HIV INFECTION",
+   "KAPOSI SARCOMA",
+   "NON-HODGKIN'S LYMPHOMA"
+  ],
+  "pdf": [
+   434,
+   438
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch75",
+  "num": 75,
+  "title": "HIV Infection/AIDS and ENT Manifestations",
+  "dir": "08-recent-advances",
+  "file": "ch75_02_universal-precautions.md",
+  "pages": [
+   "439",
+   "440"
+  ],
+  "heads": [
+   "UNIVERSAL PRECAUTIONS",
+   "ANTIRETROVIRAL DRUGS"
+  ],
+  "pdf": [
+   434,
+   438
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "ch76",
+  "num": 76,
+  "title": "Clinical Methods in ENT",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch76_01_clinical-methods-in-ent.md",
+  "pages": [
+   "443",
+   "444",
+   "445",
+   "446",
+   "447",
+   "449"
+  ],
+  "heads": [
+   "EQUIPMENT, HISTORY TAKING AND GENERAL SETUP",
+   "HISTORY TAKING",
+   "GENERAL SET-UP AND POSITION OF THE PATIENT",
+   "SYMPTOMATOLOGY",
+   "EXAMINATION",
+   "II EXAMINATION OF NOSE AND",
+   "A. EXAMINATION OF NOSE"
+  ],
+  "pdf": [
+   440,
+   457
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "ch76",
+  "num": 76,
+  "title": "Clinical Methods in ENT",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch76_02_b-examination-of-paranasal-sinuses.md",
+  "pages": [
+   "449",
+   "450",
+   "451",
+   "452",
+   "453"
+  ],
+  "heads": [
+   "B. EXAMINATION OF PARANASAL SINUSES",
+   "SYMPTOMATOLOGY",
+   "EXAMINATION",
+   "IV. EXAMINATION OF ORAL CAVITY",
+   "SYMPTOMATOLOGY",
+   "EXAMINATION",
+   "PALPATION",
+   "V. EXAMINATION OF OROPHARYNX"
+  ],
+  "pdf": [
+   440,
+   457
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "ch76",
+  "num": 76,
+  "title": "Clinical Methods in ENT",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch76_03_symptomatology.md",
+  "pages": [
+   "453",
+   "455",
+   "456"
+  ],
+  "heads": [
+   "SYMPTOMATOLOGY",
+   "EXAMINATION",
+   "VI. EXAMINATION OF LARYNX AND LARYNGOPHARYNX",
+   "SYMPTOMATOLOGY",
+   "EXAMINATION",
+   "VII. LYMPH NODES OF THE HEAD AND NECK"
+  ],
+  "pdf": [
+   440,
+   457
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "ch76",
+  "num": 76,
+  "title": "Clinical Methods in ENT",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch76_04_examination-of-neck-nodes.md",
+  "pages": [
+   "457",
+   "458",
+   "459",
+   "460"
+  ],
+  "heads": [
+   "EXAMINATION OF NECK NODES",
+   "CLASSIFICATION OF NECK NODES ACCORDING TO",
+   "NECK DISSECTION",
+   "CLASSIFICATION OF NECK DISSECTION"
+  ],
+  "pdf": [
+   440,
+   457
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "ch77",
+  "num": 77,
+  "title": "Neck Masses",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch77_01_neck-masses.md",
+  "pages": [
+   "461",
+   "462",
+   "463",
+   "464",
+   "465",
+   "466"
+  ],
+  "heads": [
+   "THYROGLOSSAL DUCT CYST",
+   "SUBUNGUAL DERMOID CYST",
+   "SUBMENTAL NODES",
+   "PRELARYNGEAL AND PRETRACHEAL NODES",
+   "THYMIC CYST",
+   "BRANCHIAL CYST",
+   "BRANCHIAL SINUS OR FISTULA (FIG. 77.5)",
+   "PLUNGING RANULA"
+  ],
+  "pdf": [
+   458,
+   463
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "ch77",
+  "num": 77,
+  "title": "Neck Masses",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "ch77_02_sternomastoid-tumour.md",
+  "pages": [
+   "466"
+  ],
+  "heads": [
+   "STERNOMASTOID TUMOUR"
+  ],
+  "pdf": [
+   458,
+   463
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "topic-X0",
+  "num": "X0",
+  "title": "Consent for Operation",
+  "dir": "10-operative-surgery",
+  "file": "topic-X0_01_consent-for-operation.md",
+  "pages": [
+   "469"
+  ],
+  "heads": [
+   "SHOULD GIVE CONSENT",
+   "CONSENT FROM AN ADULT INCAPABLE GIVING CONSENT",
+   "WHO SHOULD TAKE CONSENT",
+   "WHEN SHOULD CONSENT BE TAKEN",
+   "CONSENT SHOULD BE SPECIFIC FOR A PROCEDURE OR SURGERY",
+   "CONSENT FORMAT",
+   "CONSENT SHOULD DOCUMENT",
+   "CONSENT FOR POSTMORTEM"
+  ],
+  "pdf": [
+   465,
+   466
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch78",
+  "num": 78,
+  "title": "Myringotomy (Syn. Tympanostomy)",
+  "dir": "10-operative-surgery",
+  "file": "ch78_01_myringotomy-syn-tympanostomy.md",
+  "pages": [
+   "471",
+   "472"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "OF OPERATION",
+   "PITFALLS OF MYRINGOTOMY",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS",
+   "GROMMET"
+  ],
+  "pdf": [
+   467,
+   468
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch79",
+  "num": 79,
+  "title": "Ear Surgery and Approaches",
+  "dir": "10-operative-surgery",
+  "file": "ch79_01_ear-surgery-and-approaches.md",
+  "pages": [
+   "473",
+   "474"
+  ],
+  "heads": [
+   "INTRODUCTION TO EAR AND MASTOID SURGERY",
+   "TERMINOLOGY FOR OPERATIONS PERFORMED FOR CHRONIC EAR INFECTIONS",
+   "SURGICAL APPROACHES TO THE EAR AND INCISIONS"
+  ],
+  "pdf": [
+   469,
+   470
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch80",
+  "num": 80,
+  "title": "Cortical Mastoidectomy",
+  "dir": "10-operative-surgery",
+  "file": "ch80_01_cortical-mastoidectomy.md",
+  "pages": [
+   "475",
+   "476"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS",
+   "CN VII"
+  ],
+  "pdf": [
+   471,
+   472
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch81",
+  "num": 81,
+  "title": "Radical Mastoidectomy",
+  "dir": "10-operative-surgery",
+  "file": "ch81_01_radical-mastoidectomy.md",
+  "pages": [
+   "477",
+   "478"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   473,
+   474
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch82",
+  "num": 82,
+  "title": "Modified Radical Mastoidectomy",
+  "dir": "10-operative-surgery",
+  "file": "ch82_01_modified-radical-mastoidectomy.md",
+  "pages": [
+   "479"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "STEPS OF OPERATION",
+   "POSTOPERATIVE CARE AND COMPLICATIONS"
+  ],
+  "pdf": [
+   475,
+   475
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch83",
+  "num": 83,
+  "title": "Myringoplasty",
+  "dir": "10-operative-surgery",
+  "file": "ch83_01_myringoplasty.md",
+  "pages": [
+   "480",
+   "481"
+  ],
+  "heads": [
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "TECHNIQUE",
+   "UNDERLAY TECHNIQUE",
+   "OVERLAY TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS",
+   "UNDERLAY TECHNIQUE"
+  ],
+  "pdf": [
+   476,
+   477
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch84",
+  "num": 84,
+  "title": "Proof Puncture (Syn. Antral Lavage)",
+  "dir": "10-operative-surgery",
+  "file": "ch84_01_proof-puncture-syn-antral-lavage.md",
+  "pages": [
+   "482",
+   "483"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "DIAGNOSIS OF ANTRAL PATHOLOGY",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   478,
+   479
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch85",
+  "num": 85,
+  "title": "Intranasal Inferior Meatal Antrostomy",
+  "dir": "10-operative-surgery",
+  "file": "ch85_01_intranasal-inferior-meatal-antrostomy.md",
+  "pages": [
+   "484"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   480,
+   480
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch86",
+  "num": 86,
+  "title": "Caldwell–Luc (Anterior Antrostomy) Operation",
+  "dir": "10-operative-surgery",
+  "file": "ch86_01_caldwell-luc-anterior-antrostomy-operation.md",
+  "pages": [
+   "485",
+   "486"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS",
+   "PRESENT STATUS"
+  ],
+  "pdf": [
+   481,
+   482
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch87",
+  "num": 87,
+  "title": "Submucous Resection of Nasal Septum (SMR Operation)",
+  "dir": "10-operative-surgery",
+  "file": "ch87_01_submucous-resection-of-nasal-septum-smr-operatio.md",
+  "pages": [
+   "487",
+   "488"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "STEPS OF OPERATION",
+   "POSTOPERATIVE CARE",
+   "488 SECT!ON -",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   483,
+   484
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch88",
+  "num": 88,
+  "title": "Septoplasty",
+  "dir": "10-operative-surgery",
+  "file": "ch88_01_septoplasty.md",
+  "pages": [
+   "489",
+   "490",
+   "491"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "POSTOPERATIVE COMPLICATIONS",
+   "TYPES OF SEPTAL INCISIONS IN SEPTOPLASTY"
+  ],
+  "pdf": [
+   485,
+   487
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch89",
+  "num": 89,
+  "title": "Diagnostic Nasal Endoscopy",
+  "dir": "10-operative-surgery",
+  "file": "ch89_01_diagnostic-nasal-endoscopy.md",
+  "pages": [
+   "492",
+   "493"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "INSTRUMENTS",
+   "TECHNIQUE",
+   "FIRST PASS (EXAMINATION OF NASOPHARYNX AND INFERIOR MEATUS)",
+   "SECOND PASS (EXAMINATION OF THE SPHENOETHMOIDAL RECESS, SUPERIOR MEATUS AND OPENINGS OF SPHENOID SINUS AND POSTERIOR ETHMOIDAL CELLS;",
+   "THIRD PASS (EXAMINATION OF THE MIDDLE MEATUS IN DETAIL)"
+  ],
+  "pdf": [
+   488,
+   489
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch90",
+  "num": 90,
+  "title": "Endoscopic Sinus Surgery",
+  "dir": "10-operative-surgery",
+  "file": "ch90_01_endoscopic-sinus-surgery.md",
+  "pages": [
+   "494",
+   "495",
+   "496"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "ADVANCED NASAL ENDOSCOPIC TECHNIQUES",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "STEPS OF OPERATION",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   490,
+   492
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch91",
+  "num": 91,
+  "title": "Direct Laryngoscopy",
+  "dir": "10-operative-surgery",
+  "file": "ch91_01_direct-laryngoscopy.md",
+  "pages": [
+   "497",
+   "498"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "A. DIAGNOSTIC",
+   "B. THERAPEUTIC",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "PROCEDURE",
+   "POSTOPERATIVE CARE"
+  ],
+  "pdf": [
+   493,
+   494
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch92",
+  "num": 92,
+  "title": "Bronchoscopy",
+  "dir": "10-operative-surgery",
+  "file": "ch92_01_bronchoscopy.md",
+  "pages": [
+   "499"
+  ],
+  "heads": [
+   "RIGID BRONCHOSCOPY",
+   "INDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "DETAILS OF TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   495,
+   496
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch93",
+  "num": 93,
+  "title": "Oesophagoscopy",
+  "dir": "10-operative-surgery",
+  "file": "ch93_01_oesophagoscopy.md",
+  "pages": [
+   "501",
+   "502"
+  ],
+  "heads": [
+   "RIGID OESOPHAGOSCOPY",
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "TECHNIQUE",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   497,
+   498
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch94",
+  "num": 94,
+  "title": "Tonsillectomy",
+  "dir": "10-operative-surgery",
+  "file": "ch94_01_tonsillectomy.md",
+  "pages": [
+   "503",
+   "504",
+   "505",
+   "506"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "A. ABSOLUTE",
+   "B. RELATIVE",
+   "C. AS A PART OF ANOTHER OPERATION",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "STEPS OF OPERATION (DISSECTION AND SNARE METHOD)"
+  ],
+  "pdf": [
+   499,
+   502
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch95",
+  "num": 95,
+  "title": "Adenoidectomy",
+  "dir": "10-operative-surgery",
+  "file": "ch95_01_adenoidectomy.md",
+  "pages": [
+   "507",
+   "508"
+  ],
+  "heads": [
+   "INDICATIONS",
+   "CONTRAINDICATIONS",
+   "ANAESTHESIA",
+   "POSITION",
+   "STEPS OF OPERATION",
+   "ENDOSCOPIC ADENOIDECTOMY",
+   "POSTOPERATIVE CARE",
+   "COMPLICATIONS"
+  ],
+  "pdf": [
+   503,
+   504
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch96",
+  "num": 96,
+  "title": "Some Imaging Techniques in ENT",
+  "dir": "10-operative-surgery",
+  "file": "ch96_01_some-imaging-techniques-in-ent.md",
+  "pages": [
+   "509",
+   "510",
+   "511",
+   "512",
+   "513",
+   "514",
+   "515",
+   "516",
+   "517"
+  ],
+  "heads": [
+   "PARANASAL SINUSES",
+   "X-RAYS FOR NASAL FRACTURES",
+   "NECK, LARYNX AND PHARYNX",
+   "COMPUTED TOMOGRAPHY (CT)"
+  ],
+  "pdf": [
+   505,
+   517
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "ch96",
+  "num": 96,
+  "title": "Some Imaging Techniques in ENT",
+  "dir": "10-operative-surgery",
+  "file": "ch96_02_uses-of-ct.md",
+  "pages": [
+   "517",
+   "518",
+   "519",
+   "520",
+   "521"
+  ],
+  "heads": [
+   "USES OF CT",
+   "MAGNETIC RESONANCE IMAGING (MRI)",
+   "PULSE SEQUENCES OF MRI",
+   "ADVANTAGES OF MRI",
+   "DISADVANTAGES OF MRI",
+   "PET-CT AND PET-MRI",
+   "DISADVANTAGES"
+  ],
+  "pdf": [
+   505,
+   517
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "topic-XI1",
+  "num": "XI1",
+  "title": "AETCOM",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI1_01_aetcom.md",
+  "pages": [
+   "525",
+   "526"
+  ],
+  "heads": [
+   "DUTIES OF A DOCTOR",
+   "CONFIDENTIALITY",
+   "COMMUNICATION",
+   "BREAKING BAD NEWS TO PATIENT",
+   "COUNSELLING"
+  ],
+  "pdf": [
+   519,
+   520
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI2",
+  "num": "XI2",
+  "title": "Control of Cancer",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI2_01_control-of-cancer.md",
+  "pages": [
+   "527",
+   "528"
+  ],
+  "heads": [
+   "NATIONAL PROGRAMME FOR PREVENTION AND CONTROL OF CANCER",
+   "DATA COLLECTION",
+   "AIMS AND MEASURES OF NCCP",
+   "ORGANIZATIONAL SET-UP",
+   ". TOPICS TO AS INDIAN MEDICAL GRADUATE",
+   "REMEMBER",
+   "HOW TO PREVENT CANCER",
+   "CAMPAIGN AGAINST CANCER"
+  ],
+  "pdf": [
+   521,
+   525
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI2",
+  "num": "XI2",
+  "title": "Control of Cancer",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI2_02_how-to-quit-tobacco.md",
+  "pages": [
+   "530"
+  ],
+  "heads": [
+   "HOW TO QUIT TOBACCO",
+   "ALCOHOL",
+   "HARMFUL EFFECTS",
+   "COUNSELING TO STOP ALCOHOL"
+  ],
+  "pdf": [
+   521,
+   525
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI3",
+  "num": "XI3",
+  "title": "Air Pollution",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI3_01_air-pollution.md",
+  "pages": [
+   "532",
+   "533",
+   "534"
+  ],
+  "heads": [
+   "SOURCES OF POLLUTION",
+   "THE NATIONAL CLEAN AIR PROGRAMME",
+   "POLLUTION CONTROL IN INDIA",
+   "QUALITY OF AIR",
+   "ENVIRONMENTAL RADIATION EN",
+   "NATURAL SOURCES OF RADIATION",
+   "MANMADE SOURCES OF RADIATION",
+   "HAZARDS OF RADIATION TO HEALTH"
+  ],
+  "pdf": [
+   526,
+   528
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI4",
+  "num": "XI4",
+  "title": "National Programme for Prevention and Control of Deafness",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI4_01_national-programme-for-prevention-and-control-of.md",
+  "pages": [
+   "535",
+   "536"
+  ],
+  "heads": [
+   "THE CHALLENGES AND EPIDEMIOLOGY",
+   "OBJECTIVES OF THE PROGRAMME",
+   "LEVELS OF FUNCTIONING",
+   "FUNCTIONS AT DIFFERENT LEVELS",
+   "CATEGORIES OF HEARING IMPAIRMENT/ DISABILITY AND BENEFITS/FACILITIES"
+  ],
+  "pdf": [
+   529,
+   530
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI5",
+  "num": "XI5",
+  "title": "Noise Pollution",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI5_01_noise-pollution.md",
+  "pages": [
+   "537",
+   "538"
+  ],
+  "heads": [
+   "NOISE AND ITS EFFECTS (MINISTRY OF ENVIRONMENT AND FORESTS)",
+   "SOURCES OF NOISE POLLUTION",
+   "MEASUREMENT OF NOISE AND SOUND",
+   "OCTAVE BAND ANALYSERS",
+   "AMBIENT AIR QUALITY STANDARDS IN RESPECT OF NOISE",
+   "CONTROL OF NOISE POLLUTION"
+  ],
+  "pdf": [
+   531,
+   532
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI6",
+  "num": "XI6",
+  "title": "Ageing and Hearing Loss (Presbycusis)",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI6_01_ageing-and-hearing-loss-presbycusis.md",
+  "pages": [
+   "539"
+  ],
+  "heads": [
+   "PATHOLOGY",
+   "DIFFERENTIAL DIAGNOSIS",
+   "DIAGNOSIS",
+   "INVESTIGATIONS",
+   "REHABILITATION OF PERSON AGE-RELATED HEARING LOSS"
+  ],
+  "pdf": [
+   533,
+   534
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "topic-XI7",
+  "num": "XI7",
+  "title": "Therapeutics in ENT",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "topic-XI7_01_therapeutics-in-ent.md",
+  "pages": [
+   "541",
+   "542",
+   "544"
+  ],
+  "heads": [
+   "HOW TO USE EAR DROPS",
+   "HOW TO USE EAR DROPS IN AN INFANT OR A CHILD",
+   "SOME USEFUL THERAPEUTIC AGENTS",
+   "TROPICAL MEDICATION FOR NOSE",
+   "HOW TO USE NASAL DROPS",
+   "NASAL DROPS IN CHILDREN",
+   "NASAL SPRAYS",
+   "NASAL IRRIGATIONS/NOSE WASH"
+  ],
+  "pdf": [
+   535,
+   538
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "appendix-I",
+  "num": "appI",
+  "title": "Some Memorable Nuggets for Rapid Review",
+  "dir": "12-appendices",
+  "file": "appendix-I_01_some-memorable-nuggets-for-rapid-review.md",
+  "pages": [
+   "545",
+   "546",
+   "547",
+   "549",
+   "550"
+  ],
+  "heads": [
+   "546 - SOME MEMORABLE NUGGETS FOR RAPID REVIEW"
+  ],
+  "pdf": [
+   539,
+   544
+  ],
+  "sec": "A"
+ },
+ {
+  "unit": "appendix-II",
+  "num": "appII",
+  "title": "Instruments",
+  "dir": "12-appendices",
+  "file": "appendix-II_01_instruments.md",
+  "pages": [
+   "551",
+   "552",
+   "553",
+   "554",
+   "555",
+   "556",
+   "557",
+   "558",
+   "559",
+   "560",
+   "561",
+   "562",
+   "563",
+   "564",
+   "565",
+   "566"
+  ],
+  "heads": [
+   "APPENDIX",
+   "EAR INSTRUMENTS",
+   "THROAT INSTRUMENTS",
+   "[LARYNX AND TRACHEA INSTRUMENTS",
+   "II — INSTRUMENTS"
+  ],
+  "pdf": [
+   545,
+   560
+  ],
+  "sec": "A"
+ },
+ {
+  "unit": "section-I",
+  "num": -1,
+  "title": "Section I: Diseases of Ear (section title page and chapter list)",
+  "dir": "01-diseases-of-ear",
+  "file": "section-I_01_section-i-diseases-of-ear-section-title-page-and.md",
+  "pages": [
+   "1"
+  ],
+  "heads": [
+   "SECTION",
+   "DISEASES OF EAR",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   15,
+   15
+  ],
+  "sec": "I"
+ },
+ {
+  "unit": "section-II",
+  "num": -1,
+  "title": "Section II: Diseases of Nose and Paranasal Sinuses (section title page and chapter list)",
+  "dir": "02-diseases-of-nose-and-paranasal-sinuses",
+  "file": "section-II_01_section-ii-diseases-of-nose-and-paranasal-sinuse.md",
+  "pages": [
+   "153"
+  ],
+  "heads": [
+   "SECTION",
+   "DISEASES OF NOSE AND",
+   "PARANASAL SINUSES",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   161,
+   161
+  ],
+  "sec": "II"
+ },
+ {
+  "unit": "section-III",
+  "num": -1,
+  "title": "Section III: Diseases of Oral Cavity and Salivary Glands (section title page and chapter list)",
+  "dir": "03-diseases-of-oral-cavity-and-salivary-glands",
+  "file": "section-III_01_section-iii-diseases-of-oral-cavity-and-salivary.md",
+  "pages": [
+   "251"
+  ],
+  "heads": [
+   "SECTION",
+   "DISEASES OF ORAL CAVITY",
+   "AND SALIVARY GLANDS",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   257,
+   257
+  ],
+  "sec": "III"
+ },
+ {
+  "unit": "section-IV",
+  "num": -1,
+  "title": "Section IV: Diseases of Pharynx (section title page and chapter list)",
+  "dir": "04-diseases-of-pharynx",
+  "file": "section-IV_01_section-iv-diseases-of-pharynx-section-title-pag.md",
+  "pages": [
+   "279"
+  ],
+  "heads": [
+   "SECTION",
+   "DISEASES OF PHARYNX",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   283,
+   283
+  ],
+  "sec": "IV"
+ },
+ {
+  "unit": "section-V",
+  "num": -1,
+  "title": "Section V: Diseases of Larynx and Trachea (section title page and chapter list)",
+  "dir": "05-diseases-of-larynx-and-trachea",
+  "file": "section-V_01_section-v-diseases-of-larynx-and-trachea-section.md",
+  "pages": [
+   "329"
+  ],
+  "heads": [
+   "SECTION",
+   "DISEASES OF LARYNX",
+   "SECTION OUTLINE",
+   "AND TRACHEA"
+  ],
+  "pdf": [
+   332,
+   332
+  ],
+  "sec": "V"
+ },
+ {
+  "unit": "section-VI",
+  "num": -1,
+  "title": "Section VI: Thyroid Gland and Its Disorders (section title page and chapter list)",
+  "dir": "06-thyroid-gland",
+  "file": "section-VI_01_section-vi-thyroid-gland-and-its-disorders-secti.md",
+  "pages": [
+   "379"
+  ],
+  "heads": [
+   "SECTION",
+   "THYROID GLAND",
+   "AND ITS DISORDERS",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   382,
+   382
+  ],
+  "sec": "VI"
+ },
+ {
+  "unit": "section-VII",
+  "num": -1,
+  "title": "Section VII: Diseases of Oesophagus (section title page and chapter list)",
+  "dir": "07-diseases-of-oesophagus",
+  "file": "section-VII_01_section-vii-diseases-of-oesophagus-section-title.md",
+  "pages": [
+   "395"
+  ],
+  "heads": [
+   "SECTION",
+   "SECTION OUTLINE",
+   "DISEASES OF",
+   "OESOPHAGUS"
+  ],
+  "pdf": [
+   396,
+   396
+  ],
+  "sec": "VII"
+ },
+ {
+  "unit": "section-VIII",
+  "num": -1,
+  "title": "Section VIII: Recent Advances (section title page and chapter list)",
+  "dir": "08-recent-advances",
+  "file": "section-VIII_01_section-viii-recent-advances-section-title-page.md",
+  "pages": [
+   "411"
+  ],
+  "heads": [
+   "SECTION",
+   "RECENT ADVANCES",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   410,
+   410
+  ],
+  "sec": "VIII"
+ },
+ {
+  "unit": "section-IX",
+  "num": -1,
+  "title": "Section IX: Clinical Methods in ENT and Neck Masses (section title page and chapter list)",
+  "dir": "09-clinical-methods-and-neck-masses",
+  "file": "section-IX_01_section-ix-clinical-methods-in-ent-and-neck-mass.md",
+  "pages": [
+   "441"
+  ],
+  "heads": [
+   "SECTION",
+   "CLINICAL METHODS IN",
+   "ENT AND NECK MASSES",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   439,
+   439
+  ],
+  "sec": "IX"
+ },
+ {
+  "unit": "section-X",
+  "num": -1,
+  "title": "Section X: Operative Surgery (section title page and chapter list)",
+  "dir": "10-operative-surgery",
+  "file": "section-X_01_section-x-operative-surgery-section-title-page-a.md",
+  "pages": [
+   "467"
+  ],
+  "heads": [
+   "SECTION",
+   "OPERATIVE SURGERY",
+   "SECTION OUTLINE"
+  ],
+  "pdf": [
+   464,
+   464
+  ],
+  "sec": "X"
+ },
+ {
+  "unit": "section-XI",
+  "num": -1,
+  "title": "Section XI: AETCOM and Other Related Topics to Qualify as Indian Medical Graduate (section title page and chapter list)",
+  "dir": "11-aetcom-and-related-topics",
+  "file": "section-XI_01_section-xi-aetcom-and-other-related-topics-to-qu.md",
+  "pages": [
+   "523"
+  ],
+  "heads": [
+   "SECTION",
+   "AETCOM AND OTHER",
+   "RELATED TOPICS TO",
+   "QUALIFY AS INDIAN",
+   "MEDICAL GRADUATE",
+   "SECTION OUTLINE",
+   "AETCOM 525"
+  ],
+  "pdf": [
+   518,
+   518
+  ],
+  "sec": "XI"
+ },
+ {
+  "unit": "index",
+  "num": -2,
+  "title": "Index of the book",
+  "dir": "13-book-index",
+  "file": "index_01_index-of-the-book.md",
+  "pages": [
+   "567",
+   "568",
+   "569",
+   "570",
+   "571"
+  ],
+  "heads": [],
+  "pdf": [
+   561,
+   575
+  ],
+  "sec": "X2"
+ },
+ {
+  "unit": "index",
+  "num": -2,
+  "title": "Index of the book",
+  "dir": "13-book-index",
+  "file": "index_02_i.md",
+  "pages": [
+   "571",
+   "572",
+   "573",
+   "574",
+   "575",
+   "576",
+   "577",
+   "578",
+   "579",
+   "580",
+   "581"
+  ],
+  "heads": [
+   "I"
+  ],
+  "pdf": [
+   561,
+   575
+  ],
+  "sec": "X2"
+ },
+ {
+  "unit": "back",
+  "num": -3,
+  "title": "Back cover",
+  "dir": "13-book-index",
+  "file": "back_01_back-cover.md",
+  "pages": [
+   "pdf 576"
+  ],
+  "heads": [
+   "EAR, NOSE AND THROAT"
+  ],
+  "pdf": [
+   576,
+   576
+  ],
+  "sec": "X2"
+ }
+]

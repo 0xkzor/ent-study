@@ -1,0 +1,1903 @@
+{
+ "1.2": {
+  "page": 24,
+  "bbox": [
+   1445,
+   2633,
+   2504,
+   3256
+  ],
+  "raw": [
+   1002,
+   1825,
+   1736,
+   2257
+  ],
+  "caption": "Composition of inner ear fluids and CSF"
+ },
+ "1.3": {
+  "page": 26,
+  "bbox": [
+   563,
+   2366,
+   2175,
+   2829
+  ],
+  "raw": [
+   390,
+   1640,
+   1508,
+   1961
+  ],
+  "caption": "Timing of development of the ear structures and the week of gestation"
+ },
+ "2.1": {
+  "page": 28,
+  "bbox": [
+   329,
+   348,
+   2506,
+   1040
+  ],
+  "raw": [
+   228,
+   241,
+   1737,
+   721
+  ],
+  "caption": "Differences between inner and outer hair cells"
+ },
+ "2.2": {
+  "page": 29,
+  "bbox": [
+   1444,
+   2911,
+   2548,
+   3451
+  ],
+  "raw": [
+   1001,
+   2018,
+   1766,
+   2392
+  ],
+  "caption": "Natural resonance and efficiency of auditory apparatus"
+ },
+ "4.1": {
+  "page": 38,
+  "bbox": [
+   293,
+   359,
+   1352,
+   1060
+  ],
+  "raw": [
+   203,
+   249,
+   937,
+   735
+  ],
+  "caption": "Tuning fork tests and their interpretation"
+ },
+ "4.2": {
+  "page": 39,
+  "bbox": [
+   423,
+   2693,
+   1422,
+   3348
+  ],
+  "raw": [
+   293,
+   1867,
+   986,
+   2321
+  ],
+  "caption": "Ability to understand speech and its relation to speech discrimination (SD) score. A list of 50 PB words is presented and the number correctly heard is multiplied by 2"
+ },
+ "5.1": {
+  "page": 45,
+  "bbox": [
+   332,
+   1443,
+   1389,
+   1868
+  ],
+  "raw": [
+   230,
+   1000,
+   963,
+   1295
+  ],
+  "caption": "Congenital causes of conductive hearing loss"
+ },
+ "5.2": {
+  "page": 45,
+  "bbox": [
+   325,
+   1988,
+   1388,
+   2941
+  ],
+  "raw": [
+   225,
+   1378,
+   962,
+   2039
+  ],
+  "caption": "Acquired causes of conductive hearing loss"
+ },
+ "5.3": {
+  "page": 46,
+  "bbox": [
+   1496,
+   1291,
+   2621,
+   2507
+  ],
+  "raw": [
+   1037,
+   895,
+   1817,
+   1738
+  ],
+  "caption": "Materials used for ossicular reconstruction"
+ },
+ "5.4": {
+  "page": 49,
+  "bbox": [
+   332,
+   2209,
+   1355,
+   3520
+  ],
+  "raw": [
+   230,
+   1531,
+   939,
+   2440
+  ],
+  "caption": "Ototoxic drugs"
+ },
+ "5.5": {
+  "page": 50,
+  "bbox": [
+   1496,
+   2222,
+   2585,
+   3231
+  ],
+  "raw": [
+   1037,
+   1540,
+   1792,
+   2240
+  ],
+  "caption": "Permissible exposure in cases of continuous noise or a number of short-term exposures"
+ },
+ "5.6": {
+  "page": 51,
+  "bbox": [
+   299,
+   1516,
+   1360,
+   2274
+  ],
+  "raw": [
+   207,
+   1051,
+   943,
+   1576
+  ],
+  "caption": "Permissible limits of noise as per the noise pollution"
+ },
+ "5.7": {
+  "page": 51,
+  "bbox": [
+   1431,
+   2706,
+   2480,
+   3337
+  ],
+  "raw": [
+   992,
+   1876,
+   1719,
+   2313
+  ],
+  "caption": "Hearing attenuation provided by different devices"
+ },
+ "5.8": {
+  "page": 53,
+  "bbox": [
+   196,
+   2786,
+   1288,
+   3485
+  ],
+  "raw": [
+   136,
+   1931,
+   893,
+   2416
+  ],
+  "caption": "Prognostic factors in sudden SNHL"
+ },
+ "5.9": {
+  "page": 55,
+  "bbox": [
+   371,
+   216,
+   2585,
+   1096
+  ],
+  "raw": [
+   257,
+   150,
+   1792,
+   760
+  ],
+  "caption": "Hearing loss and difficulty in hearing speech"
+ },
+ "5.10": {
+  "page": 56,
+  "bbox": [
+   408,
+   372,
+   2539,
+   2928
+  ],
+  "raw": [
+   283,
+   258,
+   1760,
+   2030
+  ],
+  "caption": "Recommended categorization and percentage of hearing impairment (recommendations about the categories and the tests required)"
+ },
+ "6.1": {
+  "page": 57,
+  "bbox": [
+   310,
+   2703,
+   1357,
+   3419
+  ],
+  "raw": [
+   215,
+   1874,
+   941,
+   2370
+  ],
+  "caption": "Degree of nystagmusᵃ"
+ },
+ "6.2": {
+  "page": 57,
+  "bbox": [
+   1430,
+   2608,
+   2475,
+   3387
+  ],
+  "raw": [
+   991,
+   1808,
+   1716,
+   2348
+  ],
+  "caption": "Positional nystagmus in peripheral and central lesions of vestibular system"
+ },
+ "7.1": {
+  "page": 62,
+  "bbox": [
+   364,
+   2585,
+   1437,
+   3345
+  ],
+  "raw": [
+   252,
+   1792,
+   996,
+   2319
+  ],
+  "caption": "Vestibular disorders"
+ },
+ "9.2": {
+  "page": 78,
+  "bbox": [
+   1443,
+   2164,
+   2568,
+   3433
+  ],
+  "raw": [
+   1000,
+   1500,
+   1780,
+   2380
+  ],
+  "caption": "Effects of acute and prolonged tubal blockage"
+ },
+ "9.3": {
+  "page": 79,
+  "bbox": [
+   303,
+   317,
+   1414,
+   1068
+  ],
+  "raw": [
+   210,
+   220,
+   980,
+   740
+  ],
+  "caption": "Causes of eustachian tube obstruction"
+ },
+ "10.1": {
+  "page": 82,
+  "bbox": [
+   332,
+   2409,
+   2640,
+   3419
+  ],
+  "raw": [
+   230,
+   1670,
+   1830,
+   2370
+  ],
+  "caption": "Antibacterial agents and their dosage in acute otitis media"
+ },
+ "11.1": {
+  "page": 89,
+  "bbox": [
+   1414,
+   188,
+   2640,
+   1342
+  ],
+  "raw": [
+   980,
+   130,
+   1830,
+   930
+  ],
+  "caption": "Differences between tubotympanic and atticoantral type of CSOM"
+ },
+ "11.2": {
+  "page": 95,
+  "bbox": [
+   260,
+   2481,
+   2510,
+   3390
+  ],
+  "raw": [
+   180,
+   1720,
+   1740,
+   2350
+  ],
+  "caption": "Comparison of canal wall up and canal wall down procedures"
+ },
+ "14.1": {
+  "page": 120,
+  "bbox": [
+   1428,
+   115,
+   2611,
+   2481
+  ],
+  "raw": [
+   990,
+   80,
+   1810,
+   1720
+  ],
+  "caption": "Causes of facial paralysis"
+ },
+ "14.2": {
+  "page": 124,
+  "bbox": [
+   346,
+   375,
+   2568,
+   1471
+  ],
+  "raw": [
+   240,
+   260,
+   1780,
+   1020
+  ],
+  "caption": "Differences in longitudinal and transverse fractures of temporal bone"
+ },
+ "15.2": {
+  "page": 131,
+  "bbox": [
+   289,
+   2871,
+   1414,
+   3405
+  ],
+  "raw": [
+   200,
+   1990,
+   980,
+   2360
+  ],
+  "caption": "Staging of Ménière's disease"
+ },
+ "15.1": {
+  "page": 129,
+  "bbox": [
+   289,
+   2395,
+   2568,
+   3318
+  ],
+  "raw": [
+   200,
+   1660,
+   1780,
+   2300
+  ],
+  "caption": "Results of various tests to differentiate a cochlear from a retrocochlear lesion"
+ },
+ "18.1": {
+  "page": 142,
+  "bbox": [
+   1428,
+   375,
+   2510,
+   952
+  ],
+  "raw": [
+   990,
+   260,
+   1740,
+   660
+  ],
+  "caption": "Tumours of cerebellopontine angle"
+ },
+ "19.1": {
+  "page": 144,
+  "bbox": [
+   274,
+   144,
+   2597,
+   3534
+  ],
+  "raw": [
+   190,
+   100,
+   1800,
+   2450
+  ],
+  "caption": "Syndromes associated with hearing loss (continued on the next page, p. 137)",
+  "cont": {
+   "page": 145,
+   "raw": [
+    225,
+    258,
+    1712,
+    1012
+   ],
+   "bbox": [
+    325,
+    372,
+    2470,
+    1460
+   ]
+  }
+ },
+ "19.2": {
+  "page": 146,
+  "bbox": [
+   1500,
+   2308,
+   2640,
+   3231
+  ],
+  "raw": [
+   1040,
+   1600,
+   1830,
+   2240
+  ],
+  "caption": "Methods of hearing assessment in infants and children"
+ },
+ "20.1": {
+  "page": 151,
+  "bbox": [
+   1399,
+   375,
+   2539,
+   923
+  ],
+  "raw": [
+   970,
+   260,
+   1760,
+   640
+  ],
+  "caption": "Indications for BAHA"
+ },
+ "20.2": {
+  "page": 152,
+  "bbox": [
+   1443,
+   2020,
+   2582,
+   2539
+  ],
+  "raw": [
+   1000,
+   1400,
+   1790,
+   1760
+  ],
+  "caption": "Disadvantages of conventional hearing aids"
+ },
+ "20.3": {
+  "page": 155,
+  "bbox": [
+   1399,
+   389,
+   2568,
+   1082
+  ],
+  "raw": [
+   970,
+   270,
+   1780,
+   750
+  ],
+  "caption": "Complications of cochlear implant surgery"
+ },
+ "22.1": {
+  "page": 159,
+  "bbox": [
+   1399,
+   1068,
+   2539,
+   2972
+  ],
+  "raw": [
+   970,
+   740,
+   1760,
+   2060
+  ],
+  "caption": "Causes of tinnitus"
+ },
+ "25.1": {
+  "page": 173,
+  "bbox": [
+   635,
+   2020,
+   2308,
+   2553
+  ],
+  "raw": [
+   440,
+   1400,
+   1600,
+   1770
+  ],
+  "caption": "Tumours of external nose"
+ },
+ "16.1": {
+  "page": 133,
+  "bbox": [
+   323,
+   2392,
+   1365,
+   3361
+  ],
+  "raw": [
+   224,
+   1658,
+   946,
+   2330
+  ],
+  "caption": "Tumours of external ear"
+ },
+ "28.1": {
+  "page": 189,
+  "bbox": [
+   408,
+   352,
+   1482,
+   1154
+  ],
+  "raw": [
+   283,
+   244,
+   1027,
+   800
+  ],
+  "caption": "Granulomatous disease of nose"
+ },
+ "28.2": {
+  "page": 191,
+  "bbox": [
+   1542,
+   1405,
+   2598,
+   2203
+  ],
+  "raw": [
+   1069,
+   974,
+   1801,
+   1527
+  ],
+  "caption": "Differences between *Mucor* and *Aspergillus*"
+ },
+ "29.1": {
+  "page": 199,
+  "bbox": [
+   1453,
+   355,
+   2523,
+   1692
+  ],
+  "raw": [
+   1007,
+   246,
+   1749,
+   1173
+  ],
+  "caption": "Differences between CSF and nasal secretions"
+ },
+ "30.1": {
+  "page": 203,
+  "bbox": [
+   417,
+   2542,
+   1438,
+   3341
+  ],
+  "raw": [
+   289,
+   1762,
+   997,
+   2316
+  ],
+  "caption": "Classification of allergic rhinitis (ARIA)"
+ },
+ "32.1": {
+  "page": 208,
+  "bbox": [
+   300,
+   343,
+   1369,
+   1477
+  ],
+  "raw": [
+   208,
+   238,
+   949,
+   1024
+  ],
+  "caption": "Common causes of unilateral nasal obstruction"
+ },
+ "32.2": {
+  "page": 208,
+  "bbox": [
+   271,
+   1570,
+   1356,
+   2869
+  ],
+  "raw": [
+   188,
+   1088,
+   940,
+   1989
+  ],
+  "caption": "Common causes of bilateral nasal obstruction"
+ },
+ "32.3": {
+  "page": 209,
+  "bbox": [
+   317,
+   2308,
+   2568,
+   3332
+  ],
+  "raw": [
+   220,
+   1600,
+   1780,
+   2310
+  ],
+  "caption": "Differences between antrochoanal and ethmoidal polypi"
+ },
+ "33.1": {
+  "page": 215,
+  "bbox": [
+   349,
+   2308,
+   1402,
+   3340
+  ],
+  "raw": [
+   242,
+   1600,
+   972,
+   2315
+  ],
+  "caption": "Differences between anterior and posterior epistaxis"
+ },
+ "34.1": {
+  "page": 218,
+  "bbox": [
+   1437,
+   2724,
+   2519,
+   3381
+  ],
+  "raw": [
+   996,
+   1888,
+   1746,
+   2344
+  ],
+  "caption": "Fractures of the face"
+ },
+ "35.1": {
+  "page": 227,
+  "bbox": [
+   389,
+   2510,
+   2481,
+   3361
+  ],
+  "raw": [
+   270,
+   1740,
+   1720,
+   2330
+  ],
+  "caption": "Development and growth of paranasal sinuses"
+ },
+ "37.1": {
+  "page": 233,
+  "bbox": [
+   1499,
+   1042,
+   2581,
+   2464
+  ],
+  "raw": [
+   1039,
+   722,
+   1789,
+   1708
+  ],
+  "caption": "Predisposing factors for chronic rhinosinusitis"
+ },
+ "37.2": {
+  "page": 233,
+  "bbox": [
+   1503,
+   2512,
+   2584,
+   3027
+  ],
+  "raw": [
+   1042,
+   1741,
+   1791,
+   2098
+  ],
+  "caption": "Anatomical structural factors which block ostia"
+ },
+ "38.1": {
+  "page": 238,
+  "bbox": [
+   274,
+   2256,
+   1350,
+   3430
+  ],
+  "raw": [
+   190,
+   1564,
+   936,
+   2378
+  ],
+  "caption": "Complications of paranasal sinus infection"
+ },
+ "38.2": {
+  "page": 241,
+  "bbox": [
+   302,
+   1186,
+   1461,
+   2385
+  ],
+  "raw": [
+   209,
+   822,
+   1013,
+   1653
+  ],
+  "caption": "Source and route of infection in cavernous sinus thrombosis"
+ },
+ "38.3": {
+  "page": 241,
+  "bbox": [
+   1519,
+   1244,
+   2587,
+   2217
+  ],
+  "raw": [
+   1053,
+   862,
+   1793,
+   1537
+  ],
+  "caption": "Differences between orbital cellulitis and cavernous sinus thrombosis"
+ },
+ "39.1": {
+  "page": 243,
+  "bbox": [
+   1515,
+   1030,
+   2601,
+   1754
+  ],
+  "raw": [
+   1050,
+   714,
+   1803,
+   1216
+  ],
+  "caption": "Tumours of nasal cavity"
+ },
+ "40.1": {
+  "page": 250,
+  "bbox": [
+   304,
+   333,
+   2475,
+   1851
+  ],
+  "raw": [
+   211,
+   231,
+   1716,
+   1283
+  ],
+  "caption": "TNM classification and staging system of cancer of maxillary sinus"
+ },
+ "40.2": {
+  "page": 250,
+  "bbox": [
+   274,
+   1919,
+   1356,
+   2827
+  ],
+  "raw": [
+   190,
+   1330,
+   940,
+   1960
+  ],
+  "caption": "Stage grouping of cancer of maxillary and ethmoid sinuses"
+ },
+ "40.3": {
+  "page": 250,
+  "bbox": [
+   1425,
+   1935,
+   2481,
+   2980
+  ],
+  "raw": [
+   988,
+   1341,
+   1720,
+   2066
+  ],
+  "caption": "Classification of cancer of nasal cavity and ethmoid sinuses"
+ },
+ "41.1": {
+  "page": 254,
+  "bbox": [
+   1431,
+   389,
+   2499,
+   1865
+  ],
+  "raw": [
+   992,
+   270,
+   1732,
+   1293
+  ],
+  "caption": "Causes of proptosis (remember the mnemonic VEIN)"
+ },
+ "44.1": {
+  "page": 271,
+  "bbox": [
+   1443,
+   2683,
+   2611,
+   3405
+  ],
+  "raw": [
+   1000,
+   1860,
+   1810,
+   2360
+  ],
+  "caption": "Incidence of cancer per 10,000 population in India in year 2000ᵃ"
+ },
+ "43.1": {
+  "page": 259,
+  "bbox": [
+   327,
+   2324,
+   1414,
+   3383
+  ],
+  "raw": [
+   227,
+   1611,
+   980,
+   2345
+  ],
+  "caption": "Causes of ulcers of the oral cavity"
+ },
+ "44.2": {
+  "page": 273,
+  "bbox": [
+   186,
+   203,
+   1471,
+   2236
+  ],
+  "raw": [
+   129,
+   141,
+   1020,
+   1550
+  ],
+  "caption": "TNM classification of cancers of lip and oral cavity"
+ },
+ "44.3": {
+  "page": 273,
+  "bbox": [
+   287,
+   2268,
+   1471,
+   3384
+  ],
+  "raw": [
+   199,
+   1572,
+   1020,
+   2346
+  ],
+  "caption": "Staging of carcinoma lip and oral cavity"
+ },
+ "46.1": {
+  "page": 280,
+  "bbox": [
+   281,
+   2503,
+   1353,
+   3379
+  ],
+  "raw": [
+   195,
+   1735,
+   938,
+   2342
+  ],
+  "caption": "Tumours of salivary glands"
+ },
+ "49.1": {
+  "page": 292,
+  "bbox": [
+   1427,
+   1055,
+   2499,
+   1949
+  ],
+  "raw": [
+   989,
+   731,
+   1732,
+   1351
+  ],
+  "caption": "Benign and malignant tumours of the nasopharynx"
+ },
+ "49.2": {
+  "page": 298,
+  "bbox": [
+   299,
+   336,
+   2465,
+   1454
+  ],
+  "raw": [
+   207,
+   233,
+   1709,
+   1008
+  ],
+  "caption": "Extent of juvenile nasopharyngeal angiofibroma and surgical approach"
+ },
+ "49.3": {
+  "page": 299,
+  "bbox": [
+   332,
+   2535,
+   2597,
+   3477
+  ],
+  "raw": [
+   230,
+   1757,
+   1800,
+   2410
+  ],
+  "caption": "WHO classification based on histopathology"
+ },
+ "49.4": {
+  "page": 302,
+  "bbox": [
+   244,
+   322,
+   1316,
+   3407
+  ],
+  "raw": [
+   169,
+   223,
+   912,
+   2362
+  ],
+  "caption": "TNM classification of nasopharyngeal carcinoma"
+ },
+ "50.1": {
+  "page": 304,
+  "bbox": [
+   290,
+   335,
+   2496,
+   917
+  ],
+  "raw": [
+   201,
+   232,
+   1730,
+   636
+  ],
+  "caption": "Causes of acute pharyngitis"
+ },
+ "52.1": {
+  "page": 318,
+  "bbox": [
+   294,
+   349,
+   2576,
+   2741
+  ],
+  "raw": [
+   204,
+   242,
+   1786,
+   1900
+  ],
+  "caption": "Important spaces of the head and neck and their source of infection"
+ },
+ "53.1": {
+  "page": 320,
+  "bbox": [
+   1412,
+   2982,
+   2435,
+   3335
+  ],
+  "raw": [
+   979,
+   2067,
+   1688,
+   2312
+  ],
+  "caption": "Subsites in the oropharynx"
+ },
+ "53.2": {
+  "page": 321,
+  "bbox": [
+   221,
+   231,
+   1447,
+   3289
+  ],
+  "raw": [
+   153,
+   160,
+   1003,
+   2280
+  ],
+  "caption": "TNM classification and staging of oropharyngeal cancer"
+ },
+ "55.1": {
+  "page": 329,
+  "bbox": [
+   281,
+   323,
+   1396,
+   1275
+  ],
+  "raw": [
+   195,
+   224,
+   968,
+   884
+  ],
+  "caption": "Epworth sleepiness scale"
+ },
+ "55.2": {
+  "page": 329,
+  "bbox": [
+   1461,
+   302,
+   2579,
+   884
+  ],
+  "raw": [
+   1013,
+   209,
+   1788,
+   613
+  ],
+  "caption": "Consequences of obstructive sleep apnoea"
+ },
+ "55.3": {
+  "page": 330,
+  "bbox": [
+   329,
+   340,
+   2438,
+   1114
+  ],
+  "raw": [
+   228,
+   236,
+   1690,
+   772
+  ],
+  "caption": "Differences between non-REM and REM sleep"
+ },
+ "55.4": {
+  "page": 331,
+  "bbox": [
+   361,
+   2256,
+   2510,
+   3115
+  ],
+  "raw": [
+   250,
+   1564,
+   1740,
+   2159
+  ],
+  "caption": "Summary of management of OSA"
+ },
+ "box-p333": {
+  "page": 336,
+  "bbox": [
+   329,
+   2998,
+   1428,
+   3376
+  ],
+  "raw": [
+   228,
+   2078,
+   990,
+   2340
+  ],
+  "caption": "Box (no number or title in the book; the text before it says \"see box given below\")"
+ },
+ "box-p334": {
+  "page": 337,
+  "bbox": [
+   317,
+   340,
+   1327,
+   915
+  ],
+  "raw": [
+   220,
+   236,
+   920,
+   634
+  ],
+  "caption": "Box (no number or title in the book; it follows \"Development of other structures is as follows:\" under Embryological development)"
+ },
+ "60.1": {
+  "page": 351,
+  "bbox": [
+   202,
+   1145,
+   1229,
+   1728
+  ],
+  "raw": [
+   140,
+   794,
+   852,
+   1198
+  ],
+  "caption": "Causes of combined paralysis (high vagal lesions)"
+ },
+ "60.2": {
+  "page": 351,
+  "bbox": [
+   185,
+   1744,
+   2240,
+   2387
+  ],
+  "raw": [
+   128,
+   1209,
+   1553,
+   1655
+  ],
+  "caption": "Position of the vocal cord in health and disease"
+ },
+ "60.3": {
+  "page": 351,
+  "bbox": [
+   162,
+   2373,
+   2253,
+   3231
+  ],
+  "raw": [
+   112,
+   1645,
+   1562,
+   2240
+  ],
+  "caption": "Causes of recurrent laryngeal nerve paralysis (low vagal trunk or recurrent laryngeal nerve)"
+ },
+ "61.1": {
+  "page": 355,
+  "bbox": [
+   307,
+   2331,
+   1457,
+   3253
+  ],
+  "raw": [
+   213,
+   1616,
+   1010,
+   2255
+  ],
+  "caption": "Benign tumours of larynx"
+ },
+ "62.1": {
+  "page": 362,
+  "bbox": [
+   332,
+   346,
+   1414,
+   1298
+  ],
+  "raw": [
+   230,
+   240,
+   980,
+   900
+  ],
+  "caption": "Classification of sites and various subsites under each site in larynx"
+ },
+ "62.2": {
+  "page": 362,
+  "bbox": [
+   289,
+   1428,
+   2539,
+   3390
+  ],
+  "raw": [
+   200,
+   990,
+   1760,
+   2350
+  ],
+  "caption": "TNM classification of cancer larynx (continued on the next page, p. 360)",
+  "cont": {
+   "page": 363,
+   "raw": [
+    215,
+    250,
+    1745,
+    2005
+   ],
+   "bbox": [
+    310,
+    361,
+    2517,
+    2892
+   ]
+  }
+ },
+ "62.3": {
+  "page": 368,
+  "bbox": [
+   325,
+   339,
+   1327,
+   930
+  ],
+  "raw": [
+   225,
+   235,
+   920,
+   645
+  ],
+  "caption": "Methods of communication in laryngectomized patients"
+ },
+ "63.1": {
+  "page": 370,
+  "bbox": [
+   317,
+   339,
+   2452,
+   1457
+  ],
+  "raw": [
+   220,
+   235,
+   1700,
+   1010
+  ],
+  "caption": "Causes of hoarseness"
+ },
+ "63.2": {
+  "page": 371,
+  "bbox": [
+   1486,
+   361,
+   2568,
+   1089
+  ],
+  "raw": [
+   1030,
+   250,
+   1780,
+   755
+  ],
+  "caption": "Causes of hyponasality and hypernasality"
+ },
+ "64.1": {
+  "page": 373,
+  "bbox": [
+   325,
+   180,
+   2582,
+   1991
+  ],
+  "raw": [
+   225,
+   125,
+   1790,
+   1380
+  ],
+  "caption": "Indications for tracheostomy"
+ },
+ "64.2": {
+  "page": 374,
+  "bbox": [
+   1435,
+   216,
+   2611,
+   1161
+  ],
+  "raw": [
+   995,
+   150,
+   1810,
+   805
+  ],
+  "caption": "Common indications of tracheostomy in infants and children"
+ },
+ "65.1": {
+  "page": 379,
+  "bbox": [
+   224,
+   202,
+   1385,
+   1212
+  ],
+  "raw": [
+   155,
+   140,
+   960,
+   840
+  ],
+  "caption": "Symptoms and signs of foreign bodies at different levels"
+ },
+ "66.1": {
+  "page": 387,
+  "bbox": [
+   296,
+   332,
+   1356,
+   1233
+  ],
+  "raw": [
+   205,
+   230,
+   940,
+   855
+  ],
+  "caption": "Symptoms and signs of hypothyroidism"
+ },
+ "66.2": {
+  "page": 387,
+  "bbox": [
+   1407,
+   375,
+   2467,
+   1212
+  ],
+  "raw": [
+   975,
+   260,
+   1710,
+   840
+  ],
+  "caption": "Symptoms and signs of hyperthyroidism"
+ },
+ "66.3": {
+  "page": 387,
+  "bbox": [
+   1407,
+   1320,
+   2467,
+   1861
+  ],
+  "raw": [
+   975,
+   915,
+   1710,
+   1290
+  ],
+  "caption": "Causes of hyperthyroidism and thyrotoxicosis"
+ },
+ "66.4": {
+  "page": 388,
+  "bbox": [
+   231,
+   274,
+   1334,
+   1565
+  ],
+  "raw": [
+   160,
+   190,
+   925,
+   1085
+  ],
+  "caption": "Malignant neoplasms of thyroid"
+ },
+ "66.5": {
+  "page": 389,
+  "bbox": [
+   1414,
+   2431,
+   2496,
+   3318
+  ],
+  "raw": [
+   980,
+   1685,
+   1730,
+   2300
+  ],
+  "caption": "Multiple endocranial neoplasia syndrome"
+ },
+ "66.6": {
+  "page": 392,
+  "bbox": [
+   202,
+   274,
+   1378,
+   1046
+  ],
+  "raw": [
+   140,
+   190,
+   955,
+   725
+  ],
+  "caption": "Solitary nodules with high risk for malignancy"
+ },
+ "66.7": {
+  "page": 394,
+  "bbox": [
+   281,
+   159,
+   2568,
+   2351
+  ],
+  "raw": [
+   195,
+   110,
+   1780,
+   1630
+  ],
+  "caption": "Types of thyroid surgery"
+ },
+ "70.1": {
+  "page": 408,
+  "bbox": [
+   361,
+   2315,
+   2568,
+   3361
+  ],
+  "raw": [
+   250,
+   1605,
+   1780,
+   2330
+  ],
+  "caption": "Comparative advantages and disadvantages of rigid and flexible oesophagoscopy"
+ },
+ "71.1": {
+  "page": 411,
+  "bbox": [
+   310,
+   2546,
+   1342,
+   3325
+  ],
+  "raw": [
+   215,
+   1765,
+   930,
+   2305
+  ],
+  "caption": "Various types of lasers and their wavelength"
+ },
+ "71.2": {
+  "page": 413,
+  "bbox": [
+   231,
+   1219,
+   1334,
+   2279
+  ],
+  "raw": [
+   160,
+   845,
+   925,
+   1580
+  ],
+  "caption": "Different types of lasers with their wavelength, zone and spectrum"
+ },
+ "71.3": {
+  "page": 418,
+  "bbox": [
+   1435,
+   339,
+   2553,
+   1176
+  ],
+  "raw": [
+   995,
+   235,
+   1770,
+   815
+  ],
+  "caption": "Differences between coblation and electrosurgery"
+ },
+ "73.1": {
+  "page": 429,
+  "bbox": [
+   252,
+   231,
+   2654,
+   1940
+  ],
+  "raw": [
+   175,
+   160,
+   1840,
+   1345
+  ],
+  "caption": "Treatment of some common neoplasms of the head and neck"
+ },
+ "73.2": {
+  "page": 430,
+  "bbox": [
+   260,
+   397,
+   1320,
+   1803
+  ],
+  "raw": [
+   180,
+   275,
+   915,
+   1250
+  ],
+  "caption": "Complications of radiotherapy"
+ },
+ "74.1": {
+  "page": 432,
+  "bbox": [
+   188,
+   202,
+   2611,
+   3505
+  ],
+  "raw": [
+   130,
+   140,
+   1810,
+   2430
+  ],
+  "caption": "Commonly used anticancer drugs and their side effects (continued on the next page, p. 435)",
+  "cont": {
+   "page": 433,
+   "raw": [
+    195,
+    245,
+    1725,
+    825
+   ],
+   "bbox": [
+    281,
+    353,
+    2488,
+    1190
+   ]
+  }
+ },
+ "76.1": {
+  "page": 455,
+  "bbox": [
+   1486,
+   378,
+   2542,
+   1454
+  ],
+  "raw": [
+   1030,
+   262,
+   1762,
+   1008
+  ],
+  "caption": "Division of neck nodes according to levels"
+ },
+ "90.1": {
+  "page": 492,
+  "bbox": [
+   1500,
+   368,
+   2539,
+   1306
+  ],
+  "raw": [
+   1040,
+   255,
+   1760,
+   905
+  ],
+  "caption": "Major and minor complications of endoscopic sinus surgery"
+ },
+ "92.1": {
+  "page": 496,
+  "bbox": [
+   375,
+   1645,
+   2582,
+   3029
+  ],
+  "raw": [
+   260,
+   1140,
+   1790,
+   2100
+  ],
+  "caption": "Comparative advantages and disadvantages of flexible and rigid bronchoscopy"
+ },
+ "94.1": {
+  "page": 501,
+  "bbox": [
+   1479,
+   1096,
+   2575,
+   1890
+  ],
+  "raw": [
+   1025,
+   760,
+   1785,
+   1310
+  ],
+  "caption": "Techniques of tonsillectomy/tonsillotomy"
+ },
+ "96.1": {
+  "page": 517,
+  "bbox": [
+   358,
+   378,
+   1435,
+   1327
+  ],
+  "raw": [
+   248,
+   262,
+   995,
+   920
+  ],
+  "caption": "Appearance of different tissues on T1 and T2 weighted images"
+ },
+ "96.2": {
+  "page": 517,
+  "bbox": [
+   343,
+   1440,
+   2553,
+   2647
+  ],
+  "raw": [
+   238,
+   998,
+   1770,
+   1835
+  ],
+  "caption": "Differences between CT and MRI"
+ },
+ "box-p529": {
+  "page": 523,
+  "bbox": [
+   325,
+   2445,
+   1385,
+   3289
+  ],
+  "raw": [
+   225,
+   1695,
+   960,
+   2280
+  ],
+  "caption": "Important dates for campaign against cancer"
+ },
+ "XI-1": {
+  "page": 530,
+  "bbox": [
+   378,
+   1298,
+   2517,
+   2193
+  ],
+  "raw": [
+   262,
+   900,
+   1745,
+   1520
+  ],
+  "caption": "Table 1 (National Programme for Prevention and Control of Deafness, Section XI) — Categories of hearing disability"
+ },
+ "XI-2": {
+  "page": 530,
+  "bbox": [
+   690,
+   2308,
+   2200,
+   3325
+  ],
+  "raw": [
+   478,
+   1600,
+   1525,
+   2305
+  ],
+  "caption": "Table 2 (National Programme for Prevention and Control of Deafness, Section XI) — Benefits offered to hearing disabled"
+ },
+ "A1": {
+  "page": 555,
+  "bbox": [
+   314,
+   378,
+   2561,
+   1284
+  ],
+  "raw": [
+   218,
+   262,
+   1775,
+   890
+  ],
+  "caption": "Table A1 (Appendix II) — Size of tracheostomy tube and bronchoscope according to age"
+ },
+ "XI-3": {
+  "page": 527,
+  "bbox": [
+   353,
+   2553,
+   2496,
+   3426
+  ],
+  "raw": [
+   245,
+   1770,
+   1730,
+   2375
+  ],
+  "caption": "Table 1 (Air Pollution, Section XI) — Categories of air quality"
+ },
+ "XI-4": {
+  "page": 532,
+  "bbox": [
+   368,
+   382,
+   1414,
+   1241
+  ],
+  "raw": [
+   255,
+   265,
+   980,
+   860
+  ],
+  "caption": "Table 1 (Noise Pollution, Section XI) — Ambient air quality standards in respect of noise"
+ },
+ "58.1": {
+  "page": 342,
+  "bbox": [
+   296,
+   2250,
+   2445,
+   3340
+  ],
+  "raw": [
+   205,
+   1560,
+   1695,
+   2315
+  ],
+  "caption": "Differences between acute epiglottitis and acute laryngo-tracheo-bronchitis in children"
+ },
+ "88.1": {
+  "page": 486,
+  "bbox": [
+   310,
+   317,
+   2669,
+   1385
+  ],
+  "raw": [
+   215,
+   220,
+   1850,
+   960
+  ],
+  "caption": "Differences between SMR and septoplasty"
+ }
+}

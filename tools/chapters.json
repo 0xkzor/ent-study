@@ -1,0 +1,703 @@
+{
+"sections": [
+[
+"I",
+"Diseases of Ear",
+15
+],
+[
+"II",
+"Diseases of Nose and Paranasal Sinuses",
+161
+],
+[
+"III",
+"Diseases of Oral Cavity and Salivary Glands",
+257
+],
+[
+"IV",
+"Diseases of Pharynx",
+283
+],
+[
+"V",
+"Diseases of Larynx and Trachea",
+332
+],
+[
+"VI",
+"Thyroid Gland and Its Disorders",
+382
+],
+[
+"VII",
+"Diseases of Oesophagus",
+396
+],
+[
+"VIII",
+"Recent Advances",
+410
+],
+[
+"IX",
+"Clinical Methods in ENT and Neck Masses",
+439
+],
+[
+"X",
+"Operative Surgery",
+464
+],
+[
+"XI",
+"AETCOM and Other Related Topics to Qualify as Indian Medical Graduate",
+518
+]
+],
+"chapters": [
+[
+1,
+"Anatomy of Ear",
+16,
+"I"
+],
+[
+2,
+"Peripheral Receptors and Physiology of Auditory and Vestibular Systems",
+27,
+"I"
+],
+[
+3,
+"Audiology and Acoustics",
+34,
+"I"
+],
+[
+4,
+"Assessment of Hearing",
+36,
+"I"
+],
+[
+5,
+"Hearing Loss",
+44,
+"I"
+],
+[
+6,
+"Assessment of Vestibular Functions",
+57,
+"I"
+],
+[
+7,
+"Disorders of Vestibular System",
+62,
+"I"
+],
+[
+8,
+"Diseases of External Ear",
+66,
+"I"
+],
+[
+9,
+"Eustachian Tube and Its Disorders",
+77,
+"I"
+],
+[
+10,
+"Disorders of Middle Ear",
+81,
+"I"
+],
+[
+11,
+"Cholesteatoma and Chronic Otitis Media",
+87,
+"I"
+],
+[
+12,
+"Complications of Suppurative Otitis Media",
+98,
+"I"
+],
+[
+13,
+"Otosclerosis",
+111,
+"I"
+],
+[
+14,
+"Facial Nerve and Its Disorders",
+115,
+"I"
+],
+[
+15,
+"Ménière's Disease",
+127,
+"I"
+],
+[
+16,
+"Tumours of External Ear",
+133,
+"I"
+],
+[
+17,
+"Tumours of Middle Ear and Mastoid",
+136,
+"I"
+],
+[
+18,
+"Acoustic Neuroma",
+140,
+"I"
+],
+[
+19,
+"The Deaf Child",
+143,
+"I"
+],
+[
+20,
+"Rehabilitation of Hearing Impaired",
+149,
+"I"
+],
+[
+21,
+"Otalgia (Earache)",
+157,
+"I"
+],
+[
+22,
+"Tinnitus",
+159,
+"I"
+],
+[
+23,
+"Anatomy of Nose",
+162,
+"II"
+],
+[
+24,
+"Physiology of Nose",
+169,
+"II"
+],
+[
+25,
+"Diseases of External Nose and Nasal Vestibule",
+172,
+"II"
+],
+[
+26,
+"Nasal Septum and Its Diseases",
+177,
+"II"
+],
+[
+27,
+"Acute and Chronic Rhinitis",
+183,
+"II"
+],
+[
+28,
+"Granulomatous Diseases of Nose",
+188,
+"II"
+],
+[
+29,
+"Miscellaneous Disorders of Nasal Cavity",
+196,
+"II"
+],
+[
+30,
+"Allergic Rhinitis",
+201,
+"II"
+],
+[
+31,
+"Vasomotor and Other Forms of Nonallergic Rhinitis",
+205,
+"II"
+],
+[
+32,
+"Nasal Polypi",
+207,
+"II"
+],
+[
+33,
+"Epistaxis",
+212,
+"II"
+],
+[
+34,
+"Trauma to the Face",
+218,
+"II"
+],
+[
+35,
+"Anatomy and Physiology of Paranasal Sinuses",
+225,
+"II"
+],
+[
+36,
+"Acute Rhinosinusitis",
+229,
+"II"
+],
+[
+37,
+"Chronic Rhinosinusitis",
+233,
+"II"
+],
+[
+38,
+"Complications of Sinusitis",
+238,
+"II"
+],
+[
+39,
+"Benign and Malignant Neoplasms of Nasal Cavity",
+243,
+"II"
+],
+[
+40,
+"Neoplasms of Paranasal Sinuses",
+247,
+"II"
+],
+[
+41,
+"Proptosis",
+253,
+"II"
+],
+[
+42,
+"Anatomy of Oral Cavity",
+258,
+"III"
+],
+[
+43,
+"Common Disorders of Oral Cavity",
+259,
+"III"
+],
+[
+44,
+"Benign and Malignant Lesions of Oral Cavity",
+266,
+"III"
+],
+[
+45,
+"Non-neoplastic Disorders of Salivary Glands",
+276,
+"III"
+],
+[
+46,
+"Neoplasms of Salivary Glands",
+280,
+"III"
+],
+[
+47,
+"Anatomy and Physiology of Pharynx",
+284,
+"IV"
+],
+[
+48,
+"Adenoids and Other Inflammations of Nasopharynx",
+289,
+"IV"
+],
+[
+49,
+"Tumours of Nasopharynx",
+292,
+"IV"
+],
+[
+50,
+"Acute and Chronic Pharyngitis",
+303,
+"IV"
+],
+[
+51,
+"Acute and Chronic Tonsillitis",
+306,
+"IV"
+],
+[
+52,
+"Head and Neck Space Infections",
+312,
+"IV"
+],
+[
+53,
+"Tumours of Oropharynx",
+320,
+"IV"
+],
+[
+54,
+"Tumours of Hypopharynx and Pharyngeal Pouch",
+325,
+"IV"
+],
+[
+55,
+"Snoring and Sleep Apnoea",
+328,
+"IV"
+],
+[
+56,
+"Anatomy and Physiology of Larynx",
+333,
+"V"
+],
+[
+57,
+"Laryngotracheal Trauma",
+339,
+"V"
+],
+[
+58,
+"Acute and Chronic Inflammations of Larynx",
+341,
+"V"
+],
+[
+59,
+"Congenital Lesions of Larynx and Stridor",
+347,
+"V"
+],
+[
+60,
+"Laryngeal Paralysis",
+350,
+"V"
+],
+[
+61,
+"Benign Tumours and Lesions of Larynx",
+355,
+"V"
+],
+[
+62,
+"Cancer Larynx",
+361,
+"V"
+],
+[
+63,
+"Voice and Speech Disorders",
+369,
+"V"
+],
+[
+64,
+"Tracheostomy and Other Procedures for Airway Management",
+372,
+"V"
+],
+[
+65,
+"Foreign Bodies of Air Passages",
+378,
+"V"
+],
+[
+66,
+"Thyroid Gland and Its Disorders",
+383,
+"VI"
+],
+[
+67,
+"Anatomy and Physiology of Oesophagus",
+397,
+"VII"
+],
+[
+68,
+"Disorders of Oesophagus",
+399,
+"VII"
+],
+[
+69,
+"Dysphagia",
+404,
+"VII"
+],
+[
+70,
+"Foreign Bodies of Food Passage",
+406,
+"VII"
+],
+[
+71,
+"Laser Surgery, Radiofrequency Surgery, Hyperbaric Oxygen Therapy, Coblation and Narrow Band Imaging",
+411,
+"VIII"
+],
+[
+72,
+"Cryosurgery",
+420,
+"VIII"
+],
+[
+73,
+"Radiotherapy in Head and Neck Cancers",
+422,
+"VIII"
+],
+[
+74,
+"Chemotherapy for Head and Neck Cancer",
+431,
+"VIII"
+],
+[
+75,
+"HIV Infection/AIDS and ENT Manifestations",
+434,
+"VIII"
+],
+[
+76,
+"Clinical Methods in ENT",
+440,
+"IX"
+],
+[
+77,
+"Neck Masses",
+458,
+"IX"
+],
+[
+"X0",
+"Consent for Operation",
+465,
+"X"
+],
+[
+78,
+"Myringotomy (Syn. Tympanostomy)",
+467,
+"X"
+],
+[
+79,
+"Ear Surgery and Approaches",
+469,
+"X"
+],
+[
+80,
+"Cortical Mastoidectomy",
+471,
+"X"
+],
+[
+81,
+"Radical Mastoidectomy",
+473,
+"X"
+],
+[
+82,
+"Modified Radical Mastoidectomy",
+475,
+"X"
+],
+[
+83,
+"Myringoplasty",
+476,
+"X"
+],
+[
+84,
+"Proof Puncture (Syn. Antral Lavage)",
+478,
+"X"
+],
+[
+85,
+"Intranasal Inferior Meatal Antrostomy",
+480,
+"X"
+],
+[
+86,
+"Caldwell–Luc (Anterior Antrostomy) Operation",
+481,
+"X"
+],
+[
+87,
+"Submucous Resection of Nasal Septum (SMR Operation)",
+483,
+"X"
+],
+[
+88,
+"Septoplasty",
+485,
+"X"
+],
+[
+89,
+"Diagnostic Nasal Endoscopy",
+488,
+"X"
+],
+[
+90,
+"Endoscopic Sinus Surgery",
+490,
+"X"
+],
+[
+91,
+"Direct Laryngoscopy",
+493,
+"X"
+],
+[
+92,
+"Bronchoscopy",
+495,
+"X"
+],
+[
+93,
+"Oesophagoscopy",
+497,
+"X"
+],
+[
+94,
+"Tonsillectomy",
+499,
+"X"
+],
+[
+95,
+"Adenoidectomy",
+503,
+"X"
+],
+[
+96,
+"Some Imaging Techniques in ENT",
+505,
+"X"
+],
+[
+"XI1",
+"AETCOM",
+519,
+"XI"
+],
+[
+"XI2",
+"Control of Cancer",
+521,
+"XI"
+],
+[
+"XI3",
+"Air Pollution",
+526,
+"XI"
+],
+[
+"XI4",
+"National Programme for Prevention and Control of Deafness",
+529,
+"XI"
+],
+[
+"XI5",
+"Noise Pollution",
+531,
+"XI"
+],
+[
+"XI6",
+"Ageing and Hearing Loss (Presbycusis)",
+533,
+"XI"
+],
+[
+"XI7",
+"Therapeutics in ENT",
+535,
+"XI"
+],
+[
+"appI",
+"Some Memorable Nuggets for Rapid Review",
+539,
+"A"
+],
+[
+"appII",
+"Instruments",
+545,
+"A"
+],
+[
+"index",
+"Index",
+561,
+"X"
+]
+]
+}
