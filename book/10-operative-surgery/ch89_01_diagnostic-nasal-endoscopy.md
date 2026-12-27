@@ -78,8 +78,6 @@ Torus tubarius Nasal septum
 
 *(no picture cut out for this figure: see the page picture [pages/p493.jpg](../../pages/p493.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p493.jpg](../../pages/p493.jpg))*
-
 ## THIRD PASS (EXAMINATION OF THE MIDDLE MEATUS IN DETAIL)
 
 Endoscope is passed from the front into the middle meatus. Sometimes middle turbinate needs to be displaced medially or 2.7 mm 30° endoscope has to be used. Examine uncinate process, bulla ethmoidalis, hiatus semilunaris, sinus of the turbinate (cavity on lateral side of middle turbinate) and the frontal recess.

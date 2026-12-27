@@ -218,8 +218,6 @@ Axon
 
 *(no picture cut out for this figure: see the page picture [pages/p111.jpg](../../pages/p111.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p111.jpg](../../pages/p111.jpg))*
-
 [p. 112]
 
 In a denervated muscle, spontaneous involuntary action potentials calledfibrillation potentials are seen. They appear 14-21 days after denervation. With regeneration of the nerve after injury, polyphasic reinnervation potentials replace fibrillation potentials. They appear 6-12 weeks prior to clinical evidence of facial function and thus provide the

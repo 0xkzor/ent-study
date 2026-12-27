@@ -313,8 +313,6 @@ Structures normally seen on posterior rhinoscopy are shown in Fig. 76.9. Look fo
 
 *(no picture cut out for this figure: see the page picture [pages/p448.jpg](../../pages/p448.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p448.jpg](../../pages/p448.jpg))*
-
 [p. 449]
 
 ![FIGURE 76.9](../../images/09-clinical-methods-and-neck-masses/ch76_p449_fig76-9.jpg)

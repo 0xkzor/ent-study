@@ -2295,5 +2295,40 @@
   "file": "topic-XI2_01",
   "old": "may cause SIDS, if she continues",
   "new": "may cause SIDs, if she continues"
+ },
+ {
+  "file": "ch62_01",
+  "old": "S. Supravital Staining and Biopsy",
+  "new": "8. Supravital Staining and Biopsy"
+ },
+ {
+  "file": "appendix-II_01",
+  "old": "S. Tracheostomy with speaking valve.",
+  "new": "8. Tracheostomy with speaking valve."
+ },
+ {
+  "file": "appendix-II_01",
+  "old": "Jackson's tracheostomy tube. Jt has three parts",
+  "new": "Jackson's tracheostomy tube. It has three parts"
+ },
+ {
+  "file": "appendix-II_01",
+  "old": "II is used when there is danger",
+  "new": "It is used when there is danger"
+ },
+ {
+  "file": "appendix-II_01",
+  "old": "by a lock The obturator",
+  "new": "by a lock. The obturator"
+ },
+ {
+  "file": "ch56_02",
+  "old": "sßection",
+  "new": "section"
+ },
+ {
+  "file": "appendix-II_01",
+  "old": "ineß fective",
+  "new": "ineffective"
  }
 ]

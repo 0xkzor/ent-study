@@ -103,8 +103,6 @@ Infiltrate the septum with I % lignocaine with adrenaline,
 
 *(no picture cut out for this figure: see the page picture [pages/p490.jpg](../../pages/p490.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p490.jpg](../../pages/p490.jpg))*
-
 Secretions can be drawn backwards into the throat by snorting rather than blowing the nose.
 
 4. Saline spray or steam inhalation are encouraged after pack removal.

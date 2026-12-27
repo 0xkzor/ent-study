@@ -28,8 +28,6 @@ Upper and lower Helix crura of antihelix Triangular fossa Scapha Cymba conchae C
 
 *(no picture cut out for this figure: see the page picture [pages/p056.jpg](../../pages/p056.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p056.jpg](../../pages/p056.jpg))*
-
 ## A. DISORDERS OF PINNA
 
 ### Congenital Abnormalities
@@ -73,8 +71,6 @@ Hearing loss is frequent. Peanut ear is a form of microtia.
 Satyr ear: The term Satyr ear is derived from a Greek mythological human character who had horse-like ears and a tail. Here the upper part of pinna where horizontal
 
 **Fig. 8.4 (A) Stahl's ear. (Source: Otolaryngology Case Reports. Surgical correction of Stahl ear using cartilage-cutting and -sparing techniques: A A Kazi, et. al. Fig. 1, Page 2, Vol. 16, Elsevier, September 2020.) (B) Satyr ear. (Courtesy: National Human Genome Research Institute.)**
-
-*(no picture cut out for this figure: see the page picture [pages/p057.jpg](../../pages/p057.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p057.jpg](../../pages/p057.jpg))*
 

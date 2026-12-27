@@ -136,11 +136,7 @@ Lymphoepithelial sialadenitis is an autoimmune disorder involving exocrine gland
 
 *(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
-
 **Fig. 45.3 A radio-opaque stone seen in the right submandibular duct (arrow) in occlusal view.**
-
-*(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p273.jpg](../../pages/p273.jpg))*
 

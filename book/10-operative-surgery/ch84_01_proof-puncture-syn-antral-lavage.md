@@ -78,6 +78,4 @@ Interior meatus
 
 *(no picture cut out for this figure: see the page picture [pages/p483.jpg](../../pages/p483.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p483.jpg](../../pages/p483.jpg))*
-
 Labels in the figure: Middle turbinate; Opening of; max. sinus in; middle meatus; Cannula; Antral puncture..

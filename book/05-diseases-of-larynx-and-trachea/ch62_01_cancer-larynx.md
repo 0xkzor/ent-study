@@ -163,8 +163,6 @@ Arytenoids Growth
 
 *(no picture cut out for this figure: see the page picture [pages/p361.jpg](../../pages/p361.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p361.jpg](../../pages/p361.jpg))*
-
 glottic cancer is detected early. Increase in size of growths accompanying oedema or cord fixation may cause and laryngeal obstruction.
 
 Subglottic Cancer (1%–2%)
@@ -249,4 +247,4 @@ Hidden areas of the larynx include infrahyoid epiglottis, anterior commissure, s
 
 7. Microlaryngoscopy For small lesions of vocal cords, laryngoscopy is done under microscope to better visualize the lesion and take molv accurate biopsy specimens damaging the cord.
 
-S. Supravital Staining and Biopsy It has been a useful test in selection of the site of biopsy in leukoplakic lesion. Toluidine blue is applied to the laryngeal lesion and then washed with saline and examined under the operating microscope. Carcinoma in situ and superficial carcinomas take up the dye while leukoplakia does not. Thus, it helped to select the area for biopsy in a leukoplakic patch.
+8. Supravital Staining and Biopsy It has been a useful test in selection of the site of biopsy in leukoplakic lesion. Toluidine blue is applied to the laryngeal lesion and then washed with saline and examined under the operating microscope. Carcinoma in situ and superficial carcinomas take up the dye while leukoplakia does not. Thus, it helped to select the area for biopsy in a leukoplakic patch.

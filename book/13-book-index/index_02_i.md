@@ -1,1321 +1,1334 @@
 <!-- Diseases of Ear, Nose and Throat & Head and Neck Surgery (PL Dhingra, Shruti Dhingra), 8th ed. Index of the book. Part 2 of 2. Text read from phone-scan pages by program and checked against the page pictures (see CLAUDE_INSTRUCTIONS.md). -->
 
-[p. 571]
-
-## I
-
-    - capillary, 217-238
-    - of lary1X, of orbit. 246
-- If of salivary glands, 275-278
-    - I of the facial nerve, 129
-    - Haemangtopericytojna. 239
-    - Haemogrom. 101
-    - I lair cells. 16
-    - jnner cornparcd to outer, 17t
-    - nerve supply of. 16-17
-    - types of, 20, 20f
-    - Hallpike manoeuvre, ft, •18—49. '18f
-    - J land, foot and 111011th disease. 254t
-    - I landicap, •14-45
-    - degree of hearing, •14. •16t
-    - Hard palate, 253/
-    - e arctnotna ot' 268
-    - exarnm.ltlon of, •152
-    - J lashitnoto thyroiditis.
-    - I IBOT Sec I lypcrbartc oxygen therapy
-    - Head and neck cancer
-    - brenhytherapy, concurrent chernotherapy. 429
-    - unusual neoplasrns, '130—-131, '13 It
-    - chloromas. •J 30
-    - chordomas. •130
-    - CP angle schwannomas (acoustic turnours).
-    - esthestoneuroblastomas, '1 30
-    - glontus tuntours. '13 1
-    - haennngtoblastornas, I
-    - haernangtopertcytomas, 411
-    - juvenile nasopharyngeal angjoti bromas. '13 1
-    - nasal NKVCaell lyrnphoma. 'I-Al
-  - Head and Neck spaces. 309—316
-    - carotid sheath, 316
-    - danger, 312/
-    - rnastjcator. 316
-    - parapharyngeal. 312t
-    - parotid. 309
-    - peritonsillar, 31 1-312
-    - prevertebral. .31
-    - retropharyngeal, 312-313
-    - submandibular.
-    - visceral, 116
-  - I lead and neck space infections, 315t
-  - I lead trauma. 53
-  - IleaJecl chronic otitis jnedl,i, 81-82
-  - Hearing
-  - mechanism of. 17-18
-  - physiology of I
-  - Hearing aid. 100. 140, 14 1 - us. 189..109.080
-  - BAHA, 142-1-13, 143t', conventional. -l '12
-  - disadvantages of conventional, fitting of, 112
-  - implantable, i- I l-lt
-    - i 41 112
-  - tvpes of. 141
-- 'Icaritg assessment,
-  - audn»metnc lestS joro 27- NO
-    - tests rot, 23- 27
-  - finger test. 25
+*(added: this index was typed again by hand from the page pictures. The printed index itself is wrong for the two appendices: it gives pp. 522-527 for the "Memorable Nuggets", which are really printed on pp. 545-550, and pp. 528-543 for the instruments, which are really on pp. 551-566. For those entries add 23 to the page. The numbers are kept as printed.)*
 
 [p. 572]
 
-    - INDEX
-- Hcarmg assessment (Conttnuc,l)
-  - speech (voice) test. 23
-  - tuning fork tests, 26-27, 261', 27t, 76
-  - watch lcst, 25
-  - speoal tests for. 30-33
-- Ilcanng disabled
-  - benefit', offered to, 536t
-- Heanng impaired. rehabilitation ofl Sce also
-  - Ccuhlear implants; Heartng aids
-  - assistive deuces for, IE- 148
-  - implants for. 145-147
+- Hearing assessment (*Continued*)
+  - speech (voice) test, 25
+  - tuning fork tests, 26–27, 26f, 27t, 76
+  - watch test, 25
+  - special tests for, 30–33
+- Hearing disabled
+  - benefits offered to, 536t
+- Hearing impaired, rehabilitation of. *See also* Cochlear implants; Hearing aids
+  - assistive devices for, 147–148
+  - implants for, 145–147
     - ABI, 147
-    - instrumental devices for, 141-148
-  - training for. 148
-- I leanng Impairment
-  - categortes of. 536
+  - instrumental devices for, 141–148
+  - training for, 148
+- Hearing impairment
+  - categories of, 536
   - disability and benefits, 536
-    - facilities, to be given, 536
-- I learing level (i IL), 24
-- Hearing loss, 23, 3•1-'16
-  - autoimmune inner ear disease and, 41-42
-  - classification of, 34.'14, 44f
-  - conductive. 25, 527
-    - aetiology of. 34
-    - in different lesions of conductive-apparatus, 34
-    - management of. 34-37
-    - Down syndrome and, 136-137t
-    - fluctuating, 523
-    - handicap degree in, 45
-    - labyrinth inflammations causing, 38-39
-    - Méniére•s disease and, 1 19
+  - facilities, to be given, 536
+- Hearing level (HL), 24
+- Hearing loss, 25, 34–46
+  - autoimmune inner ear disease and, 41–42
+  - classification of, 34, 44, 44f
+  - conductive, 25, 527
+    - aetiology of, 34
+    - in different lesions of conductive apparatus, 34
+    - management of, 34–37
+  - Down syndrome and, 136–137t
+  - fluctuating, 523
+  - handicap degree in, 45
+  - labyrinth inflammations causing, 38–39
+  - Ménière's disease and, 119
   - mixed, 25
-    - nojse trauma and. 40-41
-    - noise-induced, 40-41
+  - noise trauma and, 40–41
+  - noise-induced, 40–41
     - permissible exposure in, 40t
-    - permissible limits in, 40, 41 t
-  - non-organic, 43-44
+    - permissible limits in, 40, 41t
+  - non-organic, 43–44
   - in otitis media, 86
   - ototoxic drugs and, 38, 39t
-  - presbycusis and. 43
-  - sensonneural. 25
-    - aetiology of. 38
-    - charactertsucs of. 37
-    - diagnosts of, 38
-    - familial progresstve, 39
+  - presbycusis and, 43
+  - sensorineural, 25
+    - aetiology of, 38
+    - characteristics of, 37
+    - diagnosis of, 38
+    - familial progressive, 39
     - management of, 38
-  - social and legal aepects of, 4-1—45
-  - specific forms of. 38-43
-- SSNHI. ,118
-- How to prevent getting cancer, 528
-  - sudden, 42-43
+  - social and legal aspects of, 44–45
+  - specific forms of, 38–43
+  - SSNHL, 418
+  - How to prevent getting cancer, 528
+  - sudden, 42–43
     - aetiology of, 42
     - management of, 42
-    - prognosis of, 43, 43!
+    - prognosis of, 43, 43t
     - treatment of, 43
-  - syndromes associated with, 136-137t
-  - tubercular otitis media and, 88-89
+  - syndromes associated with, 136–137t
+  - tubercular otitis media and, 88–89
   - unilateral, 45
-- Hetmlich manoeuvre, A77-378. 378t
-- Hcbcotrcma, 1 1 • 12
-- Hemifacial spasm, 1 118,
-- Henncbert; phenomenon. 521
-    - sign, 524
-- Hereditary hurnorthagtc telangiectasig, 2 IO
-- J lernÅat1J.YJ boin tissue, 165-166, 238
-  - i Lerpaogina.
-      - CA), I 21
-      - paralysib from. I 1 14
-- I lcrpetic gingivostomatitis,
-- I Ildtus hernia, •100—401
-  - t ligh jugular bulb. 130
-- Higher trequenctes. 12-13, 19f. 25.39, 121-122
-  - litzelberger Sign, 525
-- } II V. See Human immunodeficiency virus
-- I IL Sce I learlng level
-- Hoarseness, 366. 307t
-  - lortzontal scc. 7f, 36f. '191
-- Hormonal therapy. 295
-- Horner syndrornc. 524
-- Human tmmunodcficiency sirus (HIV)
-- AIDS patients and, 4-36-440
-  - antiretroviral drugs for, 439-440
-  - course of. '137
-  - diagnostic tests for, 438—439
-- ENT manifestations of, 437-439
+- Heimlich manoeuvre, 377–378, 378f
+- Helicotrema, 11–12
+- Hemifacial spasm, 117–118, 118f
+- Hennebert's phenomenon, 524
+- Hennebert's sign, 524
+- Hereditary haemorrhagic telangiectasia, 210
+- Herniation of brain tissue, 165–166, 238
+- Herpangina, 254
+- Herpes zoster oticus, 60, 112t
+  - facial paralysis from, 113f, 114
+- Herpetic gingivostomatitis, 254
+- Hiatus hernia, 400–401
+- High jugular bulb, 130
+- Higher frequencies, 12–13, 19f, 25, 39, 121–122
+- Hitzelberger sign, 525
+- HIV. *See* Human immunodeficiency virus
+- HL. *See* Hearing level
+- Hoarseness, 366, 367t
+- Horizontal scc, 7f, 36f, 49f
+- Hormonal therapy, 295
+- Horner syndrome, 524
+- Human immunodeficiency virus (HIV)
+  - AIDS patients and, 436–440
+  - antiretroviral drugs for, 439–440
+  - course of, 437
+  - diagnostic tests for, 438–439
+  - ENT manifestations of, 437–439
   - health care workers and infection of, 439
-    - management of, '139
-    - universal precautionc (or, 439
-- HIV-I virion, structure of, 436, 437f
-- India history and epidemiology with, 436
+    - management of, 439
+    - universal precautions for, 439
+  - HIV-I virion, structure of, 436, 437f
+  - India history and epidemiology with, 436
   - life cycle of, 437
   - transmission modes of, 436
-- I lump nose, 165
-  - lurthle cell
+- Hump nose, 165
+- Hurthle cell
   - adenoma, 389
   - carcinoma, 387
 - Hydraulic ratio, 522
 - Hydrochloroquine, 39
 - Hydroxyapatite prosthesis, 37f
-- Hyperbaric o.xygen therapy (HBOT), '118-419, 418f
+- Hyperbaric oxygen therapy (HBOT), 418–419, 418f
 - Hypernasality, 368, 368t
 - Hyperthyroidism, 385, 385t
 - Hypoglossal-facial anastomosis, 118
-- Hyponasallty, 368, 368t
+- Hyponasality, 368, 368t
 - Hypopharynx
-  - anatomy of, 284-285, 284f, 285f
+  - anatomy of, 284–285, 284f, 285f
   - functions of, 285
   - lymphatic drainage of, 285
-  - tumours of, 322-323
-    - postcncoid region carcinoma, 322-323
+  - tumours of, 322–323
+    - postcricoid region carcinoma, 322–323
     - posterior pharyngeal wall carcinoma, 323
-    - pyriform Sinus carcinoma, 322
+    - pyriform sinus carcinoma, 322
 - Hypopnoea, 325
-- Hypothyroidism, 1 19
-  - rhinitis due to. 199
-  - symptotns and stgns of, 385. 385t
-- Hyrtrs fissure, 524
-- 1
-- Idiopathic orbital inflammation, 247-248
-- Irnmunotherapy, 197
-- Impairment, 44-45
-- Impedance audiometry, 28-30. 29f, 76, 139
-- Incisura terminalis. 3, 4f
+- Hypothyroidism, 119
+  - rhinitis due to, 199
+  - symptoms and signs of, 385, 385t
+- Hyrtl's fissure, 524
+
+## I
+
+- Idiopathic orbital inflammation, 247–248
+- Immunotherapy, 197
+- Impairment, 44–45
+- Impedance audiometry, 28–30, 29f, 76, 139
+- Incisura terminalis, 3, 4f
 - Incus, 9
-- Infectious mononucleosis. 306
-- Infecttve group, 59—60
-- Inferior turbinate, 156-157
+- Infectious mononucleosis, 306
+- Infective group, 59–60
+- Inferior turbinate, 156–157
 - Inflammation of adenoid tissue (adenitis), 286
-- Inflammations of ear canal, 59-62
+- Inflammations of ear canal, 59–62
 - Inflammatory oedema of lids, 233
 - Inner ear, 13, 119
-  - formation and circulation of. 1 19
+  - formation and circulation of, 119
 - Instruments
-  - ear, 528-529
-  - for hearing impaired rehabilitation, 1 -148
-- In.struments (Continued)
-  - larynx and trachea. 536-54.1
-  - nose. 530-532
-  - throat. 533-536
-  - for tinnitus. 152
-- Interrmttcnt lowvessure pulse therapy, 124. 124f
-- Internal ear, 10-14. See also labyrinth
-  - autoimmune disease of, I -42
-  - bony labyrinth of, 11-12, 1 If
-  - fluids and circulation in. 13
-  - membranous labyrinth of, I If, 12-13
+  - ear, 528–529
+  - for hearing impaired rehabilitation, 141–148
+- Instruments (*Continued*)
+  - larynx and trachea, 536–543
+  - nose, 530–532
+  - throat, 533–536
+  - for tinnitus, 152
+- Intermittent low-pressure pulse therapy, 124, 124f
+- Internal ear, 10–14. *See also* Labyrinth
+  - autoimmune disease of, 41–42
+  - bony labyrinth of, 11–12, 11f
+  - fluids and circulation in, 13
+  - membranous labyrinth of, 11f, 12–13
 - Internal nasal valve, 155
 - Intranasal ethmoidectomy, 203
 - Intranasal inferior meatal antrostomy, 484, 484f
 - Intranasal meningoencephalocele, 238
-- Intratonstllar absce•s. 308
+- Intratonsillar abscess, 308
 - Intratympanic gentamicin therapy, 124
-- Intratympanic muscles. IO
-- Intrinsic muscles, 332-333, 333f
+- Intratympanic muscles, 10
+- Intrinsic muscles, 332–333, 333f
 - Intubation granuloma, 354
-- Jacobson's nerve, 5. 128. 524
-- Jarjaway fracture, 171, 17 If
+
+## J
+
+- Jacobson's nerve, 5, 128, 524
+- Jarjaway fracture, 171, 171f
 - Jaw thrust, 373
-- Jervell and Lange-Nielson syndrome, 136-137t
-- Jugular chain, antertor, 457
+- Jervell and Lange-Nielson syndrome, 136–137t
+- Jugular chain, anterior, 457
 - Jugular foramen syndrome, 524
-- Jugulotympanic paragangliomas. 128
-- Juvenile nasopharyngeal angiofibroma (JNA). 293
+- Jugulotympanic paragangliomas, 128
+- Juvenile nasopharyngeal angiofibroma (JNA), 293
   - staging of, 293
 - Juvenile nasopharyngeal angiofibroma, 289, 291f, 295t
-- Juxtavtsceral chain, 457
-- Kallmann syndrome, 521
-- Kaposi sarcoma, 270.438
+- Juxtavisceral chain, 457
+
+## K
+
+- Kallmann syndrome, 524
+- Kaposi sarcoma, 270, 438
 - Kartagener syndrome, 201, 524
-- Ke101d, 58, 125. 125f, 373, 423
-- Keratoacanthoma. 126
-- Keratosis obturans, 64, 33-1
-- Kiesselbacffs plexus, 205
-- Killian's, dehiscence. 281
-- Killian's polyp. Sce Antrochoanal polyp
-- Klebsiella ozaenae, 178-179
-- Klippel-Feil »mdrome, 136-137t
-- Korner's septum. 9, 524
+- Keloid, 58, 125, 125f, 373, 423
+- Keratoacanthoma, 126
+- Keratosis obturans, 64, 354
+- Kiesselbach's plexus, 205
+- Killian's dehiscence, 281
+- Killian's polyp. *See* Antrochoanal polyp
+- *Klebsiella ozaenae*, 178–179
+- Klippel-Feil syndrome, 136–137t
+- Korner's septum, 9, 524
 - Krause's nodes, 524
+
+## L
+
 - Labyrinth, 103
   - anatomy of, 103
-  - blood supply of, 13-14
-  - bony. 11-12, Ilf
-  - fluids in. 13
-  - inflammations, 38-39
-  - membranous. I If, 12-13
-    - development of. 14-15, 15t
+  - blood supply of, 13–14
+  - bony, 11–12, 11f
+  - fluids in, 13
+  - inflammations, 38–39
+  - membranous, 11f, 12–13
+    - development of, 14–15, 15t
   - otic, 103
-- Otic capsule. 103
-  - periotic. IO)
-- Labyrinthectomy. 124
-- Labynnthine fistula. •17
-- Labyrinthitis, 38, 53, 96-97
-  - circumscribed, 5A 96
+  - otic capsule, 103
+  - periotic, 103
+- Labyrinthectomy, 124
+- Labyrinthine fistula, 47
+- Labyrinthitis, 38, 53, 96–97
+  - circumscribed, 53, 96
   - purulent, 53
 
 [p. 573]
 
-  - Labvnnihitts
-    - screes. 53, suppora!ive.
-  - Lacer-nvm-s. SS
-  - nuncr. 39
-  - malor, .69
-  - I anngeal tortien body 376t, 377-378
-  - lannc.eaJ mask airway. 373.3731.542
-  - Laryngeal .u4f
-  - J Aryngectomv. tola], 363
+- Labyrinthitis (*Continued*)
+  - serous, 53, 96–97
+  - suppurative, 97
+- Lacerations, 58
+  - minor, 59
+  - major, 59
+- Laryngeal foreign body, 375, 376f, 377–378
+- Laryngeal mask airway, 373, 373f, 542
+- Laryngeal web, 344, 344f
+- Laryngectomy, total, 363
   - vocal rehabilitation after, 365
-  - Laryngitis
+- Laryngitis
   - acute, 338
-  - atrophic. 342
+  - atrophic, 342
   - chronic
     - without hyperplasia, 341
-    - hypertrophic. 34 1-342
-  - persistent. 2.3 i
-  - supraglottic, 338-339. 339t
-- Laryngocele. -145, 355, 355f
-  - layers of, 356t
-  - normal socal cord, 3S6f
-  - on Valsalva. 355
-- Laryngomalacia, 344. 344f
+    - hypertrophic, 341–342
+  - persistent, 235
+  - supraglottic, 338–339, 339t
+- Laryngocele, 345, 355, 355f
+  - layers of, 356f
+  - normal vocal cord, 356f
+  - on Valsalva, 355
+- Laryngomalacia, 344, 344f
 - Laryngo-oesophageal cleft, 345
-- Laryngophaomx. Sce lypopharynx
+- Laryngopharynx. *See* Hypopharynx
 - Laryngoscopy
-  - direct. 346, 363
-    - anaesthesja for. 497
-    - complications with. 498
+  - direct, 346, 363
+    - anaesthesia for, 497
+    - complications with, 498
     - contraindications of, 497
     - indications of, 497
     - position for, 497
     - postoperative care for, 498
     - procedure for, 497
-  - flexible fibreoptic. 346
+  - flexible fibreoptic, 346
   - indirect, 362
-    - structures seen in. 455. 455f
-    - techmque for. 454
+    - structures seen in, 455, 455f
+    - technique for, 454
   - micro, 363
 - Laryngotracheal trauma
   - aetiology of, 336
-  - chmcal features of, 336
+  - clinical features of, 336
   - complications of, 337
-  - diagnostic evaluation of, 336-337
-  - pathology of. 336
+  - diagnostic evaluation of, 336–337
+  - pathology of, 336
   - treatment of, 337
-- Laryngotracheobronchins, 522
+- Laryngotracheobronchitis, 522
 - Larynx
-  - anatomy of, 331-334
-  - artificial. 365
-  - benjgn tumours of
-    - neoplastic, 352t. 356-357
-    - non-neoplastic. 352-356, 352t
+  - anatomy of, 331–334
+  - artificial, 365
+  - benign tumours of
+    - neoplastic, 352t, 356–357
+    - non-neoplastic, 352–356, 352t
     - rare, 357
   - cancer of, 526
     - aetiology of, 358
-    - classification and stagrng of, 358. 359t
-    - diagnosis of, 362-363
-  - epidermology otu 358
-  - glottic. 358-361. 361 f. 364065. 364f
-  - histopathology of. 358-361
-  - subglottic, 361, 364
-  - supraglottic. 3.68. 364
-  - treatment ot: 363-
-  - cartilages of. R31
-  - canty of. 333-334
-  - congenital lcgtons of, 341—34)
-    - Larynx (Continued)
-    - cyst of.
-    - diphtherio of, embryological deu•lopment of, 334
-    - exajnin.itjon of, 454—455
-    - foreign bodies in. 514f
-    - haemangiomas of, 49-50
-    - hidden areas of, 524
-    - infraglottic. 333
-    - inlet of. 333
-    - instrument€ for, 536—543
-    - joints of. 331-332
-    - leprosy of. 343
-    - lupus of, 343
-    - lymphatic drainage of. 334
-    - membranes of, 332
-    - mucous membrane of, 334
-    - muscles of, 332-333. 333f
-    - mycosis of, 343
-    - nerve supply of, 334. 347, 347f
-    - oedema of. 340-34 J
-    - paediatric, 335
-    - paralysis of causes of, 347, 348t
+    - classification and staging of, 358, 359t
+    - diagnosis of, 362–363
+    - epidemiology of, 358
+    - glottic, 358–361, 361f, 364–365, 364f
+    - histopathology of, 358–361
+    - subglottic, 361, 364
+    - supraglottic, 358, 364
+    - treatment of, 363–364
+  - cartilages of, 331
+  - cavity of, 333–334
+  - congenital legions of, 344–345
+- Larynx (*Continued*)
+  - cyst of, 345
+  - diphtheria of, 340
+  - embryological development of, 334
+  - examination of, 454–455
+  - foreign bodies in, 514f
+  - haemangiomas of, 49–50
+  - hidden areas of, 524
+  - infraglottic, 333
+  - inlet of, 333
+  - instruments for, 536–543
+  - joints of, 331–332
+  - leprosy of, 343
+  - lupus of, 343
+  - lymphatic drainage of, 334
+  - membranes of, 332
+  - mucous membrane of, 334
+  - muscles of, 332–333, 333f
+  - mycosis of, 343
+  - nerve supply of, 334, 347, 347f
+  - oedema of, 340–341
+  - paediatric, 335
+  - paralysis of
+    - causes of, 347, 348t
     - classification of, 347
-    - combined (complete). 350—35 J
-    - phonosurgery for, 35 J
+    - combined (complete), 350–351
+    - phonosurgery for, 351
     - recurrent, bilateral, 349
-    - recurrent. unilateral, 348-349, 348t
+    - recurrent, unilateral, 348–349, 348t
     - of superior nerve, 350
-    - physiology of, 335
+  - physiology of, 335
   - scleroma of, 343
-  - smus of, 333
-  - spaces of, 332f, 334, 334/
+  - sinus of, 333
+  - spaces of, 332f, 334, 334f
   - syphilis of, 343
   - total laryngectomy for, 363
-    - vocal rehabilitation after. 365
-  - tuberculosis of, 342-343
+    - vocal rehabilitation after, 365
+  - tuberculosis of, 342–343
   - vestibule of, 333
 - Lasers
-  - advantages and disadvantages of, 4 15—416
-  - Argon. 4 J 6
+  - advantages and disadvantages of, 415–416
+  - Argon, 416
   - clinical applications of, 416
+  - CO2, 416
   - diode, 416
-  - in ear surgery, 414—415
-  - electromagnetic spectrum and. 414
-  - invisible. 4 J 4
-- KTP.
+  - in ear surgery, 414–415
+  - electromagnetic spectrum and, 414
+  - invisible, 414
+  - KTP, 416
   - operational parameters of, 415
-  - photodynamic therapy With. 417
-  - pnnapJe of. 413
-  - properties and effects of. 414
-  - safety precaution» in use of. 16—417
-  - tissues effects and damage from. 413, 414/
-  - types of. 413, 413t
-  - vtsjble, 414, 415f
-- YAG.
-- Lateral smus thrombophlebitis. IOO- 102
-- Lateral wall of nose. blood supply m, 205. 206t
-- Lautenschlaeger techmquc. 180
-- Lederman's classification, 243-244, 244f
+  - photodynamic therapy with, 417
+  - principle of, 413
+  - properties and effects of, 414
+  - safety precautions in use of, 416–417
+  - tissues effects and damage from, 413, 414f
+  - types of, 413, 413t
+  - visible, 414, 415f
+  - YAG, 416
+- Lateral sinus thrombophlebitis, 100–102
+- Lateral wall of nose, blood supply in, 205, 206f
+- Lautenschlaeger technique, 180
+- Lederman's classification, 243–244, 244f
 - Leiomyoma, 402
-- Letslunama organisms. 187
-  - amastigotes. 187
+- Leishmania organisms, 187
+  - amastigotes, 187
   - promastigotes, 187
-- Leishmnntasts, 186— 187
-- Lempert's incision, •174, 474f
-    - Leprosy. of nose, J 82, 182f
-    - Lermoyez syndrome. J 22, Leukaemia.
-    - I.eukoplakta, 263-264, 261K. 354
-    - hairy 438
-    - Leukoplakia of cheek mucosa, 264f
-    - Leukotriene receptor antagonists, 197
-    - Lever ratio, 524
-    - Levofloxacin, 61, 223
-    - Lhermitte's sign. 524
-    - Lichen planus, 256
-    - Lids, inflammatory oedema of. 223
-    - Linear accelerator, 424
-    - Lingual thyroid. 383, 383f
-    - Lips, 253, 253f
-    - carcinoma of classification of, 268t
-    - climcal presentation and treatment of, 265
-    - Sites of, 265—266
+- *Leishmaniasis*, 186–187
+- Lempert's incision, 474, 474f
+- Leprosy, of nose, 182, 182f
+- Lermoyez syndrome, 122, 524
+- Leukaemia, 306
+- Leukoplakia, 263–264, 264f, 354
+  - hairy, 438
+- Leukoplakia of cheek mucosa, 264f
+- Leukotriene receptor antagonists, 197
+- Lever ratio, 524
+- Levofloxacin, 61, 223
+- Lhermitte's sign, 524
+- Lichen planus, 256
+- Lids, inflammatory oedema of, 223
+- Linear accelerator, 424
+- Lingual thyroid, 383, 383f
+- Lips, 253, 253f
+  - carcinoma of
+    - classification of, 268t
+    - clinical presentation and treatment of, 265
+    - sites of, 265–266
     - staging of, 268t
-    - examrnation of. 452
-  - Little's area, 1 70
-    - blood supply in. 205
-  - Loudness, 23
-  - Loudness discomfort level. 24
-  - Lower frequencies, 19, 25, 41t, IO-I. 121-122
-  - Ludwig's angtna. 309-311
-  - Ludwig's angjna, 309-311
-  - Lupus erythematosus, chronic discoid, 256
-  - Lupus vulgaris of nose. 181- J 82
-  - Lymphangioma, 261, 276
-  - Lymphoma. 187-188.239, 248, 269-270, 276, 299
-    - Non-Hodgk1n, 438
+  - examination of, 452
+- Little's area, 170
+  - blood supply in, 205
+- Loudness, 23
+- Loudness discomfort level, 24
+- Lower frequencies, 19, 25, 41t, 104, 121–122
+- Ludwig's angina, 309–311
+- Ludwig's angina, 309–311
+- Lupus erythematosus, chronic discoid, 256
+- Lupus vulgaris of nose, 181–182
+- Lymphangioma, 261, 276
+- Lymphoma, 187–188, 239, 248, 269–270, 276, 299
+  - Non-Hodgkin, 438
   - thyroid, 389
-  - Lyre's sign, 524
-- MacEwen; triangle, 8f, 94, 475
-- Biacrotia, 57, 445
-- Macula, 13, 52
-  - structure of, 20.21 f
-- Blaggots. nose. 189-190. 190/
-- Magnetic resonance Imaging (MRI), 517—520, 521 t
-- Malignant cerumrnoma. 127
+- Lyre's sign, 524
+
+## M
+
+- MacEwen's triangle, 8f, 94, 475
+- Macrotia, 57, 445
+- Macula, 13, 20, 21–22, 52
+  - structure of, 20, 21f
+- Maggots, nose, 189–190, 190f
+- Magnetic resonance imaging (MRI), 517–520, 521t
+- Malignant ceruminoma, 127
 - Malignant chordoma, 299
-- Malignant melanoma, 127.238-239, 264
+- Malignant melanoma, 127, 238–239, 264
 - Malignant mixed tumour, 276
-- Malleus, 3—1.7.9, "f, 15, 18.34. 36K. 37.65-66 73, 76, 80.83.85. 86f. 105. 108, 414-415, 471, 473.474, 477, 481. 522.524.526
-- Marcus Gunn pupil. 524-525
-- iMarcus Gunn syndrome. 525
-- Masking. 24
-- Masseteric-facial nerve anastomosis. 118
-- Blast0id
-  - ab•cess behind, 95
-  - atr cell system of. 159
-  - antrum. s. 6K. 7-8. 475. <09. 525
-  - development of. 8
-  - examjnatton of. '146—447
-  - factal paralysis from surgery of, 1 16
-  - obliteration of, 47.)
-  - surgery, 471-474, 52-1
-  - up. 94, •171, 475. 525
+- Malleus, 3–4, 7, 9, 9f, 15, 18, 34, 36f, 37, 65–66, 73, 76, 80, 83, 85, 86f, 105, 108, 414–415, 471, 473, 474, 477, 481, 522, 524, 526
+- Marcus Gunn pupil, 524–525
+- Marcus Gunn syndrome, 525
+- Masking, 24
+- Masseteric-facial nerve anastomosis, 118
+- Mastoid
+  - abscess behind, 95
+  - air cell system of, 8f, 159
+  - antrum, 5, 6f, 7–8, 8f, 475, 509, 525
+  - development of, 8
+  - examination of, 446–447
+  - facial paralysis from surgery of, 116
+  - obliteration of, 473
+  - surgery, 473–474, 524
+  - tip, 94, 474, 475, 525
   - tumours of
-  - carcinoma. 130— I
-  - classification of. 128
-  - glomus, 128
+    - carcinoma, 130–131
+    - classification of, 128
+    - glomus, 128
 
 [p. 574]
 
-  - d INDEX
-- Mastoid (Cottttnuc.i)
-  - sarcomas. 1 31
-  - secondar v, | -1)
-- Mastoidecimny
-  - corucal, 77, 9.1, 495f
-    - compltcatnjns of, •Fö
-    - Indicanon€ ior, 473
-    - operation steps for. 475
-    - position for. 475
-    - postoperative care for, •i 76
-    - modified radical. 479, 47 of indications for. 479
+- Mastoid (*Continued*)
+  - sarcomas, 131
+  - secondary, 131
+- Mastoidectomy
+  - cortical, 77, 93, 473, 475, 495f
+    - complications of, 476
+    - indications for, 475
+    - operation steps for, 475
+    - position for, 475
+    - postoperative care for, 476
+  - modified radical, 479, 479f
+    - indications for, 479
     - operations steps for, 479
-    - radical, 477-478, .178f
-    - anaesthesia for. •177
-    - complications mth. '178
+  - radical, 477–478, 478f
+    - anaesthesia for, 477
+    - complications with, 478
     - indications for, 477
-    - operations steps for, 477—478
+    - operations steps for, 477–478
     - position for, 477
     - postoperative care for, 478
-    - tympanoplasty With, 473, 479
-    - tympanoplasty without, 473
-- Mastoiditts
-  - acute, 91-95
-  - abscesses in relation to, 94-95, 94f
-  - aetiology of, 91
-  - clinical features of, 92
-  - complications of, 93-94
-  - differential diagnosis for, 93
-  - investigations with, 92—93
-  - pathology of, 92
-  - treatment of, 93
+  - tympanoplasty with, 473, 479
+  - tympanoplasty without, 473
+- Mastoiditis
+  - acute, 91–95
+    - abscesses in relation to, 94–95, 94f
+    - aetiology of, 91
+    - clinical features of, 92
+    - complications of, 93–94
+    - differential diagnosis for, 93
+    - investigations with, 92–93
+    - pathology of, 92
+    - treatment of, 93
   - masked (latent), 95
-  - petrosius and, 95-96
-- Maxilla fractures, 215-216, 215f
-- Maxillary sinus, 218, 220, 221 f, 229, 231
-  - carcinoma of, 241-245
-    - classification of, 242-244, 243t
-    - clinical features of, 241-242
+  - petrositis and, 95–96
+- Maxilla fractures, 215–216, 215f
+- Maxillary sinus, 218, 220, 221f, 229, 231
+  - carcinoma of, 241–245
+    - classification of, 242–244, 243t
+    - clinical features of, 241–242
     - diagnosis of, 242
     - prognosis of, 245
-    - treatment of, 244—245
-    - examination of, 449—450
-    - mucocihary clearance of, 220—221
-- Maximal stimulation test (MST), I I I
-- MCL. See Most comfortable level
-- Aleatoplasty, 473
-- Bleatus, external auditory, 14, 477
-  - acquired atresia and stenosis of, 64- 65, 65f
-  - bony part of. 3
-  - carulaginous part of, 3
-  - development of, 14-15
+    - treatment of, 244–245
+  - examination of, 449–450
+  - mucociliary clearance of, 220–221
+- Maximal stimulation test (MST), 111
+- MCL. *See* Most comfortable level
+- Meatoplasty, 473
+- Meatus, external auditory, 14, 477
+  - acquired atresia and stenosis of, 64–65, 65f
+  - bony part of, 3
+  - cartilaginous part of, 3
+  - development of, 14–15
   - examination of, 446, 446f
-  - nerve supply of. 5
+  - nerve supply of, 5
   - relations of, 5
-  - tumours of. 127. 127f
+  - tumours of, 127, 127f
 - Meatus, nasal
-  - middle. 157. 158f
-    - alrium of, 159
+  - middle, 157, 158f
+    - atrium of, 159
   - superior, 159
-- Medial wall of middle ear. 7f
-  - structures of. 6-7
-- Mcdian rhomboid glossitis. 257-258
-- Medicated wi&s, (0-61
-- Medullary carcjnoma. 387-388
-- Meglumine antimonate, 187 26-127, 167.269
-  - malignant, 127, 238-239
-- Mclanc%is, 26-1
-- Mclkersson syndroine, I I •1
-- Mernbrannuc. labyrinth, II, 12-13
-  - development of, 14- i .5, 15t
-- Alcmérc's dy.ease. 119-124
-  - aetiology Otl 1 19, 120t
-  - clinical features of. 119-120
-  - diagnosis of, 122-123
-  - examination of, 120-121
-  - hearing loss and. 120
-  - investigations of. 121-122
-- Méniére•s syndrome compared to, 122
-  - pathology of, 1 19
-  - staging of, 123. 123t
+- Medial wall of middle ear, 7f
+  - structures of, 6–7
+- Median rhomboid glossitis, 257–258
+- Medicated wicks, 60–61
+- Medullary carcinoma, 387–388
+- Meglumine antimonate, 187
+- Melanoma, 126–127, 167, 269
+  - malignant, 127, 238–239
+- Melanosis, 264
+- Melkersson syndrome, 114
+- Membranous labyrinth, 11f, 12–13
+  - development of, 14–15, 15t
+- Ménière's disease, 119–124
+  - aetiology of, 119, 120f
+  - clinical features of, 119–120
+  - diagnosis of, 122–123
+  - examination of, 120–121
+  - hearing loss and, 120
+  - investigations of, 121–122
+  - Ménière's syndrome compared to, 122
+  - pathology of, 119
+  - staging of, 123, 123t
   - treatment of
     - acute attack management, 123
-    - chronic phase management. 123-124
+    - chronic phase management, 123–124
     - general measures, 123
     - surgery and, 124
   - variants of, 122
-  - vertigo and, 119-120
-- Meniere's disease, 52-54, 119-124
-- Méniére•s syndrome, Méniére's disease- compared to, 122
+  - vertigo and, 119–120
+- Meniere's disease, 52–54, 119–124
+- Ménière's syndrome, Ménière's disease-compared to, 122
 - Meningioma, 237
-- Meningitis, 38, 112t, 87, 98, 137, 225, 231t t
-- Meningoencephalocele, 165—166
-- Metastatic lymph nodes, 465—466
-- Methotrexate, 434—435t
+- Meningitis, 38, 112t, 87, 98, 137, 225, 231t
+- Meningoencephalocele, 165–166
+- Metastatic lymph nodes, 465–466
+- Methotrexate, 434–435t
 - Methylene blue test, 70
 - Metronidazole, 53, 93, 179, 254, 316
 - Michel aplasia, 135, 525
 - Microlaryngeal surgery, 351, 353f, 416
-- Microtia, 56-57, 56f
-- Micromck, 124
-- Middle ear, 5-10, 73-78, 473
+- Microtia, 56–57, 56f
+- Microwick, 124
+- Middle ear, 5–10, 73–78, 473
   - anterior wall of, 6
-  - blood supply of, IO
+  - blood supply of, 10
   - cleft
-    - development of, 14-15, 15f
-    - lining of, IO
-  - disorders of, 73—78
+    - development of, 14–15, 15f
+    - lining of, 10
+  - disorders of, 73–78
   - divisions of, 6f
-  - eustachian tube clearance of secretions
-      - in, 69-70
+  - eustachian tube clearance of secretions in, 69–70
   - eustachian tube regulating pressure in, 68
-  - examination of, '146
+  - examination of, 446
   - floor of, 6
   - lateral wall of, 7
-  - lytnphauc drainage of, IO, 10t
+  - lymphatic drainage of, 10, 10t
   - medial wall of, 7, 7f
   - natural resonance of, 18, 18t
-  - ossicles of, 9-10, 9f, 18
-  - posterior wall of, 6-7, 7f
+  - ossicles of, 9–10, 9f, 18
+  - posterior wall of, 6–7, 7f
   - roof of, 6
-  - transformer action of, 17-18
-  - tumours of carcinoma, 130-131
-    - classification of. 128
-    - glomus, 128-130
-    - sarcomas. 131
+  - transformer action of, 17–18
+  - tumours of
+    - carcinoma, 130–131
+    - classification of, 128
+    - glomus, 128–130
+    - sarcomas, 131
     - secondary, 131
   - volume of, 527
-- Middle ear suppuration, 61.96
+- Middle ear suppuration, 61, 96
 - Middle turbinate, 157, 207, 225
-- Migraine, basilar, 54-55
+- Migraine, basilar, 54–55
 - Mikulicz cells, 181, 182f
-- Minimaj nerve excitability test, I I I
-- Minimally invasive surgery.
-  - of major salivary glands,
-- Blodtfied Kobrak test, '19
-- Modiolus, II, 525
-- Mondtm dysplasia. 135
-- Moniliasis (candidiasis). 254-255
+- Minimal nerve excitability test, 111
+- Minimally invasive surgery, 274
+  - of major salivary glands, 274
+- Modified Kobrak test, 49
+- Modiolus, 11, 525
+- Mondini dysplasia, 135
+- Moniliasis (candidiasis), 254–255
 - Most comfortable level (MCL), 24
-- Nlotion sacknes». 22
+- Motion sickness, 22
 - Motivational counselling, 526
 - Mouth, floor of, 253, 253f
   - carcinoma of, 268, 269f
   - examination of, 452
 - MR venography, 101
-- MRI with contrast. 100. 121.228, 248
-- MST. Sce Maximal stimulation test
-- Mucocele, 263. 263f
-- Mucocoele. 263f
+- MRI with contrast, 100, 121, 228, 248
+- MST. *See* Maximal stimulation test
+- Mucocele, 263, 263f
+- Mucocoele, 263f
   - of tip of tongue, 263f
-- Mucoepidermoid carcinoma. 276
+- Mucoepidermoid carcinoma, 276
 - Mucolytics, 179
-- Mucor. 184t, 229
-- Mucormycosis, 183-185
-  - black fungus, 183—184
-  - hyphae, 18-1
-  - rtsk factors, 184
+- *Mucor*, 184t, 229
+- Mucormycosis, 183–185
+  - black fungus, 183–184
+  - hyphae, 184
+  - risk factors, 184
   - types, 184
 - Mucormycosis, 525
-- Mucosal disease, 8 1-82
+- Mucosal disease, 81–82
 - Mucosal hyperpigmentation, 264
-- Mucous retention cysts. 231 -- 23' -,354
-- Mucous retention cysts, 231-232
-- Müller's manoeuvre, 327.525
+- Mucous retention cysts, 231–232, 354
+- Mucous retention cysts, 231–232
+- Müller's manoeuvre, 327, 525
 - Multiple sclerosis, 55
 - Multiple sleep latency test, 325
 - Mumps (viral parotitis), 271
 - Myringitis bullosa, 65
 - Myringitis granulosa, 65
-- Myringoplasty, 36, 36f. 473, 480—481
-  - complications With, 481
+- Myringoplasty, 36, 36f, 473, 480–481
+  - complications with, 481
   - contraindications for, 480
   - fat-graft, 481
   - position for, 480
   - postoperative care for, 481
-  - technique for, '180-481, 48 If
-- MYTingotomy. 75, 75f. 467-472
+  - technique for, 480–481, 481f
+- Myringotomy, 75, 75f, 467–472
   - anaesthesia for, 471
   - complications of, 471
   - indications of, 471
   - pitfalls of, 471
   - postoperative care for, 471
-- Nares, stenosis and atresia of, 168. 169f
-- Narrow band imaging (NBI), '120
-- Nasal cavity, 156—160
-  - bilateral obstruction of, 20 It
-  - carcinoma of, 238-239
-  - choanal atresia and. 172. 191
-    - floor of, 160
-    - foreign bodies in, 189
+
+## N
+
+- Nares, stenosis and atresia of, 168, 169f
+- Narrow band imaging (NBI), 420
+- Nasal cavity, 156–160
+  - bilateral obstruction of, 201t
+  - carcinoma of, 238–239
+  - choanal atresia and, 172, 191
+  - floor of, 160
+  - foreign bodies in, 189
   - lateral wall of, 156
-    - medial wall of, 160
-    - nasal synechia obstructing. 191. 191f
-    - neoplasms of benign, 236-239. 236t
-    - malignant, 236t. 238-239
-    - rhinolith in. 189
-    - roof of, 160
+  - medial wall of, 160
+  - nasal synechia obstructing, 191, 191f
+  - neoplasms of
+    - benign, 236–239, 236t
+    - malignant, 236t, 238–239
+  - rhinolith in, 189
+  - roof of, 160
 
 [p. 575]
 
-    - All
-    - nose). IS9-190
-    - polypt
-  - antroehoanal pohT, 200, 2021, 2021
-  - bilateral cthi1i01dal, 201
-  - imponanl pojnl to remember on. 204
-  - Nasal provocatjon test. 196
-  - Nasal drops. 542
-  - how to use. 542
-  - tn children, 542
-  - Nasal secretions, CSF rhinorrhoea
-    - compared to. 192
+- Nasal dermoid, 238
+- Nasal fracture X-rays, 512
+- Nasal irrigations, 543
+  - procedure, 543
+  - uses, 543
+- Nasal mastocytosis, 201
+- Nasal myiasis (maggots in nose), 189–190, 190f
+- Nasal packs, 487, 496
+- Nasal polypi
+  - antrochoanal polyp, 200, 202f, 202t
+  - bilateral ethmoidal, 201–204, 203f
+  - important point to remember on, 204
+- Nasal provocation test, 196
+- Nasal drops, 542
+  - how to use, 542
+  - in children, 542
+- Nasal secretions, CSF rhinorrhoea compared to, 192
 - Nasal septum
-  - anatomy of, J 70, I rof
-  - blood supply in. 205, 206f
+  - anatomy of, 170, 170f
+  - blood supply in, 205, 206f
   - DNS, 171
-  - aetiology of, 171
-  - climcai features of, 172-173
-  - treatment for, 173
-  - types of. 171-
-  - fractures of, 170-173
-  - aetiopathogenesis of, 170-171
-  - complications of, 171
-  - treatment of, 171
-  - perforation of, 174—175. 175f
+    - aetiology of, 171
+    - clinical features of, 172–173
+    - treatment for, 173
+    - types of, 171–172, 172f
+  - fractures of, 170–173
+    - aetiopathogenesis of, 170–171
+    - complications of, 171
+    - treatment of, 171
+  - perforation of, 174–175, 175f
   - septal abscess and, 174, 174f
-  - septal haematoma and, 173—174, 173f
+  - septal haematoma and, 173–174, 173f
 - Nasal sprays, 542
   - alternative method, 543
-  - how to use. 543
+  - how to use, 543
 - Nasal synechia, 191, 191f
-- Nasal area, 156, 156t
-- Naso-orbltal fractures, 213-214
-- Nasopharyngeal airway. 373
-- Nasopharyngeal angiofibroma. 289, 293t. 295t
-- Nasopharyngeal bursa, 282-283, 282f
+- Nasal valve area, 156, 156f
+- Naso-orbital fractures, 213–214
+- Nasopharyngeal airway, 373
+- Nasopharyngeal angiofibroma, 289, 293f, 295t
+- Nasopharyngeal bursa, 282–283, 282f
 - Nasopharyngeal cancer
-  - aetiology oil 296
-  - classification of. 299t
-  - chmcal features ofl 297-298, 297f
-  - epidermologv and geographic distribution
-      - of. 296
+  - aetiology of, 296
+  - classification of, 299t
+  - clinical features of, 297–298, 297f
+  - epidemiology and geographic distribution of, 296
   - pathology of, 296, 296t
-  - spread of. 297. 297f
-  - treatment of, 298-299
+  - spread of, 297, 297f
+  - treatment of, 298–299
 - Nasopharyngeal Fibroma, 289
-  - cheek. 292b
-  - cranial cavity. 292b
-  - extcnstons of. 292b
-  - infratemporal 292b
-  - nasal cavtry and nasopharvnx.
-  - orbits. 292b
-  - paranasaJ sinuses 292b
-    - ethmoid. 292b
-    - maxi!lary, 292b
-    - sphenotd. 292b
-  - rtrrvpopalatrne
-  - trroporaj fossa,
-- Nasopharynged
-- Nasophar
-  - acute. 283
-  - chroui€.
-    - Nasopharynx. See also Adenoids
-    - a, ute nasopharyngitis of. 01 L
-    - bilateral obstruction ot, 201 t
-    - carcinoma 011 523
-    - chrontc nasopharyngitis of, 288
-- 190f epithelial lmjng of, 283
-    - exanunauon of. '150—451
-    - functions of, 283
-    - lynphatic drainage of, 283
-    - pharyngeal bursius and, 288
-    - tumours of bemgn. 289-295, 289t
-    - malignant, 2S9t, 296-299
-    - X-ray. soft tissue lateral view of, 514—515
-    - National cur quality index (AQI), 532
-    - National Cancer Registry Programme, India 2020, 358
-    - National Clean Air Programrne, 532
-    - National Progranune for Prevention and Control
-    - of Cancer, 527
-    - ajms and measures of NCCP. 527
-    - cancer
-    - campaign. against, 529
-    - how to prevent, 528
-    - data collection, 527
+  - cheek, 292b
+  - cranial cavity, 292b
+  - extensions of, 292b
+  - infratemporal fossa, 292b
+  - nasal cavity and nasopharynx, 292b
+  - orbits, 292b
+  - paranasal sinuses, 292b
+    - ethmoid, 292b
+    - maxillary, 292b
+    - sphenoid, 292b
+  - pterygopalatine fossa, 292b
+  - temporal fossa, 290f
+- Nasopharyngeal tonsil, 282
+- Nasopharyngitis
+  - acute, 288
+  - chronic, 288
+- Nasopharynx. *See also* Adenoids
+  - acute nasopharyngitis of, 288
+  - anatomy of, 282
+  - bilateral obstruction of, 201t
+  - carcinoma of, 523
+  - chronic nasopharyngitis of, 288
+  - epithelial lining of, 283
+  - examination of, 450–451
+  - functions of, 283
+  - lymphatic drainage of, 283
+  - pharyngeal bursitis and, 288
+  - tumours of
+    - benign, 289–295, 289t
+    - malignant, 289t, 296–299
+  - X-ray, soft tissue lateral view of, 514–515
+- National air quality index (AQI), 532
+- National Cancer Registry Programme, India 2020, 358
+- National Clean Air Programme, 532
+- National Programme for Prevention and Control of Cancer, 527
+  - aims and measures of NCCP, 527
+  - cancer
+    - campaign, against, 529
+  - how to prevent, 528
+  - data collection, 527
     - organizational set-up, 527
-    - National Programme for Prevention and Control
-    - of Deafness. 535—536
-    - challenges and epiderniology. 535
-    - functions at dljlerent levels, 535
-    - levels of functiomng. 535
-    - obgecuves, 535
-  - National Tobacco Control Progranune, 529
-  - Neck. See also Head and neck space infections
-    - dissection, 4-59—160
-    - classltication of. 459=160
-    - extended. 460
-    - radical. •160f
-    - selective. '16()
-    - Inasses oil •161-466
-    - nodes
-    - classification by level of. 458-459, examination of. 457-458. '158f
-    - X-ray, anteroposterjor vtew of, 514
-    - X-ray, lateral vrew of, 51 1
-  - Necrosis of nasal mucosa, 189
-  - Neomycin, 39.61—62. 85
-  - Neoplasms, 1 16
-  - Neurodermatitis, 62
-  - Neurofibroma, 126 Nut
-  - Nicotine stomatitis, 238
-  - Noise, 24
-- Noise trauma,
-- Noise tnduced heaung loss. 10—41
-  - permissible exposure •IO. 401
-  - pernussible limits in. 10, 411
-- Noise rollun•nv, g j 7- 538
-    - asr quality sfandards. 537
-  - control of. 5J7 past
-      - posit
-      - of, S_47
-  - octave band analysers,
-  - sound levels, 537 o 01
-      - reverse tryascrvtasc intubmys, ( 439-440
-- No;) hcanng loss. 43
-- Non ki'-rvl sleep, 32 't radii
-    - Normal Pinna.
-    - configuration of.
-    - deformities.
-    - reconstruction. 56
-  - Nose. See Ear, nose and throat
-    - airaondltiomng of inspired air by. 162
-    - anatomy of. 153-161
-    - bilateral obstruction of, 201t t
-    - blood supply In, 161, 205, 206f
-    - cellulitis of, 165
-    - deformities of. 165
-    - exa:ninatton of, 447
+- National Programme for Prevention and Control of Deafness, 535–536
+  - challenges and epidemiology, 535
+  - functions at different levels, 535
+  - levels of functioning, 535
+  - objectives, 535
+- National Tobacco Control Programme, 529
+- Neck. *See also* Head and neck space infections
+  - dissection, 459–460
+    - classification of, 459–460
+    - extended, 460
+    - radical, 459–460, 460f
+    - selective, 460
+  - masses of, 461–466
+  - nodes
+    - classification by level of, 458–459, 458f
+    - examination of, 457–458, 458f
+  - X-ray, anteroposterior view of, 514
+  - X-ray, lateral view of, 511
+- Necrosis of nasal mucosa, 189
+- Neomycin, 39, 61–62, 85
+- Neoplasms, 116
+- Neurodermatitis, 62
+- Neurofibroma, 126
+- Nicotine stomatitis, 258
+- Noise, 24
+- Noise trauma, 40–41
+- Noise induced hearing loss, 40–41
+  - permissible exposure in, 40, 40t
+  - permissible limits in, 40, 41t
+- Noise pollution, 537–538
+  - ambient air quality standards, 537
+  - control of, 537
+  - effects, 537
+  - measurement of, 537
+  - octave band analysers, 537
+  - sound levels, 537
+  - sources of, 537
+- Non-nucleotide reverse transcriptase inhibitors, 439–440
+- Non-organic hearing loss, 43–44
+- Non-REM sleep, 326, 327t
+- Normal pinna, 56
+  - configuration of, 56
+  - deformities, 56
+  - reconstruction, 56
+- Nose. *See* Ear, nose and throat
+  - air-conditioning of inspired air by, 162
+  - anatomy of, 153–161
+  - bilateral obstruction of, 201t
+  - blood supply in, 161, 205, 206f
+  - cellulitis of, 165
+  - deformities of, 165
+  - examination of, 447
     - functional, 449
     - symptomatology for, 450
-    - external, 155
-    - diseases of, 165-169
+  - external, 155
+    - diseases of, 165–169
     - examination of, 447
-    - tumours of, 165— 167, 166t
-  - fractures of, 211-212. 212f
-  - granulomatous diseases of bacterial. 181-183. 182t
-    - fungal, IS2t, 185
-  - instruments for, 530—532
-  - Internal. 155— 160
-    - limng membrane of. 160— 161
-  - lateral wall of nose, blood supply m, 205, 206i
+    - tumours of, 165–167, 166t
+  - fractures of, 211–212, 212f
+  - granulomatous diseases of
+    - bacterial, 181–183, 182t
+    - fungal, 182t, 185
+  - instruments for, 530–532
+  - internal, 155–160
+    - lining membrane of, 160–161
+  - lateral wall of nose, blood supply in, 205, 206f
   - leprosy of, 182, 182t
   - lower airway protection by, 162
-  - lupus ullgaris Otl 181-182
-  - lymphatic dramage of. 161
-  - maggots in, 189-190, 190f
-  - musculature oil 155
-  - neru• supplv of. 160—101, loof
-  - olfaction and. 164
-  - osteocartilaginous framework of. 155, 156f
-  - respiration In. 162
+  - lupus vulgaris of, 181–182
+  - lymphatic drainage of, 161
+  - maggots in, 189–190, 190f
+  - musculature of, 155
+  - nerve supply of, 160–161, 160f
+  - olfaction and, 164
+  - osteocartilaginous framework of, 155, 156f
+  - respiration in, 162
   - skin of, 155
-  - syphilis of, 182-
-  - tropical medic atton for,
-  - tuberculosts 181
-  - unilateral obstrtn non ot. 201 t
-  - vestibule of. 155-136
-    - bilateral obstruction 011 20 It
-    - diseases Otl 168— 169
-    - examination ofl
-    - hrung membrane of.
-    - tumours oi, 169
-  - vocal resonance and, 163-
-- Nucleoside reverse transcriptase
-  - inhibitors.
-  - •cracker oesophagus. 401
-- Nystagrnus
-  - caloric test and. '19-50.-19/
-  - cerebellar dvstunctlon test and. .19
-  - degree oil 'Ft
-  - electronystagmography and. so
-  - fistula tesl and,
-- Hallpikc tnanocuvre (or, Ct. '18-49, 481
-  - optokinetic test and, SO
-    - •potnung and falling
-    - ronal.
+  - syphilis of, 182–183
+  - tropical medication for, 542
+  - tuberculosis of, 181
+  - unilateral obstruction of, 201t
+  - vestibule of, 155–156
+    - bilateral obstruction of, 201t
+    - diseases of, 168–169
+    - examination of, 447
+    - lining membrane of, 160–161
+    - tumours of, 169
+  - vocal resonance and, 163–164
+- Nucleoside reverse transcriptase inhibitors, 439
+- Nut-cracker oesophagus, 401
+- Nystagmus
+  - caloric test and, 49–50, 49f
+  - cerebellar dysfunction test and, 49
+  - degree of, 47t
+  - electronystagmography and, 50
+  - fistula test and, 47
+  - Hallpike manoeuvre for, 47t, 48–49, 48f
+  - optokinetic test and, 50
+  - past-pointing and falling with, 48
+  - positional, 47t
   - spontaneous, 47
-    - See Otoacoustic emiYYi'i03
-      - fJecp Jpnoea COSA
-  - rnanagemen! Of.
-    - •physiology Of,
+
+## O
+
+- OAEs. *See* Otoacoustic emissions
+- Obstructive sleep apnoea (OSA)
+  - consequences of, 326t
+  - management of, 328t
+  - pathophysiology of, 326
 
 [p. 576]
 
-    - INDEX
-- (k-ta•• band analisers.
-- Ocular vertigo,
-- Odontogenic 260
+- Octave band analysers, 537
+- Ocular vertigo, 55
+- Odontogenic cysts, 260
 - Oesophageal spasm, diffuse, 401
-- Oesophageal speech. 365
-- Oesophagoscopv
-  - tle.xlble fibre opttc.
-  - ngid, 301-502
-  - transnasal, 302
+- Oesophageal speech, 365
+- Oesophagoscopy
+  - flexible fibre optic, 502
+  - rigid, 501–502
+  - transnasal, 502
 - Oesophagotomy
-  - cerucal, AOS
-  - transthoracic, AOS
-- Oesophagus. Sec also D)sphagia
+  - cervical, 408
+  - transthoracic, 408
+- Oesophagus. *See also* Dysphagia
   - acute oesophagitis and, 399
-  - anat01ny of, 395 _ 398,
-- Barrett's, 5 ' •
-  - bemgn structures of, 400
+  - anatomy of, 395–398, 397f
+  - Barrett's, 522
+  - benign structures of, 400
   - carcinoma of, 403
-  - corrosise burns of, 399—400
-  - dpphagia caused by, 404—403, 405 f
+  - corrosive burns of, 399–400
+  - dysphagia caused by, 404–405, 405f
   - foreign body in, 514f
-  - globus pharyngeus and. 401
-  - hiatus herma and. 400—-101
+  - globus pharyngeus and, 401
+  - hiatus hernia and, 400–401
   - lymphatic drainage of, 399
-  - motility disorders of, 401 —402
-  - neoplasms of, '102403
+  - motility disorders of, 401–402
+  - neoplasms of, 402–403
   - nerve supply of, 398
-  - nut-crae-ker, 401
+  - nut-cracker, 401
   - perforation of, 399
-  - phpiology of. 395—398
-- Plummer-Vinson syndrome and, 401, 526
-  - swallowing phases and. 398
-- Ofloxacin. 61
-- Ohngrenls line, 242, 242f
-- Olfaction, 161
+  - physiology of, 395–398
+  - Plummer–Vinson syndrome and, 401, 526
+  - swallowing phases and, 398
+- Ofloxacin, 61
+- Ohngren's line, 242, 242f
+- Olfaction, 164
 - Olfactory neuroblastoma, 239
-- Olfactory pathways. 16-1
+- Olfactory pathways, 164
 - Olfactory rehabilitation, 365
-- Oncocytoma. 275
-- Oncovin, 434435t
+- Oncocytoma, 275
+- Oncovin, 434–435t
 - Ophthalmoneurologic, 292
 - Optokinetic test, 50
-- Oral cauty. 265-266
-  - anatomy of. 253
+- Oral cavity, 265–266
+  - anatomy of, 253
   - carcinoma
     - classification of, 268t
-    - eltmcal presentation and treatment of, 265
-    - Sites OC 265-266
+    - clinical presentation and treatment of, 265
+    - sites of, 265–266
     - staging of, 268t
-  - examination of, 450-451
+  - examination of, 450–451
   - lymphatic drainage of, 253
-  - miscellaneous lesions of, 257-258
-  - nonsquamous malignant lesions of, 269-270
-  - palpation of, 452. 453f
+  - miscellaneous lesions of, 257–258
+  - nonsquamous malignant lesions of, 269–270
+  - palpation of, 452, 453f
   - precancerous conditions of, 265
   - radiation and care of, 131
-  - tumours of benign. 26) -263
-    - chemoprcveuuon for. 270
-    - dassificati(-m of. 261
-    - cystic 263
-      - legions 263-270
-    - premaLgaat1! loxnns, 263—264
-    - .ehd.
-      - of, 23+-237
-      - 'Esorderg, 256-257
-      - Of. 254t 2S5
-  - skin disojders,
-- Oral suluntRous fibrosis
-  - aetiologv 01. 238
-  - clinic .11 tcsltures of. 239
-  - pathogenesis of,
-  - pathology of. 259
-  - treattnent otu 269-261)
-- Oral synthetic penicillin, 58-59
-- Orbit. 13911 165-166. 193t. 246-2-1/
-  - anatomv Otl
-- Orbital apex s)Mdrome, 233, 2-Ä•lf
-- Orbital cellulitis, 233, 230
-- Orbital floor fractures. 215, 215f
+  - tumours of
+    - benign, 261–263
+    - chemoprevention for, 270
+    - classification of, 261
+    - cystic lesions, 263
+    - malignant lesions, 265–270
+    - premalignant lesions, 263–264
+    - solid, 261–263
+  - ulcers of, 254–257
+    - blood disorders, 256–257
+    - causes of, 254t
+    - drug allergy, 257
+    - immune disorders, 255
+- Oral cavity (*Continued*)
+  - infection, 254–255
+  - miscellaneous, 257
+  - neoplasms, 255
+  - skin disorders, 255–256
+  - trauma, 255
+- Oral submucous fibrosis (OSF), 258–260
+  - aetiology of, 258
+  - clinical features of, 259
+  - pathogenesis of, 258, 258f
+  - pathology of, 259
+  - treatment of, 259–260
+- Oral synthetic penicillin, 58–59
+- Orbit, 159f, 165–166, 183, 193f, 246–247
+  - anatomy of, 246–247
+- Orbital apex syndrome, 233, 234f
+- Orbital cellulitis, 233, 234f
+- Orbital floor fractures, 215, 215f
 - Organ of Corti, 16
 - Oroantral fistula, 217
-- Oropharyngeal atrway, 373
+- Oropharyngeal airway, 373
 - Oropharyngeal dysphagia, 404
-  - causes for, •104
+  - causes for, 404
 - Oropharynx
   - anatomy of, 283
-  - boundaries of, 283—284
-  - examination of, 452=154
-    - tilnctions of, 284
+  - boundaries of, 283–284
+  - examination of, 452–454
+  - functions of, 284
   - lymphatic drainage of, 283
   - styalgia and, 321
-  - tumours of benign, 317
-    - malignant, 317-320
+  - tumours of
+    - benign, 317
+    - malignant, 317–320
 - Orphan Annie eye appearance, 385
-- Ortner syldrome, 526
-- OSA. See Obstructive sleep apnoea
-- Osseous spiral lamina, II, II-12f, 17, 135, 147
+- Ortner syndrome, 526
+- OSA. *See* Obstructive sleep apnoea
+- Osseous spiral lamina, 11, 11–12f, 17, 135, 147
 - Oscillopsia, 526
-- OSE Sec Oral submucous fibrosis
-- Osseous spiral lamina, I I
-- Ossicles, of middle ear. 9-10, 9f, 17—18
-- Ossicular necrosis. 85
-- Ossicular reconstruction, 36-37, 36t. 37f
-- Ossiculoplasty, 34-35
+- OSF. *See* Oral submucous fibrosis
+- Osseous spiral lamina, 11
+- Ossicles, of middle ear, 9–10, 9f, 17–18
+- Ossicular necrosis, 85
+- Ossicular reconstruction, 36–37, 36t, 37f
+- Ossiculoplasty, 34–35
 - Ossifying fibroma, 240
-- Osteoma, 34, 62Ä)3, 125t, 240, 246-247. 520f
+- Osteoma, 34, 62–63, 125t, 240, 246–247, 520f
   - in frontal sinus, 125
-- Osteomyelitis. 232-233, 232f
+- Osteomyelitis, 232–233, 232f
 - Osteotomies, 328
 - Otalgia (earache)
-  - local causes of, I •19
-  - psychogenic causes of, 15()
-  - reterred causes of, 149f, 233—234
+  - local causes of, 149
+  - psychogenic causes of, 150
+  - referred causes of, 149f, 233–234
 - Otic capsule, 526
 - Otitic hydrocephalus, 102
 - Otitis externa
   - complication of, 59
-  - diffuse. 60-61
-  - eczematous, 61-62
+  - diffuse, 60–61
+  - eczematous, 61–62
   - haemorrhagica, 60
-  - rnalignant, 61
+  - malignant, 61
   - necrotizing, 61, 525
-  - seborrhoetc. 62
-- Outis externa haemorrhagic-a, 60
-- Oldis media, 23-1. See also Chronic suppurative
-  - onus media; Mastoiditis
-  - acute necrotizang, 75
+  - seborrhoeic, 62
+- Otitis externa haemorrhagica, 60
+- Otitis media, 234. *See also* Chronic suppurative otitis media; Mastoiditis
+  - acute necrotizing, 75
   - acute suppurative, 75
     - aetiology of, 73
-    - - joutc ot Intec titin ot.
-  - complications ot
-    - Idl paralvs's and. 96
-  - factors Intlucm ing developnwnt of, 90
-    - ramal. 77, 91
-  - Intratempor.il. 91-97
-  - pathways of spread ot Infection In. 90
-  - with cilusron, 75-7,"
-  - aetiology 011 73-76
-  - clinical features Oju 76
-  - hearing tests for, 76
-  - pathogenesis of, 75
-  - treatment of, 76-'
-  - heartng loss in. 83
+- Otitis media (*Continued*)
+  - pathology and clinical features of, 73–74
+  - predisposing factors of, 73
+  - route of infection of, 73
+  - treatment of, 74–75, 75f
+  - aero-, 78
+  - complications of
+    - facial paralysis and, 96
+    - factors influencing development of, 90
+    - intracranial, 77, 91
+    - intratemporal, 91–97
+    - pathways of spread of infection in, 90
+  - with effusion, 75–77
+    - aetiology of, 75–76
+    - clinical features of, 76
+    - hearing tests for, 76
+    - pathogenesis of, 75
+    - treatment of, 76–77
+  - hearing loss in, 83
   - mucoid, 83
   - organisms in acute, 522
-  - ossicular necrosts and, 85
+  - ossicular necrosis and, 85
   - recurrent acute, 87
-  - sequelae of. 77
+    - sequelae of, 77
   - sequelae of, 91
   - syphilitic, 89
-  - tubercular, 88-89
+  - tubercular, 88–89
   - unilateral with effusion, 527
 - Otoacoustic emissions (OAEs), 32
-- Otologic. 100, 151t, 292
+- Otologic, 100, 151t, 292
 - Otomycosis, 61, 149
-- Otosclerosis, 103-106
-  - aetiology of, 103-104
+- Otosclerosis, 103–106
+  - aetiology of, 103–104
   - differential diagnosis of, 105
   - pathology of, 104
-  - signs of, 104-105
+  - signs of, 104–105
   - sites of stapedial, 526
   - symptoms of, 104
-  - treatment of, 105—106
-  - types of, 104, 104t
+  - treatment of, 105–106
+  - types of, 104, 104f
 - Ototoxic drugs, hearing loss and, 38, 39t
-- Oval window, 7, I I
+- Oval window, 7, 11
   - round window phase differential between, 18
 - Overtones, 23
-- P24 antigen assay. 439
+
+## P
+
+- P24 antigen assay, 439
 - Pachydermia laryngis, 342
 - Palatine arch, carcinoma of, 320, 320f
 - Papillary cystadenoma lymphomatosum, 275
-- Papillary thyroid carcinoma, 385—386
-- Papilloma, 123—126, 261, 317
+- Papillary thyroid carcinoma, 385–386
+- Papilloma, 125–126, 261, 317
   - inverted, 236, 237f, 524
-- Schneiderian, 236, 237f, 526
-- Squamous, 236—238, 236f
-  - adult-onset, 357
-  - juvenile, 356—357, 525
-  - transitional cell. 236
+  - Schneiderian, 236, 237f, 526
+  - Squamous, 236–238, 236f
+    - adult-onset, 357
+    - juvenile, 356–357, 525
+  - transitional cell, 236
 - Paradoxical nasal obstruction, 179
-- Paraganglioma, 128-13()
-- Paraglottic space. 332t. 33-1,
-- Paranasal sinuses. Sec also Ethmoidal sinuses;
-  - Frontal sinus; Maxillary sinus; Sinusitis;
-  - Sphenoid Sinus
-  - anatomy of, 218-220
-  - development and growth of, 220. 220t
-  - examination of, +19-450
-  - functional endoscopic surgery
-      - of. 229-230, 230f
+- Paraganglioma, 128–130
+- Paraglottic space, 332f, 334, 334f
+- Paranasal sinuses. *See also* Ethmoidal sinuses; Frontal sinus; Maxillary sinus; Sinusitis; Sphenoid sinus
+  - anatomy of, 218–220
+  - development and growth of, 220, 220t
+  - examination of, 449–450
+  - functional endoscopic surgery of, 229–230, 230f
 
 [p. 577]
 
-    - 01, r lb'ht ancl oblique til, S 12
-    - suluncnlovertn:.ll 01. 1-312
-    - iV.11crs' view 309- 610,
-- Parapharyngeal abscess. 309. 312. 31 .i-
-- Parapharyngeal Itilnours. .121,
-- Parathyoid glands. 382
-- Parotid abscess. 809, Al 51
-- Parotid gland and duct, 21 1
-- Parotidectomy incision, 39
-- Pars •l. HO
-- Pars Ilaccida. 01 tympanic men)brane. 4
-- Pars tensa, H. 70-71. 77. 79. 479
-- Permanent perlorat101i of, 81-82
-- Pars tensa. 01 tympamc membrane, 3-4. 51
-- Passavant's ridge. 283
-- Past-pointing. '18
-- Paterson-Brown-Kelly syndrome, 401. 526
-- Patulous eustachian tube. 71. 151
-- PB max. See Phonetically balanced max
-- PCR tests.
+- Paranasal sinuses (*Continued*)
+  - functions of, 221
+  - fungal infections of, 229
+  - lymphatic drainage of, 220
+  - mucocele of, 231–232, 232f
+  - mucociliary clearance of, 220–221
+  - mucous membrane of, 220
+  - neoplasms of
+    - benign, 240
+    - malignant, 240–245
+  - physiology of, 220–221
+  - risk factors associated with, 526
+  - X-ray of
+    - Caldwell view of, 510–511
+    - lateral view of, 511
+    - right and left oblique views of, 512
+    - submentovertical view of, 511–512
+    - Waters' view of, 509–510, 511f
+- Parapharyngeal abscess, 309, 312, 314–316
+- Parapharyngeal tumours, 321, 463
+- Parathyroid glands, 382
+- Parotid abscess, 309, 315t
+- Parotid gland and duct, 211
+- Parotidectomy incision, 59
+- Pars flaccida, 4, 80
+- Pars flaccida, of tympanic membrane, 4, 4f
+- Pars tensa, 3–4, 66f, 70–71, 77, 79, 479
+  - Permanent perforation of, 81–82
+- Pars tensa, of tympanic membrane, 3–4, 4f, 5f
+- Passavant's ridge, 283
+- Past-pointing, 48
+- Paterson–Brown–Kelly syndrome, 401, 526
+- Patulous eustachian tube, 71, 151
+- PB max. *See* Phonetically balanced max
+- PCR tests, 439
 - Pedunculated polyp, 353f
 - Pemberton's manoeuvre, 526
-- Pemphigus vulgaris. 256
-- Perez bacillus. 178-179
-- Perichondritis. SY, S9f
-- Perilymph. 13. 13t
-  - fistula. .54
-- Peripheral receptors. 20
-- Peritonsillar abscess. .11 1-312. 315
-- Permanent perforation, 81—82
-- Pit I GL 299, 403, 520. 321
-  - lör distant metastases. •103
-- Pctros'ljs. 9, 96-96, 23'It
-- Petrous apiotis. 95-96
-- Pharyngeal bursitis. 288
+- Pemphigus vulgaris, 256
+- Perez bacillus, 178–179
+- Perichondritis, 59, 59f
+- Perilymph, 13, 13t
+  - fistula, 54
+- Peripheral receptors, 20
+- Peritonsillar abscess, 311–312, 315
+- Permanent perforation, 81–82
+- PET-CT, 299, 403, 520–521
+  - for distant metastases, 403
+- Petrositis, 9, 95–96, 234t
+- Petrous apicitis, 95–96
+- Pharyngeal bursitis, 288
 - Pharyngeal pouch
-  - aetiology of. 324
-  - clinical features 01, 324
-  - pathology oil 324
-  - sites 01, 324f
-  - treatment of. 324
-- Pharyngeal wall. 281. 28 li
-  - lateral. carcinoma of. 320
+  - aetiology of, 324
+  - clinical features of, 324
+  - pathology of, 324
+  - sites of, 324f
+  - treatment of, 324
+- Pharyngeal wall, 281, 281f
+  - lateral, carcinoma of, 320
   - posterior
-    - earonoma of, 320.323
-    - examinatroo of. 454-455
-- Pharyngitis. - Mit-Yj2
-  - fuo»l.
-- Viral iniectaotvs SOO
-- I'hdl I ly popli.uynx; Nasopharynx;
-    - .111•,• cd max (I'll tnax), 28
-    - "117 12'1 136-1.371, 326
-- Ihnn,l, V c Auricle 58
-  - dciriopvnenl of, 1•1-15, 151
-  - discases 01, r 59
-  - auricle tratnna. 58
-  - congenital disorders. 59
-  - inllammatory disorders. 58-59
-  - exajliinatton of.
-  - nerve supply of. 5
+    - carcinoma of, 320, 323
+    - examination of, 454–455
+- Pharyngitis, 234–235
+  - acute, 300–302, 301t
+  - atrophic, 302
+  - chronic, 301–302, 302f
+  - fungal, 301
+  - keratosis, 302
+  - viral infections causing, 300–301
+- Pharyngotympanic tube. *See* Eustachian tube
+- Pharynx. *See also* Hypopharynx; Nasopharynx; Oropharynx
+  - divisions of, 282f
+  - spaces of, 282
+- Phonasthenia, 367, 367f
+- Phonation, 335
+- Phonetically balanced max (PB max), 28
+- Photodynamic therapy, 417
+- Photon beams, 424, 425f
+- Pierre-Robin sequence, 136–137t, 526
+- Pillars, examination of, 453
+- Pinna, 3. *See also* Auricle
+  - avulsion of, 58
+  - development of, 14–15, 15f
+  - diseases of, 56–59
+    - auricle trauma, 58
+    - congenital disorders, 59
+    - inflammatory disorders, 58–59
+  - examination of, 445–447
+  - nerve supply of, 5
 - Pitch, 23
 - Plasmacytoma, 239
-- Pleomorphic adenmna, 237, 275. 317
-- Plummer-Vinson syndrome, •101. 526
-- Politzer lest, 69
+- Pleomorphic adenoma, 237, 275, 317
+- Plummer–Vinson syndrome, 401, 526
+- Politzer test, 69
 - Pollution control in India, 532
 - Polychondritis, relapsing, 59
-- Polymyxin, •10, 85
+- Polymyxin, 40, 85
 - Polypectomy, 203
 - Polysomnography, 327
   - split-night, 327
 - Ponticulus, 7
-- Poor middle ear ventilation. 77
-- PORI). 37
-- Posaconazole. 184
-- Positional test. See Hallpike manoeuvre
-- Positron ennssion tontography (PET), 520
-- Postaural incision. 474,
-- Postcricoid region. carcinonta of, 322-323
-- Posterior inferior cerebellar artery syndrome (Wallenberg syndronu•), 54, 527
+- Poor middle ear ventilation, 77
+- PORP, 37
+- Posaconazole, 184
+- Positional test. *See* Hallpike manoeuvre
+- Positron emission tomography (PET), 520
+- Postaural incision, 474, 474f
+- Postcricoid region, carcinoma of, 322–323
+- Posterior inferior cerebellar artery syndrome (Wallenberg syndrome), 54, 527
 - Posterior suspensory ligament, 381
-- Postoperative antral irrigation,
-- Posturography. 61
-- Pouch ot Luschka. 526
-- Preauricular sinus. 67, 125
-- Preauricular tags or appendages. 57, 57t
-- Precancerous conditions of oral cavity. 263
-- Pre-epiglotiic space of Boyer, 332f, 33'1, 330
+- Postoperative antral irrigation, 543
+- Posturography, 51
+- Pouch of Luschka, 526
+- Preauricular sinus, 57, 57f, 125
+- Preauricular tags or appendages, 57, 57f
+- Precancerous conditions of oral cavity, 265
+- Pre-epiglottic space of Boyer, 332f, 334, 334f
 - Pregnancy
   - granuloma, 262
   - rhinitis, 199
 - Prelaryngeal nodes, 461
-- Preoperaljvc open biopsy, 526
-- Presbycusis. 43
+- Preoperative open biopsy, 526
+- Presbycusis, 43
 - Pretracheal nodes, 461
 - Primary spaces, 309
-  - subbngual, 309
+  - sublingual, 309
   - submandibular, 309
-  - submetual. uj9
-- Processus cochlearlformis,
-- Prolonged steroid therap)' 18-1
+  - submental, 309
+- Processus cochleariformis, 7
+- Prolonged steroid therapy, 184
 - Prominent ear, 57
-- Promontory. 7
-- Prool puncture. See Antral lavage
-- Provtosi5. 240—250
-  - aetiology of. 241-249
-    - INDEX
-- Proptosis
-  - evaluation 01, 2•19
-  - lateral displnemcnt of eyeball. 247f
-  - managenwnt of. 249
-  - mcdl.ll displacement of eye. 2'18f
-  - prosthesis. 37. 37f
-- Protease Inhibitors. 440
-- Protection against environmental radiation, 534t
-- Proteus 178-179
+- Promontory, 7
+- Proof puncture. *See* Antral lavage
+- Proptosis, 246–250
+  - aetiology of, 247–249
+- Proptosis (*Continued*)
+  - evaluation of, 249
+  - lateral displacement of eyeball, 247f
+  - management of, 249
+  - medial displacement of eye, 248f
+- Prosthesis, 37, 37f
+- Protease inhibitors, 440
+- Protection against environmental radiation, 534
+- *Proteus mirabilis*, 178–179
 - Proton therapy, 429
-- Prussak's space, 326
-- Psarnrnoma bodies. 526
+- Prussak's space, 526
+- Psammoma bodies, 526
 - Psychogenic vertigo, 55
 - Pterygopalatine fossa, 218
-  - posterior wall 218
-- Puberphonta. 367
-- Pure tone. 23
-- Pure tone audiometry. 27, 27f, 104. 121-122. 12 If
+  - posterior wall of, 218
+- Puberphonia, 367
+- Pure tone, 23
+- Pure tone audiometry, 27, 27f, 104, 121–122, 121f
 - Pus culture, 82
-- Pyogenic granuloma. 261. 262f
-- Pyriform sinus. carcinoma of, 322
-- Quadrangular cartilage. 1 55
+- Pyogenic granuloma, 261, 262f
+- Pyriform sinus, carcinoma of, 322
+
+## Q
+
+- Quadrangular cartilage, 155
 - Quadrilateral cartilage, 155
 - Quinine, 39
-- Quinolones. 61
-- Quinsy. See Peritonsillar abscess
-- Rad, 5M
-- Radiation. 424. See also Radiotherapy
-  - cancer treatment modes of, '131 t
-  - cyber knife stereotactic, 134, '129
-  - dose. 429
-  - infection prevention for. 432
-  - hazards Of, 534
-  - ionizing, •124
-  - manmade, 333
+- Quinolones, 61
+- Quinsy. *See* Peritonsillar abscess
+
+## R
+
+- Rad, 534
+- Radiation, 424. *See also* Radiotherapy
+  - cancer treatment modes of, 431t
+  - cyber knife stereotactic, 134, 429
+  - dose, 429
+  - infection prevention for, 432
+  - hazards of, 534
+  - ionizing, 424
+  - manmade, 533
   - natural, 533
-- Nonionizing, 424
+  - Nonionizing, 424
   - nutrition and, 432
-  - oral cavity care with. 432
+  - oral cavity care with, 432
   - particle, 424
   - postoperative, 427
-  - preoperative, •126-427
-  - protection against environmental.
-  - side
-      - .
-  - skin care with. •1 32
-  - types oi beams. 424.4251
-    - electron, •124
-    - particle. 424
-    - photon. '124
-- Radioactive material, '129-430
-- Radioallergosorbent test (RASI). 196
-- Radiofrequency surgery in ENT, 417-418
-- Radiological test. 70
-- Radioprote•tors, 426
-- Radiosensitisers. •126
-  - chemotherapeutic drugs 426
-  - hypoxic cell sensitisers. 426
-  - radiation fractionation, •126
-  - reduced hypoxia. 426
-- Radiotherapy I -34. 295. See also Radiation
-  - chemotherapy combined with, 244-245
-  - complications of. 74.811, 432t
+  - preoperative, 426–427
+  - protection against environmental, 534
+  - side effects, 431, 432t
+  - skin care with, 432
+  - types of beams, 424, 425f
+    - electron, 424
+    - particle, 424
+    - photon, 424
+- Radioactive material, 429–430
+- Radioallergosorbent test (RAST), 196
+- Radiofrequency surgery in ENT, 417–418
+- Radiological test, 70
+- Radioprotectors, 426
+- Radiosensitisers, 426
+  - chemotherapeutic drugs, 426
+  - hypoxic cell sensitisers, 426
+  - radiation fractionation, 426
+  - reduced hypoxia, 426
+- Radiotherapy, 134, 295. *See also* Radiation
+  - chemotherapy combined with, 244–245
+  - complications of, 74, 81t, 432t
   - conformal, 298
-  - curative. 363
+  - curative, 363
 
 [p. 578]
 
-    - INDEX
-- Radiotherapy (Continued)
-  - definitive. 426
-  - dose and fractionation. 429
-  - head and neck cancer, indications in, 426-428
-  - intensity modulated, 428-429
+- Radiotherapy (*Continued*)
+  - definitive, 426
+  - dose and fractionation, 429
+  - head and neck cancer, indications in, 426–428
+  - intensity modulated, 428–429
   - mechanism of action, 424
   - for palliation, 319, 427
   - patient care during, 432
-  - haemopoetic system, care of, 432
-  - hospital admission, 432
-  - infections, care of, 432
-  - nutrition., care of, 432
-  - oral cavity and dentition, 432
-  - psychological and emotional
-    - counseling, 432
-  - skin care. 432
-  - planning, 427-428, 428f
+    - haemopoetic system, care of, 432
+    - hospital admission, 432
+    - infections, care of, 432
+    - nutrition., care of, 432
+    - oral cavity and dentition, 432
+    - psychological and emotional counseling, 432
+    - skin care, 432
+  - planning, 427–428, 428f
   - postoperative, 427
-  - advantages, 427
-  - disadvantages, 427
-  - preoperative, 426—427
-  - advantages, 426
-  - disadvantages, 426—427
-  - surgery and, 427—428
-  - techniques, 427—428
-  - adaptive radiotherapy, 429
-  - conventional radiation therapy, 428
-  - image-guided radiation therapy, 429
-  - intensity-modulated radiation therapy, 428-429
-  - stereotactic body radiation therapy, 429
-  - stereotactic radiosurgery, 429
-  - three-dimensional conformal radiation
-    - therapy, 428
+    - advantages, 427
+    - disadvantages, 427
+  - preoperative, 426–427
+    - advantages, 426
+    - disadvantages, 426–427
+  - surgery and, 427–428
+  - techniques, 427–428
+    - adaptive radiotherapy, 429
+    - conventional radiation therapy, 428
+    - image-guided radiation therapy, 429
+    - intensity-modulated radiation therapy, 428–429
+    - stereotactic body radiation therapy, 429
+    - stereotactic radiosurgery, 429
+    - three-dimensional conformal radiation therapy, 428
   - treatment machines, 429
 - Raised intracranial tension, 98, 133
-- Ramsay-Hunt syndrome. See Herpes zoster oticus
+- Ramsay–Hunt syndrome. *See* Herpes zoster oticus
 - Ranula, 263, 263f
   - plunging, 463
-- Rapid antigen test. 177
-- RAST See Radioallergosorbent test
-- Rathke•s pouch. 283, 526
-- RDI. See Respiratory disturbance Index
-- Reactive group, 61-62
-  - eczematous otitis externa, 61-62
+- Rapid antigen test, 177
+- RAST. *See* Radioallergosorbent test
+- Rathke's pouch, 283, 526
+- RDI. *See* Respiratory disturbance index
+- Reactive group, 61–62
+  - eczematous otitis externa, 61–62
   - seborrhoeic otitis externa, 62
   - neurodermatitis, 62
 - Recruitment, 30, 222f, 526
-- Recurrent laryngeal nerve, 348-349, 361
+- Recurrent laryngeal nerve, 348–349, 361
 - Regenerative nodule, 384, 389
-- Remke's space, 334
+- Reinke's space, 334
   - oedema of, 342
-- REM. 534
+- REM, 534
 - REM sleep, 325, 326, 327t
 - Respiration, 162, 335
-- Respiratory disturbance Index (RDJ), 325
+- Respiratory disturbance index (RDI), 325
 - Retracted tympanic membrane, 65, 82f, 195, 287
 - Retrocochlear lesions, 121
   - diagnosis of, 121
-- Retromolar trigone, 253, 253f. 426, 452
-  - examination of, 451-452
-- Retroorbital pain, 95, 245
-  - petrosrtis. feature of, 95
-- Retropharyngeal abscess. 312-314, 312.1
-  - acute 31 1, 313.316
-  - chronic, 3
-- Retr€TharyogeaJ nodes. 297/
-- Rhabdqrnycnarcotna. J3j. 131 f, 239, 248
+- Retromolar trigone, 253, 253f, 426, 452
+  - examination of, 451–452
+- Retro-orbital pain, 95, 245
+  - petrositis, feature of, 95
+- Retropharyngeal abscess, 312–314, 312f
+  - acute, 311, 313, 316
+  - chronic, 313–314
+- Retropharyngeal nodes, 297f
+- Rhabdomyosarcoma, 131, 131f, 239, 248
 - Rhinitis
-  - acute, 176-177
-  - bactcriai. 177
-  - irritative. 177
-  - viral. 176-177
+  - acute, 176–177
+    - bacterial, 177
+    - irritative, 177
+    - viral, 176–177
   - allergic
-  - acciology of. 194
-  - clinical features of, 19-1—195
-  - complications of, 196
-  - diagnosis and classification of, 196. 196t
-  - investigations on. 196
-  - pathogenesis of, 194
-  - treatment for, 196-197
-  - atrophic. 178-180
-  - medical treatment for. 179
-  - primary, 178-180
-  - secondary, 180
-  - surgery for, 179-180
-  - unilateral, 180
+    - aetiology of, 194
+    - clinical features of, 194–195
+    - complications of, 196
+    - diagnosis and classification of, 196, 196t
+    - investigations on, 196
+    - pathogenesis of, 194
+    - treatment for, 196–197
+  - atrophic, 178–180
+    - medical treatment for, 179
+    - primary, 178–180
+    - secondary, 180
+    - surgery for, 179–180
+    - unilateral, 180
   - caseosa, 180
-  - chronic, 177-180
-  - hypertrophic, 178
-  - simple, 177-178
+  - chronic, 177–180
+    - hypertrophic, 178
+    - simple, 177–178
   - drug-induced, 199
   - emotional, 199
   - gustatory, 199
@@ -1334,64 +1347,66 @@
 - Rhinoscleroma, 180, 182f, 526
 - Rhinoscopy
   - anterior, 448, 448f, 450
-  - posterior, 448—449, 448f
+  - posterior, 448–449, 448f
 - Rhinosinusitis, chronic, 201
-- Rhinosporidiosis, 185-186, 448
+- Rhinosporidiosis, 185–186, 448
 - Rhinosporidium seeberi, 185
 - Rima glottidis, 334, 334f
 - Ringertz tumour, 236, 524
 - Rinne test, 26, 27t
-- RLN triangle, 382-383
-- Rodent ulcer. See Basal cell carcinoma
-- Roll over phenomenon, 121 t
+- RLN triangle, 382–383
+- Rodent ulcer. *See* Basal cell carcinoma
+- Roll over phenomenon, 121t
 - Romberg test, 48
-- Rosen's incision, 473-474, 474f
+- Rosen's incision, 473–474, 474f
 - Rose's position, 189, 504f
 - Rotation test, 22f
-- Round window. 18
+- Round window, 18
   - oval window phase differential between, 18
 - Round window membrane, 12f, 76, 124f, 147
 - Rouviere node, 457
-- RT.PCR test, 177
+- RT-PCR test, 177
 - Russell bodies, 181, 526
-  - s
+
+## S
+
 - Saccharine test, 70
-- Saccular cysts. 355
-- SaccÄ11e, J l. 21-22, 50-51, 103, 119, 333
+- Saccular cysts, 355
+- Saccule, 11, 21–22, 50–51, 103, 119, 333
 - Sacculotomy, 124
 - Saddle nose, 165, 166f
-- Salicylates. 39, But, i95f
+- Salicylates, 39, 39t, 195f
 - Salivary glands
-  - acute suppurative parotitis and, 271-272. 272f
-  - calculi of. 273
-  - chronic recurrent sialadenitis and. 272
-  - granulomatous diseases of. 181
-  - haemangiomas of. 261, 262f
+  - acute suppurative parotitis and, 271–272, 272f
+  - calculi of, 273
+  - chronic recurrent sialadenitis and, 272
+  - granulomatous diseases of, 181
+  - haemangiomas of, 261, 262f
   - mumps in, 271
-  - stalcctasis and. 272
-- Sjogren's syndrome and. 272, 273-274
+  - sialectasis and, 272
+  - Sjogren's syndrome and, 272, 273–274
   - tumours of
-    - benign, 275-276, 275t
-    - malignant. 275t, 276-277
+    - benign, 275–276, 275t
+    - malignant, 275t, 276–277
     - minor, 275, 276
-- Samter's triad, 201.228
+- Samter's triad, 201, 228
 - Sarcoidosis, 272
 - Satyr ear, 57
 - Scarpa's ganglion, 20
 - Schatzki's ring, 402
-- Schaumann's bodies. 526
+- Schaumann's bodies, 526
 - Scheibe dysplasia, 135
-- Schirmer test, 116-117
+- Schirmer test, 116–117
 - Schneiderian papilloma, 236, 237f
 - Schwabach's test, 26, 27t
 - Schwann cells, 128, 132, 237, 262, 357, 430
 - Schwannoma of the facial nerve, 129
 - Schwannoma, 147, 237
 - Schwartz sign, 104
-- Scleroderma, 273-274, 401
+- Scleroderma, 273–274, 401
 - Sclerotic mastoid cells, 85, 86
-- Screamer's nodes, 352-353
-- Scutum, 4f, 6-7
+- Screamer's nodes, 352–353
+- Scutum, 4f, 6–7
 - Sebaceous adenoma, 127
 - Sebaceous cyst, 93, 125
 - Secondary haemorrhage, 506
@@ -1399,147 +1414,147 @@
   - masseteric, 309
   - pterygomandibular, 309
   - temporal, 309
-- Secondary tympanic membrane, 6, I I -12f
-- Semicircular canals, I I
+- Secondary tympanic membrane, 6, 11–12f
+- Semicircular canals, 11
   - malformations of, 135
 - Semicircular ducts, 13, 103, 135
 - Sensation level (SL), 24
-  - septal abscess, 155, 168, 170, 174, 174f
-  - septal cartilage, 155, 165, 170, 488f, 489
-- Septal haematoma, 173-174, 173f
-- Septoplasty, 173, 489-491
+- Septal abscess, 155, 168, 170, 174, 174f
+- Septal cartilage, 155, 165, 170, 488f, 489
+- Septal haematoma, 173–174, 173f
+- Septoplasty, 173, 489–491
   - indications for, 489
-  - postoperative care for, 489-490
+  - postoperative care for, 489–490
   - postoperative complications with, 491
   - technique for, 489
-- Septum of nose. See Nasal septum
-- Short increment sensitivity index test (SISI test), 30-31
+- Septum of nose. *See* Nasal septum
+- Short increment sensitivity index test (SISI test), 30–31
 - Sialadenitis, chronic recurrent, 272
 - Sialectasis, 272
 - Sialendoscopy, 274
-- Sicca syndrome, 273-274
+- Sicca syndrome, 273–274
 - Sievert, 534
 - Sigmoid sinus thrombophlebitis, 98
-- Singer's nodes, 352—353
-- Sinus of Morgagni, 28 If, 283
+- Singer's nodes, 352–353
+- Sinus of Morgagni, 281f, 283
 - Sinus tympani, 7
 - Sinusitis
-  - acute, 205.224-225
+  - acute, 205, 224–225
     - aetiology of, 225
 
 [p. 579]
 
-- Sinusius (Continued)
-  - bacterial, "2-223
-  - ethmoid,
-  - frontal, 223, 225f
-  - fulnunant lungal, 229
-  - maxillary 286
-  - sphenoid, 225
-  - trephination in. 225, 225t-
-  - allerguc fungal. 201.2271, 229
-  - chromc
-    - diagnosis of. 227-228
-    - Invasive, 229
-    - pathophysiologv of. 22 t, 2: 9-2 A)
-    - surgery tot, 229-
-    - treatment of. 228
-  - complications of, 231t, 231t
-    - descending jntecaon• 2 u- tocal infeclior.s, 233
-    - intracram.ml. 233-234
-    - local. 231-283, 231t
-    - orbital, 232f, 223
-  - fulminant tungai, 229
-    - fungal, 229, 438
-    - noninvasive forms ot, 525
+- Sinusitis (*Continued*)
+    - bacterial, 222–223
+    - ethmoid, 224
+    - frontal, 223, 225f
+    - fulminant fungal, 229
+    - maxillary, 286
+    - sphenoid, 225
+    - trephination in, 225, 225f
+  - allergic fungal, 201, 227f, 229
+  - chronic
+    - diagnosis of, 227–228
+    - invasive, 229
+    - pathophysiology of, 227f, 229–230
+    - surgery for, 229–230
+    - treatment of, 228
+  - complications of, 231f, 231t
+    - descending infections, 234–235
+    - focal infections, 235
+    - intracranial, 233–234
+    - local, 231–233, 231t
+    - orbital, 232f, 233
+  - fulminant fungal, 229
+  - fungal, 229, 438
+    - noninvasive forms of, 525
 - Sipple syndrome, 387t
-- SISI test. See Short increment sensitivity index test
+- SISI test. *See* Short increment sensitivity index test
 - Site of obstruction, 172, 346
   - attic, 172
-    - choanal, 172
-    - in the nose, 172
-    - nasal valve, 172
-    - turbinal, 172
-    - vestibular, 172
-- Sjogren's symdrome, 273-274
-- SL See Sensation level
-- Sleep apnoea, 325—328
-  - clinical evaluation of case of, 326-328
-    - non-REM sleep, 326, 327t
-    - obstructive
+  - choanal, 172
+  - in the nose, 172
+  - nasal valve, 172
+  - turbinal, 172
+  - vestibular, 172
+- Sjogren's syndrome, 273–274
+- SL. *See* Sensation level
+- Sleep apnoea, 325–328
+  - clinical evaluation of case of, 326–328
+  - non-REM sleep, 326, 327t
+  - obstructive
     - consequences of, 326t
     - management of, 328t
     - pathophysiology of, 326
-    - REM sleep, 326, 327t
-- Sleep efficiency, 325—328
+  - REM sleep, 326, 327t
+- Sleep efficiency, 325–328
 - Sluder's neuralgia, 526
 - Smell disorders, 164
 - Smoking
   - hazards of, 530
-- SMR operation. See Submucous resection
-  - operation
-- Snoring, 325—328
+- SMR operation. *See* Submucous resection operation
+- Snoring, 325–328
 - Sodium cromoglycate, 197
 - Sodium stibogluconate, 187
-- Soft palate, examination of, 259, 259f, 453—454
-- Solid angle. 526
-- Solitary fibrous tumour, 262-263
+- Soft palate, examination of, 259, 259f, 453–454
+- Solid angle, 526
+- Solitary fibrous tumour, 262–263
 - Sonotubometry, 70
-- Sound. 23
+- Sound, 23
   - complex, 23
-    - conduction of, 24
-    - intensity of, 23-24
+  - conduction of, 24
+  - intensity of, 23–24
 - Sound level meter, 24
 - Sound pressure level (SPL), 24
 - Sources of pollution, 532
 - Space of Boyer, 334
-- Speech audiometry, 27-28, 105, 121, 139
+- Speech audiometry, 27–28, 105, 121, 139
 - Speech conversation, 148
-- Speech discrimination score, 28. 461, 121t
-- Speech disorders, 366-368
-- Speech frequencies,
-- Speech reading. 4.3,
+- Speech discrimination score, 28, 46t, 121t
+- Speech disorders, 366–368
+- Speech frequencies, 24
+- Speech reading, 43, 148
 - Speech reception threshold (SRT), 27
-- Sphcnqu•thmoidal recess, 159
-  - sphenoid 139, 192, 192f, 450
-    - malignant neoplasms 011 238-239
-    - mucocillary clearance of, 220-221
-- Sphenoidotomy, 229, 495-496
-- SPIA Sec Sound pressure level
-- Spread of tumour, 131, 289-295
+- Sphenoethmoidal recess, 159
+- Sphenoid sinus, 159, 192, 192f, 450
+  - malignant neoplasms of, 238–239
+  - mucociliary clearance of, 220–221
+- Sphenoidotomy, 229, 495–496
+- SPL. *See* Sound pressure level
+- Spread of tumour, 131, 289–295
   - fissures and foramina, 289
-  - loramen rotundum, 289
+  - foramen rotundum, 289
   - greater wing of sphenoid, 289
-  - Inferior orbital fissure, 289
+  - inferior orbital fissure, 289
   - infiltrating and destroying bone, 289
   - nose and nasopharynx, 289
   - palatovaginal canal, 289
   - root of pterygoid, 289
   - vidian canal, 289
-- Squamous cell carcinoma, 125t, 126f, 127, 167, 24 If, 259, 266, 267f, 277f, 319f, 320f
-- Squamous papilloma, 236—238, 236f, 356-357
+- Squamous cell carcinoma, 125t, 126f, 127, 167, 241f, 259, 266, 267f, 277f, 319f, 320f
+- Squamous papilloma, 236–238, 236f, 356–357
   - adult-onset, 357
-  - juvenile, 356—357
-- SRT. See Speech reception threshold
-- SSNHL. See Sudden sensorineural hearing loss
+  - juvenile, 356–357
+- SRT. *See* Speech reception threshold
+- SSNHL. *See* Sudden sensorineural hearing loss
 - Stages of retraction pockets, 86
 - Stahl's ear, 57
 - Stapedectomy, 34, 105, 106f
 - Stapedial muscle paralysis, 526
-- Stapedius, IO
-- Stapes, 9f, IO
-- Staphylococci, 60, 178—179
+- Stapedius, 10
+- Stapes, 9f, 10
+- Staphylococci, 60, 178–179
 - Steeple sign, 339t
-- Stenosis, 64-65, 168, 325, 344
+- Stenosis, 64–65, 168, 325, 344
 - Stenosis, of nares, 168, 169f
 - Sternomastoid tumour, 466
-- Stickler syndrome, 136—137t
+- Stickler syndrome, 136–137t
 - Strap muscles, 382
-- Streptococci, 178—179
-- Stridor, 313, 344-346
+- Streptococci, 178–179
+- Stridor, 313, 344–346
   - aetiology of, 345
   - investigations of, 346
-  - management of, 345—346
+  - management of, 345–346
   - physical examination of, 346
   - treatment of, 346
   - types of, 345f
@@ -1550,7 +1565,7 @@
   - infection of, 58
 - Subglottic space, 333
   - congenital stenosis of, 344
-  - haemangioma of, 344—345
+  - haemangioma of, 344–345
 - Subiculum, 7, 7f
 - Sublingual nodes, 457
 - Submandibular salivary flow test, 117
@@ -1560,16 +1575,15 @@
   - Alloderm, 180
   - Cymetra, 180
 - Submucous resection operation (SMR-operation), 173, 210
-  - complications with, '188
+  - complications with, 488
   - for epistaxis, 487
-    - INDEX
-- Submucous resection operation (Continued)
-  - indications for,
-  - postoperative care for, 487-488
+- Submucous resection operation (*Continued*)
+  - indications for, 487
+  - postoperative care for, 487–488
   - present status of, 488
   - steps of, 487
-- Subperiosteal abscess. 74, 92, 93, 232, 233
-- Sudden sensorineural hearing loss (SSNHL), 38,418
+- Subperiosteal abscess, 74, 92, 93, 232, 233
+- Sudden sensorineural hearing loss (SSNHL), 38, 418
 - Sulcus vocalis, 355, 455
 - Summating potential (SP), 19, 121
 - Superior canal dehiscence, 51
@@ -1578,332 +1592,362 @@
 - Superior scc, 7f
 - Superior turbinate, 450, 492
 - Supporting cell, 16, 20f
-- Suppurative parotitis, acute, 271-272, 272f
+- Suppurative parotitis, acute, 271–272, 272f
 - Supramastoid crest, 7, 8f
 - Suprameatal triangle, 8f
 - Supraorbital ridge fractures, 212
 - Supratip depression, 155, 166f, 488f, 490t
 - Sustentacular cells, 128, 464f
-- Swallowing phases, oesophagus and, 395-398
-  - See also Dysphagia
+- Swallowing phases, oesophagus and, 395–398. *See also* Dysphagia
 - Sympathomimetic drugs, 301
-- Synkinesis, Ill, 113
-- Syphilis, 54, 182-183
+- Synkinesis, 111, 113
+- Syphilis, 54, 182–183
   - nasal, 182
 - Syringing, of ear, 63
-- TINK-cell Lymphoma, 187—188
+
+## T
+
+- T/NK-cell Lymphoma, 187–188
 - Taste test, 117
-- T-cell lymphoma, 187—188
-- TDDs. See Telecommunication devices for deaf
+- T-cell lymphoma, 187–188
+- TDDs. *See* Telecommunication devices for deaf
 - Tears of tympanic membrane, 66f
 - Technetium 99 bone scan, 61
 - Tectorial membrane, 16, 16f, 18
 - Teeth
   - examination of, 452
   - radiation and care of, 431
-- Tegmen antri, 6, 7—8, 477
+- Tegmen antri, 6, 7–8, 477
 - Telecommunication devices for deaf (TDDs), 148
-- Temporal bone, 84, 91, 114-115, 314f, 431t, 509
-  - cut section of, II-12f
+- Temporal bone, 84, 91, 114–115, 314f, 431t, 509
+  - cut section of, 11–12f
   - CT scan, 84
-- Temporal bone fractures, 114—115
+- Temporal bone fractures, 114–115
   - facial paralysis from, 114, 116
-  - X-ray of Law's view of, 509, 510f
-  - Schuller's view of, 509
-  - Stenver's view of, 509
-  - submentovertical view of, 509
-  - Towne's view of, 509
-  - transorbital view Of, 509, 510f
-- Temporal line, 81, 477
+  - X-ray of
+    - Law's view of, 509, 510f
+    - Schuller's view of, 509
+    - Stenver's view of, 509
+    - submentovertical view of, 509
+    - Towne's view of, 509
+    - transorbital view of, 509, 510f
+- Temporal line, 8f, 477
 - Tensor tympani, 6f, 10, 151
-- T ESPAL See Transnasal endoscopic-sphenopala- tine artery ligation
+- TESPAL. *See* Transnasal endoscopic-sphenopalatine artery ligation
 - Therapeutic agents, 541, 543
-- Therapeutics in ENT, 541-544
+- Therapeutics in ENT, 541–544
   - ear, 541
-  - how to use ear drops, 5'11
-  - in infant, 541
-  - in child, 5-11
+  - how to use ear drops, 541
+    - in infant, 541
+    - in child, 541
   - nasal irrigations, 543
   - nasal sprays, 542
   - postoperative antral irrigation, 543
 
 [p. 580]
 
-- -Illermal shank. 422
-- 'I horntvaldts 28.2 -A. 288
-- •Ihreshold lone decay test, Al
-- •I hroat. See' Ear, nose and throat
-- Thynlic cyst. 1
-- •Ihyroglossal duct cyst. '161
-- 'I hyrold cyst, 389, 389f
-- Illyrold gland. 379-394. 381 i
-  - anatomy OIL 78 i -383, 38 If
-  - terres of 1 3S2
-  - benign disorders of, 381-385
-  - capsules of. 381
-  - lymphatic drainage of, 382. 382f
-  - I'mlphoma of. 388
-  - malignant disorders of. 385-388
-  - metastases of. 388
-  - physiology of. 383-384
+- Therapeutics in ENT (*Continued*)
+  - nose, 542
+    - tropical medication for, 542
+  - how to use nasal drops, 542
+- Thermal shock, 422
+- Thornwaldt's disease, 282–283, 288
+- Threshold tone decay test, 31
+- Throat. *See* Ear, nose and throat
+- Thymic cyst, 461
+- Thyroglossal duct cyst, 461, 462f
+- Thyroid cyst, 389, 389f
+- Thyroid gland, 379–394, 381f
+  - anatomy of, 381–383, 381f
+  - arteries of, 382
+  - benign disorders of, 384–385
+  - capsules of, 381
+  - lymphatic drainage of, 382, 382f
+  - lymphoma of, 388
+  - malignant disorders of, 385–388
+  - metastases of, 388
+  - physiology of, 383–384
   - surgery
-  - indications for. 390-391
-  - preoperative work-up for, 391
-  - steps for, 392-393
-  - types of, 392t
+    - indications for, 390–391
+    - preoperative work-up for, 391
+    - steps for, 392–393
+    - types of, 392t
   - veins of, 382
-  - lhyrojd nodule
-  - evaluation of, 39(), 39 If
-  - management of, 389-390, 39 If
+- Thyroid nodule
+  - evaluation of, 390, 391f
+  - management of, 389–390, 391f
 - Ticarcillin, 61
-- Tinnitus. 120. 151-152
-  - causes of. 151, 151t
+- Tinnitus, 120, 151–152
+  - causes of, 151, 151t
   - instrument for, 152
-  - objective. 151
+  - objective, 151
   - retraining therapy, 152
-  - sut»ective, 1.51
+  - subjective, 151
   - treatment of, 152
-  - types of, 16-17
-- 'lissue destruction, mechanism of, '122
-- Tltanium prosthesis, 37f
+  - types of, 16–17
+- Tissue destruction, mechanism of, 422
+- Titanium prosthesis, 37f
 - Tobacco
   - how to quit, 530
-- •lone decay. 527
-- Tongue, 266-267
-    - of, 266267, 267f. 268t
-  - at base of tongue. '162f
-  - fissured. 257
-  - geographical, 267. 267t-
-  - hairy, 237
-  - mtscellaneous lesions of, 257-258
-  - tie, 237, 257f
-- Tonsillar cvst, 308
-- Tonsillar fossa, 314. 315-316. 319-320
+- Tone decay, 527
+- Tongue, 266–267
+  - carcinoma of, 266–267, 267f, 268t
+    - at base of tongue, 462f
+  - fissured, 257
+  - geographical, 257, 257f
+  - hairy, 257
+  - miscellaneous lesions of, 257–258
+  - tie, 257, 257f
+- Tonsillar cyst, 308
+- Tonsillar fossa, 314, 315–316, 319–320
 - Tonsillectomy
-  - anaesthesia fur, 503
-  - ccnnplications with. 506
-  - contratndacaltoccs for. 303
-  - indications for. 5t)3
-  - posiltoti for, 504t
-  - postoperative cure for,
-- Steps for,
-  - techntques Lyr, SOif
-  - vote
-    - Ät•ology of. 303
-    - conjphca'u•as
-    - differentia' dugooxis of.
-    - svmpt"tns of, of. 30- chrome; I)
-    - _
-    - membranous. .106
-  - 'Ionslllollths, Tonsillotomi' 503
-  - Tonsils
-    - eandlddl Infection of, 306
-    - carcinoma of, 319-32(), 319/
-    - examination of, 308
-    - lingual, diseases 011 308
-    - palatine
-    - anatomy of. 303-304
-    - function of, 303-304
-  - Topical ear drops, '10, 60, 100
-  - TORP. 37
-  - Torus, 261
-  - Toxic shock syndrome. 208
-  - Toynbee's test, 70
-  - Tracheal foreign body, 375
-  - Tracheobronchitis, 235
-  - Tracheo-oesophageal speech. 365
-  - Tracheostomy, 369-374
-  - complications in, 372—373
+  - anaesthesia for, 503
+  - complications with, 506
+  - contraindications for, 503
+  - indications for, 503
+  - position for, 503, 504f
+  - postoperative care for, 505
+  - steps for, 503–504
+  - techniques for, 505t
+- Tonsillitis, 503
+  - acute
+    - aetiology of, 305
+    - complications of, 306
+    - differential diagnosis of, 306
+- Tonsillitis (*Continued*)
+    - signs of, 305
+    - symptoms of, 305
+    - treatment of, 305
+    - types of, 307
+  - chronic, 307–308
+  - membranous, 306
+- Tonsilloliths, 308
+- Tonsillotomy, 505
+- Tonsils
+  - candidal infection of, 306
+  - carcinoma of, 319–320, 319f
+  - examination of, 308
+  - lingual, diseases of, 308
+  - palatine
+    - anatomy of, 303–304
+    - function of, 303–304
+- Topical ear drops, 40, 60, 100
+- TORP, 37
+- Torus, 261
+- Toxic shock syndrome, 208
+- Toynbee's test, 70
+- Tracheal foreign body, 375
+- Tracheobronchitis, 235
+- Tracheo-oesophageal speech, 365
+- Tracheostomy, 369–374
+  - complications in, 372–373
   - elective, 369
-  - emergency, 369, 373-374
+  - emergency, 369, 373–374
   - functions of, 369
-  - Indications of, 369, 37()t
+  - indications of, 369, 370t
   - in infants and children, 371, 371t
-  - minis 373
-  - operation steps in. 370-371
+  - mini, 373
+  - operation steps in, 370–371
   - percutaneous dilatational, 374
-  - permanent, 369-370
+  - permanent, 369–370
   - postoperative care after, 372
-  - technique for. 370
-  - types of, 369-370
+  - technique for, 370
+  - types of, 369–370
 - Tracheostomy tube
-  - for adults, 539-5-10
+  - for adults, 539–540
   - care of, 372
-  - classification of, 5•10
-  - cuffed. 539
-  - Fuller •s, 540
-  - Jackson's, 54()
-  - Site G 381,
-- "l ransantral 203-20-1
-- Cranslttonal cell papi110J11a, 2.36
-- Transnasal endoscopic sphenopalatine artery
-  - ligation (TESPAL), 210
+  - classification of, 540
+  - cuffed, 539
+  - Fuller's, 540
+  - Jackson's, 540
+  - size of, 538t, 541
+- Transantral ethmoidectomy, 203–204
+- Transitional cell papilloma, 236
+- Transnasal endoscopic sphenopalatine artery ligation (TESPAL), 210
 - Transtracheal jet ventilation, 373
 - Traumatic perforation, 174
-- Traumatic ulcer. 255
-- Trautmann's triangle, '176f
-- Treacheræollins syndrome, 136—137t
+- Traumatic ulcer, 255
+- Trautmann's triangle, 476f
+- Treacher-Collins syndrome, 136–137t
 - Treatment machines, 429
-- Trismus, 214, 242.259.265. 297f, 310
-- Troncc syndrome, 527
-- True vocal cords, 333-33'1
+- Trismus, 214, 242, 259, 265, 297f, 310
+- Trotter syndrome, 527
+- True vocal cords, 333–334
 - Tubal tonsil, 282f
-- Tubercular lymph nodes. 465, 465/
-- Tuberculosjs. of nose, 181
-- Jübotympanic disease, 81 - 82
-  - of middle ear, 81-82
-- Tulljo phenomenon, 5,27
-- "IUnurlon's otolithic crisis. 122
-- 'Jillilng jork tests. 26-27. 261, 271
-    - d' -cases ot
-    - ,nanun.ltl'jn
-    - nerve supplv of. G
-    - normal. •If
-    - pars Otl 4, 4t- pars tensa Of. ;-4, 4f
-  - perforations oil 66
+- Tubercular lymph nodes, 465, 465f
+- Tuberculosis, of nose, 181
+- Tubotympanic disease, 81–82
+  - of middle ear, 81–82
+- Tullio phenomenon, 527
+- Tumarkin's otolithic crisis, 122
+- Tuning fork tests, 26–27, 26f, 27t
+- Tunnel of Corti, 16
+- Tympanic membrane, 3–5, 124, 527. *See also* Myringoplasty
+  - atrophic, 66
+  - development of, 15f
+  - diseases of, 65–66
+  - examination of, 120–121, 446
+  - layers of, 5
+  - nerve supply of, 5
+  - normal, 4f
+  - pars flaccida of, 4, 4f
+  - pars tensa of, 3–4, 4f
+  - perforations of, 66
   - procedures for closure of, 481
-  - retracted. 65
+  - retracted, 65
   - retraction pockets and atelectasis in, 66
-  - splintage of. 481
-  - traumatic rupture of. 65—66
+  - splintage of, 481
+  - traumatic rupture of, 65–66
   - tympanosclerosis of, 66
-  - Tympanic plexus. 7f, JO
-  - Tympanometry, 28-30, 70, 105. 1 17
+- Tympanic plexus, 7f, 10
+- Tympanometry, 28–30, 70, 105, 117
 - Tympanoplasty
   - with mastoidectomy, 473
-  - without mastoidectomy, •173
+  - without mastoidectomy, 473
   - principles of, 35
   - types of, 35
 - Tympanosclerosis, 35t, 66, 77, 82
+
+## U
+
 - Uncinate process, 157
 - Uncinectomy, 495
 - Uncontrolled diabetes, 184
 - Undifferentiated carcinoma, 276
 - Universal immunization programme, 177
-- UPP. See Uvulopalatoplasty
-- Upper horizontal chain nodes, 456-457
-- Usher syndrome, 136-137t
-- Utricle, 13, 21-22
+- UPP. *See* Uvulopalatoplasty
+- Upper horizontal chain nodes, 456–457
+- Usher syndrome, 136–137t
+- Utricle, 13, 21–22
 - Uvulopalatoplasty (UPP), 328
+
+## V
+
 - Valleculae, 283, 284f
-- Valsalva manoeuvre. 76, 96, 248, 393.447
-- Valsalva test, 69—70
-- Van der Idoeve syndrome, 103, I *6-137t
-- Vascular stasis, •122
-- Vasomotor rhinitis (VM R), 164
-- Venous varix. of orbit, 248
+- Valsalva manoeuvre, 76, 96, 248, 393, 447
+- Valsalva test, 69–70
+- Van der Hoeve syndrome, 103, 136–137t
+- Vascular stasis, 422
+- Vasomotor rhinitis (VMR), 164
+- Venous varix, of orbit, 248
 - Ventricle, 333
-- Vertebrobasilar insufficiency, 54—55
+- Vertebrobasilar insufficiency, 54–55
 - Vertigo, 22
-- BPPV, 52-53
-  - central vestibular disorders
-      - causing, 54—55
-  - cervtcal, 55
-- Méniére's disease and, 1 19— 124
+  - BPPV, 52–53
+  - central vestibular disorders causing, 54–55
+  - cervical, 55
+  - Ménière's disease and, 119–124
   - ocular, 55
-  - penpheral vestibular disorders causing, 52-54, 52t
+  - peripheral vestibular disorders causing, 52–54, 52t
   - psychogenic, 55
-- VertinV\l, 123
-- Vestibular aqueduct, enlarged. 13. 42, 135
+- Vertin™, 123
+- Vestibular aqueduct, enlarged, 13, 42, 135
 - Vestibular folds, 333
 - Vestibular hydrops, 122
-- Vestibular nerve. 20, 50
-- Vestibular
-    - neuronitis, 53
-- Vestibular
-    - system, 20-21
-  - assessment of climcal tests for, 47—49
-    - laboratory tests for, '19-51
+- Vestibular nerve, 20, 50
+- Vestibular neuronitis, 53
+- Vestibular system, 20–21
+  - assessment of
+    - clinical tests for, 47–49
+    - laboratory tests for, 49–51
 
 [p. 581]
 
-    - s»tem (Continued)
+- Vestibular system (*Continued*)
   - central connections of, 52t
-  - disordcrs of c0itral, 47 t. 54—55
-    - pcnpheraL •171. 52-54
-  - B*Ttpheral receptors of, 20
-  - physiology of, 21-22
-- Vestibule. II
+  - disorders of
+    - central, 47t, 54–55
+    - peripheral, 47t, 52–54
+  - peripheral receptors of, 20
+  - physiology of, 21–22
+- Vestibule, 11
   - of larynx, 333
-  - of nose, 153-161
-  - bilateral obstruction of. 201t
-  - diseases of. 168-169
-  - cxamjnauon of, 174
-  - hmng membrane of. 160-161
-  - tumours of. 165-167
-- Vestibulitis, 168. 168f, 201t
+  - of nose, 153–161
+    - bilateral obstruction of, 201t
+    - diseases of, 168–169
+    - examination of, 174
+    - lining membrane of, 160–161
+    - tumours of, 165–167
+- Vestibulitis, 168, 168f, 201t
 - Vestibulotoxic drugs, 52t, 53
 - Vibrating ossicular prosthesis (VORP), 144, 144f
 - Videostroboscopy, 355
 - Vincent angina, 306
-- Vincent infection. 254
-- Vincristine, 434-435t
-- Viraj. 60
+- Vincent infection, 254
+- Vincristine, 434–435t
+- Viral, 60
   - herpes zoster oticus, 60
-- Otitis externa haemorrhagica, 60
-- Viral parotitis. See Mumps
+  - Otitis externa haemorrhagica, 60
+- Viral parotitis. *See* Mumps
 - Visceral space, 316
-- VMR See Vasomotor rhimtis
+- VMR. *See* Vasomotor rhinitis
 - Vocal cord, 342
-  - congemtal paralysis of, 344, 351
-      - appearance of, 525
+  - congenital paralysis of, 344, 351
+  - mouse-nibbled appearance of, 525
   - polypoid degeneration of, 342
-  - vocal nodules of, 352-353. 352f
-  - Vocal cord cyst,
-  - Vocal folds 333-334
-  - Vocal nodules, 352-353.527
-  - Vocal polyp. 34 1
-  - Voice assessment. 455
-  - Voice disorders, 283, 454
-  - Vomeronasal organ. 527
-  - Von Bekesy, 18
-  - VORP. 144
-  - VORP Sce Vibrating ossicular prosthesis
-- Waardenburg syndrome, 136-137% 137f
-- 9,'aJdeyer's ring. 281, 282f
-- IVaJlenberg syndrome. See Posterior inferior
-  - cerebcllar artery syndrome
+  - vocal nodules of, 352–353, 352f
+- Vocal cord cyst, 354
+- Vocal folds, 333–334
+- Vocal nodules, 352–353, 527
+- Vocal polyp, 341
+- Voice assessment, 455
+- Voice disorders, 283, 454
+- Vomeronasal organ, 527
+- Von Bekesy, 18
+- VORP, 144
+- VORP. *See* Vibrating ossicular prosthesis
+
+## W
+
+- Waardenburg syndrome, 136–137t, 137f
+- Waldeyer's ring, 281, 282f
+- Wallenberg syndrome. *See* Posterior inferior cerebellar artery syndrome
 - Warthin tumour, 275
-  - wax. ear, 62-63, 63f
+- Wax, ear, 62–63, 63f
 - Wax granuloma, 63
-- Weber test. 26, 26f, 104
-  - l,i'eerda scope, 324
-      - granuloma. 187, 367t
+- Weber test, 26, 26f, 104
+- Weerda scope, 324
+- Wegener's granuloma, 187, 367t
 - Well-pneumatized mastoid cells, 8
 - Western blot test, 42
-- 'A'ildervanck syndrome, 136-137t
-- IVilde's incision. 474
-  - li'oodrutrs plexus. 205, 527
-  - blood supply in. 205
-      - cartilage, 527
-- Wnsberg's nerve, 107
-  - x
+- Wildervanck syndrome, 136–137t
+- Wilde's incision, 474
+- Woodruff's plexus, 205, 527
+  - blood supply in, 205
+- Wrisberg's cartilage, 527
+- Wrisberg's nerve, 107
+
+## X
+
 - X-ray
-  - mastoids. 86 3,
-    - X-ray (Continued)
-    - nasal fractures.
-    - nasophar',nx. soft tissue lateral
-    - view, 514-515
-    - neck, anteroposterior view, 514
-    - neck. lateral view, 514—515
-    - paranasal sinu«es
-    - Caldwell view of. 510-511
-    - lateral view of, 51 1
-    - right and leti oblique 'slews of, 512
-    - submentovertical view of. 511-512
-    - Waters' view of. 509-5 JO, 5 J If
-    - temporal bone
-    - Law's siew of, 509. 510f
-    - Schuller's View of, 509
-    - view of, 509
-    - submentovertical View of. 509
-    - Towne's View of, 509
-    - transorbital View of. 509, 5 JO/
+  - mastoids, 86
+- X-ray (*Continued*)
+  - nasal fractures, 512
+  - nasopharynx, soft tissue lateral view, 514–515
+  - neck, anteroposterior view, 514
+  - neck, lateral view, 514–515
+  - paranasal sinuses
+    - Caldwell view of, 510–511
+    - lateral view of, 511
+    - right and left oblique views of, 512
+    - submentovertical view of, 511–512
+    - Waters' view of, 509–510, 511f
+  - temporal bone
+    - Law's view of, 509, 510f
+    - Schuller's view of, 509
+    - Stenver's view of, 509
+    - submentovertical view of, 509
+    - Towne's view of, 509
+    - transorbital view of, 509, 510f
 - X-ray or CT chest, 177
-- Young svndrome, 201, 226
-  - z
-- Zellballen, 128
-- Zenker•s diverticulum. 323
-- Zygoma fractures, 214, 214/
+
+## Y
+
+- Young syndrome, 201, 226
+
+## Z
+
+- Zellballen, 128, 464f
+- Zenker's diverticulum, 323
+- Zygoma fractures, 214, 214f
 - Zygomatic arch fractures, 214
-  - i.

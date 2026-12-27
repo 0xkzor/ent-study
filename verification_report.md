@@ -36,7 +36,7 @@ Every kind of mistake found on a checked page was then searched for in the WHOLE
 - Result: 4 pages clean apart from one letter (95, 97, 119, 188); the rest had small reading mistakes (a wrong letter, a cut word, a list run together, a figure label out of order). All were fixed and searched for in the whole book.
 - Retyped by hand from the photos: the whole quick-review list (Appendix I, pp. 545-550, items 1-146), pages 118 and 145, and the 11 section title pages (the chapter lists were read in a jumble).
 - Book-wide repairs from this round: running page heads that had become headings (removed), chapter-number scraps before 4 titles, "Ménière" spelling (about 70), number ranges ("40-60" with the right dash), a list of 107 words cut at the end of a line, "VIth", figure labels on 7 figures.
-- Known weak part: the book index at the very back (pp. 567-575) was read poorly. Many entries are garbled. It was NOT retyped; its page pictures are in pages/p567.jpg to p575.jpg. The chapters are not affected.
+- The book's own subject index (pp. 567-581, 15 pages, about 2,800 lines) was typed again by hand from the photos. The printed index gives page numbers 23 too low for the two appendices; a note at its top says so.
 - Rebuild from the tools gives "REBUILD DONE", no unplaced fixes, 0 broken links.
 
 ## 2. What this does NOT prove
@@ -44,7 +44,7 @@ Every kind of mistake found on a checked page was then searched for in the WHOLE
 - Bold and italic are kept only where they were fixed by hand. Subscripts / superscripts are mostly plain digits (CO2, F18).
 - The book's own typos are kept as printed (for example "Ophritis", "tonsillars nare", "KTP laser (512 nm)" next to "KTP—532 nm"); see `notes/print-notes.md`.
 - Faint spots that could not be read for sure are listed in `notes/unclear.md`.
-- The book index (Section 13) is a scan reading: check a page number in the picture if it matters.
+- The book index was typed by hand once and not compared a second time: check a page number in the picture if it matters.
 
 ## 3. Advice for the student
 Use the newest Claude model. Before using a dose, a number, a stage or a grade, open the page picture and read it there. The picture is the truth. The 10 missing pages (10, 11, 29, 68, 69, 250, 278, 394, 410, 522) are not in this copy at all.

@@ -196,8 +196,6 @@ with discharge)
 
 *(no picture cut out for this figure: see the page picture [pages/p082.jpg](../../pages/p082.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p082.jpg](../../pages/p082.jpg))*
-
 Labels in the figure: Mucosal disease; Active Inactive Healed; (chronic suppurative (permanent (adhesive otitis; otitis media) perforation) media).
 
 [p. 83]
@@ -247,8 +245,6 @@ Subtotal perforation
 Posterosuperior marginal perforation
 
 **Fig. 11.10 Types of perforations seen in the tympanic membrane in CSOM.**
-
-*(no picture cut out for this figure: see the page picture [pages/p084.jpg](../../pages/p084.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p084.jpg](../../pages/p084.jpg))*
 

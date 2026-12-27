@@ -76,8 +76,6 @@ Alar cartilage:
 
 *(no picture cut out for this figure: see the page picture [pages/p156.jpg](../../pages/p156.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p156.jpg](../../pages/p156.jpg))*
-
 Labels in the figure: Nasal bone; Frontal process; of maxilla; Lateral cartilage; Lesser alar; cartilages; Alar cartilage; Septal cartilage; Caudal border of.
 
 2. Nasal valve area: It is the cross-sectional area at the level of lower border of upper lateral cartilage, corresponding part of caudal septum and head of inferior turbinate and measures nearly 55–73 mm (Fig. 23.3).

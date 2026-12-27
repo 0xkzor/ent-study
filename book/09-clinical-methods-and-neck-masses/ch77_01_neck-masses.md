@@ -126,8 +126,6 @@ Balls of cells (Zellballen of Chiet cellS)
 
 *(no picture cut out for this figure: see the page picture [pages/p464.jpg](../../pages/p464.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p464.jpg](../../pages/p464.jpg))*
-
 It may be seen in the neonate, early infancy or childhood. Ninety per cent are seen before 2 years of age. When present at birth, they cause difficulty in labour.
 
 Most commonly cystic hygroma is seen in the supraclavicular region and may extend to involve the whole of posterior triangle or extend into the axilla and mediastinum. Other common sites are axilla and groin. It may occur in the tongue and floor of mouth.

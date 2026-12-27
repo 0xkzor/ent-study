@@ -166,7 +166,5 @@ Congenital atresia of anterior nares due to noncanalization of epithelial plug i
 
 *(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*
-
 
 *(no picture cut out for this figure: see the page picture [pages/p169.jpg](../../pages/p169.jpg))*

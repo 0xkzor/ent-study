@@ -40,7 +40,7 @@ Anything that interferes with normal functioning of eustachian tube predisposes 
 
 6. Cleft palate.
 
-Bacteriology Most common organisms in infants and young children are Streptococcus pneumoniae (30%), Haemophilus influenzae (20%) and Moraxella catarrhalis (12%). Other organisms include Streptococcus pyogenes, Staphylococcus aureus and sometimes Pseudomonas aeruginosa. In about 18%—20%, no growth is seen. Many strains of H. influenzae and M. catarrhalis are ß-lactamase producing and thus resistant to ß-lactam antibiotics such as penicillins and cephalosporins.
+Bacteriology Most common organisms in infants and young children are Streptococcus pneumoniae (30%), Haemophilus influenzae (20%) and Moraxella catarrhalis (12%). Other organisms include Streptococcus pyogenes, Staphylococcus aureus and sometimes Pseudomonas aeruginosa. In about 18%—20%, no growth is seen. Many strains of H. influenzae and M. catarrhalis are β-lactamase producing and thus resistant to β-lactam antibiotics such as penicillins and cephalosporins.
 
 ## PATHOLOGY AND CLINICAL FEATURES
 
@@ -78,7 +78,7 @@ Usually, a small perforation is seen in anteroinferior quadrant of pars tensa. H
 
 ## TREATMENT
 
-1. Antibacterial Therapy (Table 10.1) It is indicated in all cases with fever and severe earache. As the most common organisms are S. pneumoniae and H. influenzae, the drugs which are effective in acute otitis media are ampicillin (50 mg/kg/day in four divided doses) and amoxicillin (40 mg/kg/day in three divided doses). Those allergic to these penicillins can be given cefaclor, co-trimoxazole or erythromycin. In cases where ß-lactamase-producing
+1. Antibacterial Therapy (Table 10.1) It is indicated in all cases with fever and severe earache. As the most common organisms are S. pneumoniae and H. influenzae, the drugs which are effective in acute otitis media are ampicillin (50 mg/kg/day in four divided doses) and amoxicillin (40 mg/kg/day in three divided doses). Those allergic to these penicillins can be given cefaclor, co-trimoxazole or erythromycin. In cases where β-lactamase-producing
 
 H. influenzae or M. catarrhalis are isolated, antibiotics like amoxicillin clavulanate, cefuroxime axetil or cefixime may be used. Antibacterial therapy must be continued for a minimum of 10 days, till tympanic membrane regains normal appearance and hearing returns to normal. Early discontinuance of therapy with relief of earache and fever, or therapy given in inadequate doses may lead to otitis media with effusion and residual hearing loss.
 
@@ -122,7 +122,7 @@ Labels in the figure: Acute otitis media; Antibacterial therapy; Review after 48
 
 ## ACUTE NECROTIZING OTITIS MEDIA
 
-It is a variety of acute suppurative otitis media, often seen in children suffering from measles, scarlet fever or influenza. Causative organism is ß-haemolytic streptococcus. There is rapid destruction of the whole of tympanic membrane with its annulus, mucosa of promontory, ossicular chain and even mastoid air cells. There is profuse otorrhoea. In these cases, healing is followed by fibrosis or ingrowth of squamous epithelium from the meatus (secondary acquired cholesteatoma).
+It is a variety of acute suppurative otitis media, often seen in children suffering from measles, scarlet fever or influenza. Causative organism is β-haemolytic streptococcus. There is rapid destruction of the whole of tympanic membrane with its annulus, mucosa of promontory, ossicular chain and even mastoid air cells. There is profuse otorrhoea. In these cases, healing is followed by fibrosis or ingrowth of squamous epithelium from the meatus (secondary acquired cholesteatoma).
 
 Treatment is early institution of antibacterial therapy. It is continued for at least 7–10 days, even if response is seen early. Cortical mastoidectomy may be indicated if medical treatment fails to control or the condition gets complicated by acute mastoiditis.
 

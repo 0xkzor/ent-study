@@ -30,25 +30,26 @@ for f in [f for f in glob.glob('book/*/*.md') if '13-book-index' not in f.replac
     if t!=o:open(f,'w',encoding='utf-8',newline='').write(t)
 P='tools/post_fixes.json'
 if os.path.exists(P):
+    # the book is held in memory while the repairs run (reading every file from disk for every entry was slow)
+    _C={f:open(f,encoding='utf-8').read() for f in glob.glob('book/**/*.md',recursive=True)};_D=set()
+    def _put(f,t): _C[f]=t;_D.add(f)
     for fx in json.load(open(P,encoding='utf-8')):
-        fs=[f for f in glob.glob('book/**/*.md',recursive=True) if fx['file'] in f.replace('\\','/')]
+        fs=[f for f in _C if fx['file'] in f.replace('\\','/')]
         done=False
-        if fx['old'] in fx['new'] and any(fx['new'] in open(f,encoding='utf-8').read() for f in fs): continue   # already applied (old text sits inside the new text)
+        if fx['old'] in fx['new'] and any(fx['new'] in _C[f] for f in fs): continue   # already applied (old text sits inside the new text)
         for f in fs:
-            s=open(f,encoding='utf-8').read()
-            if s.count(fx['old'])==1:
-                open(f,'w',encoding='utf-8',newline='').write(s.replace(fx['old'],fx['new']));done=True;break
+            if _C[f].count(fx['old'])==1:
+                _put(f,_C[f].replace(fx['old'],fx['new']));done=True;break
         if not done:   # the file may have been renamed by a rebuild: look everywhere for a unique match
-            hits=[f for f in glob.glob('book/**/*.md',recursive=True) if open(f,encoding='utf-8').read().count(fx['old'])==1]
-            if len(hits)==1:
-                s2=open(hits[0],encoding='utf-8').read();open(hits[0],'w',encoding='utf-8',newline='').write(s2.replace(fx['old'],fx['new']));done=True
+            hits=[f for f in _C if _C[f].count(fx['old'])==1]
+            if len(hits)==1: _put(hits[0],_C[hits[0]].replace(fx['old'],fx['new']));done=True
         if not done and '- ' in fx['old']:   # the hyphen-join block may already have closed an "X- Y" split that this entry still spells out
             _pat = re.compile(re.escape(fx['old']).replace('\\-\\ ', '(?:-\\ |)'))
             for f in fs:
-                s=open(f,encoding='utf-8').read(); _m = _pat.findall(s)
-                if len(_m)==1:
-                    open(f,'w',encoding='utf-8',newline='').write(_pat.sub(lambda m: fx['new'], s, count=1));done=True;break
-        if not done and not fx.get('quiet') and not any(fx['new'][:70].strip() in (_s:=open(f,encoding='utf-8').read()) and fx['new'][-60:].strip() in _s for f in glob.glob('book/**/*.md',recursive=True)) and os.environ.get('PF_LAST'):print('NOT APPLIED',fx['file'],fx['old'][:50])
+                if len(_pat.findall(_C[f]))==1:
+                    _put(f,_pat.sub(lambda m: fx['new'], _C[f], count=1));done=True;break
+        if not done and not fx.get('quiet') and os.environ.get('PF_LAST') and not any(fx['new'][:70].strip() in t and fx['new'][-60:].strip() in t for t in _C.values()):print('NOT APPLIED',fx['file'],fx['old'][:50])
+    for f in _D: open(f,'w',encoding='utf-8',newline='').write(_C[f])
 # a lone full stop that the scan program cut off a sentence or bullet (the words are in the line before)
 for f in [f for f in glob.glob('book/*/*.md') if '13-book-index' not in f.replace(chr(92),'/')]:
     t=open(f,encoding='utf-8').read();o=t
@@ -405,7 +406,7 @@ if os.environ.get('PF_LAST'):
 # page running heads that were read as headings ("DISEASES OF NOSE AND PARANASAL SINUSES" etc.): delete those lines
 if os.environ.get('PF_LAST'):
     _RH = {'## SECT!ON I - DISEASES OF', '## DISEASES OF EAR', '## I ION I — DISEASES OF EAR', '## DISEASES OF NOSE AND PARANASAL SINUSES',
-           '## AND PARANASAL SINUSES', '## NOSE AND PARANASAL SINUSES', '## 488 SECT!ON -'}
+           '## AND PARANASAL SINUSES', '## NOSE AND PARANASAL SINUSES', '## 488 SECT!ON -', '## II — INSTRUMENTS'}
     _n = 0
     for _f in _FS:
         if '00-front-matter' in _f.replace('\\', '/') or 'back_' in _f: continue
@@ -445,3 +446,26 @@ for _key, _v in _SO.items():
             continue
         _new = _t[:_i + len(_m)] + _v['text']
         if _new != _t: open(_f, 'w', encoding='utf-8', newline='').write(_new)
+
+# the book's own subject index (pp. 567-581) typed again by hand from the page pictures (tools/hand/index/NNN.md)
+_NOTE = ('*(added: this index was typed again by hand from the page pictures. The printed index itself is wrong for the two appendices: '
+         'it gives pp. 522-527 for the "Memorable Nuggets", which are really printed on pp. 545-550, and pp. 528-543 for the instruments, '
+         'which are really on pp. 551-566. For those entries add 23 to the page. The numbers are kept as printed.)*')
+_IX = {'index_01': range(567, 572), 'index_02': range(572, 582)}
+for _key, _rng in _IX.items():
+    for _f in glob.glob('book/13-book-index/' + _key + '*.md'):
+        _t = open(_f, encoding='utf-8').read(); _i = _t.find('[p. ')
+        if _i < 0:
+            if os.environ.get('PF_LAST'): print('HAND PAGE NOT PLACED', _key)
+            continue
+        _new = _t[:_i] + _NOTE + '\n\n' + '\n\n'.join(open('tools/hand/index/%d.md' % p, encoding='utf-8').read().strip() for p in _rng) + '\n'
+        _new = _new.replace(_NOTE + '\n\n' + _NOTE, _NOTE)
+        if _new != _t: open(_f, 'w', encoding='utf-8', newline='').write(_new)
+
+# the Greek beta was read as a German sharp s ("ß-haemolytic")
+if os.environ.get('PF_LAST'):
+    _n = 0
+    for _f in _FS:
+        _t = open(_f, encoding='utf-8').read(); _t2 = _r.sub(r'(?<![A-Za-z])ß', 'β', _t)
+        if _t2 != _t: _n += 1; open(_f, 'w', encoding='utf-8', newline='').write(_t2)
+    print('sharp s -> beta in files:', _n)

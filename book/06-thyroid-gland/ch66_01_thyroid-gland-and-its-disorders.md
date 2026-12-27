@@ -46,8 +46,6 @@ Vagus nerve (X)
 
 *(no picture cut out for this figure: see the page picture [pages/p381.jpg](../../pages/p381.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p381.jpg](../../pages/p381.jpg))*
-
 [p. 382]
 
 ## ANTERIOR SUSPENSORY LIGAMENT

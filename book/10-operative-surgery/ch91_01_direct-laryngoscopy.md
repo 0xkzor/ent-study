@@ -76,8 +76,6 @@ A right-angled telescope can be used to see the undersurface of vocal cords and 
 
 *(no picture cut out for this figure: see the page picture [pages/p498.jpg](../../pages/p498.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p498.jpg](../../pages/p498.jpg))*
-
 Labels in the figure: 10–15 cm.
 
 ## POSTOPERATIVE CARE

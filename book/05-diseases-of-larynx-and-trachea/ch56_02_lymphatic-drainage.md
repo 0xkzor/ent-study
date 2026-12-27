@@ -50,7 +50,7 @@ I. Infant's larynx is positioned high in the neck. The level of the glottis is o
 
 narrow and not easily discernible as landmarks when performing tracheostomy.
 
-4. Infant's larynx is small and conical. The diameter of cricoid cartilage is smaller than the size of glottis, mak-subglottis the narrowest part. It has a bearing in the sßection of paediatric endotracheal tube.
+4. Infant's larynx is small and conical. The diameter of cricoid cartilage is smaller than the size of glottis, mak-subglottis the narrowest part. It has a bearing in the section of paediatric endotracheal tube.
 
 (n adults, subglottic—glottic dimensions are approximately same and larynx is cylindrical.
 

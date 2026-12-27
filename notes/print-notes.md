@@ -15,5 +15,6 @@ Things that look wrong but ARE printed like this in the book (checked on the pho
 - p. 370 Table 64.1: the last row says "Conditions listed in A and B" though the groups are numbered 1 and 2.
 - p. 386 Table 66.5: title printed "Multiple endocranial neoplasia syndrome" (endocrine).
 - p. 416 Table 71.3: the column names "Coblation" and "Electrosurgery" are printed one column too far left.
-- p. 536 Table 1 (Section XI): speech recognition for II (b) printed "40- p. 536 Table 1 (Section XI): speech recognition for II (b) printed "40%50%" (dash missing); hearing for category I printed only "Less".
+- p. 536 Table 1 (Section XI): speech recognition for II (b) printed "40%50%" (dash missing); hearing for category I printed only "Less".
 - p. 533 (Air Pollution) Table 1: "The health impacts may be experience" (= experienced) — kept as printed.
+- pp. 567-581 (subject index): the page numbers printed for the two appendices are 23 too low (nuggets 522-527 = really 545-550; instruments 528-543 = really 551-566). Kept as printed.

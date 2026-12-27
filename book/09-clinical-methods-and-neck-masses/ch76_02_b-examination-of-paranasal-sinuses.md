@@ -316,8 +316,6 @@ A.
 
 *(no picture cut out for this figure: see the page picture [pages/p453.jpg](../../pages/p453.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p453.jpg](../../pages/p453.jpg))*
-
 junction of hard and soft palate and below by the V-shaped row of circumvallate papillae.
 
 Structures included in it are:

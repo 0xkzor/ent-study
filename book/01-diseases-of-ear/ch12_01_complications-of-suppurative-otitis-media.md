@@ -18,7 +18,7 @@ Though there is a general decline in the incidence of complications, they are st
 
 2. Poor Socioeconomic Group Several factors such as overcrowding, poor health education and personal hygiene, and limited access to health care play an important part.
 
-3. Virulence of Organisms Many organisms are developing resistance to antibiotics and acute infections are either not controlled or progress to subacute or chronic otitis media. Insuffcient dose, less effective drug or insufficient period of administration of antibiotic can cause complications. Streptococcus pneumoniae type III (earlier called pneumococcus type III) is very virulent due to the production of autolysin and pneumolysin. Haemophilus influenzae is developing resistance to ß-lactam antibiotics and chloramphenicol. Other resistant strains are Pseudomonas aeruginosa and methicillin-resistant Staphylococcus aureus.
+3. Virulence of Organisms Many organisms are developing resistance to antibiotics and acute infections are either not controlled or progress to subacute or chronic otitis media. Insuffcient dose, less effective drug or insufficient period of administration of antibiotic can cause complications. Streptococcus pneumoniae type III (earlier called pneumococcus type III) is very virulent due to the production of autolysin and pneumolysin. Haemophilus influenzae is developing resistance to β-lactam antibiotics and chloramphenicol. Other resistant strains are Pseudomonas aeruginosa and methicillin-resistant Staphylococcus aureus.
 
 4. Immune-Compromised Host Patients suffering from AIDS, uncontrolled diabetes, transplant patients receiving immunosuppressive drugs and cancer patients receiving chemotherapy are more prone to develop complications.
 

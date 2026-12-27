@@ -31,4 +31,4 @@ Each page's built text was read side by side with its page picture. Fixes were m
 - p518: Fig 96.30 caption was loose text without its picture, Fig 96.31 caption cut in two; figures 96.29–96.31 put in order with full captions.
 - p521: tables 96.1 and 96.2 match the photo; bullets (USES / DISADVANTAGES) separated, 'In' -> 'in', 'physiologically' fixed.
 - p530: 'by by 2025' -> 'by 30% by 2025', 'al.so', 'Inhaled', 'c Cancer', missing full stop, item f. restored, 'de creased', 'SIDs'.
-- p569 (book index): the index pages (pp. 567–575) are read poorly (many entries garbled, e.g. 'si•yns of. 86'). NOT retyped: the chapters are the book; use the page pictures pages/p567.jpg … p575.jpg for the index. Said plainly in the report.
+- p569 (book index): read badly, so the whole index (pp. 567-581) was typed again by hand from the photos -> tools/hand/index/. Printed page numbers for the appendices are 23 too low (note added at the top).

@@ -90,8 +90,6 @@ The stapes has a head, neck, anterior and posterior crura, and a footplate. The 
 
 *(no picture cut out for this figure: see the page picture [pages/p009.jpg](../../pages/p009.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p009.jpg](../../pages/p009.jpg))*
-
 Labels in the figure: lcm-; Fig.; 1.15; A pneumatized petrous apex.; Malleus; Incus; Body; Head; Short; Neck; process; Anterior; Long; process; process; Lenticular; Lateral; process; process; Stapes; Handle; Head; Anterior; Posterior; crus; crus; Footplate.
 
 Ear ossicles and their parts.

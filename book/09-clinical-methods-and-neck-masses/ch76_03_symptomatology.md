@@ -126,10 +126,6 @@ Technique: The patient is seated opposite the examiner. He should sit erect with
 
 **Fig. 76.14 Indirect laryngoscopy.**
 
-![FIGURE 76.14](../../images/09-clinical-methods-and-neck-masses/ch76_p455_fig76-14.jpg)
-
-**Fig. 76.14 Indirect laryngoscopy.**
-
 Laryngeal mirror (size 4-6) which has been warmed and tested on the back of hand is introduced into the mouth and held firmly against the uvula and soft palate• Light is focussed on the laryngeal mirror and the patient
 
 [p. 455]

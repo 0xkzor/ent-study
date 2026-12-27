@@ -146,8 +146,6 @@ Laryngoscope. Used for direct laryngoscopy (diagnostic or therapeutic). It has a
 
 ![Page 560 picture (instrument drawings)](../../pages/p560.jpg)
 
-## II — INSTRUMENTS
-
 Instruments used for microlaryngeal surgery:
 
 1. Laryngoscope
@@ -269,7 +267,7 @@ Tracheostomy tubes for adults. Various types available:
 
 ![Page 563 picture (instrument drawings)](../../pages/p563.jpg)
 
-S. Tracheostomy with speaking valve. A valve is fitted at the outer end of tracheostomy tube. It allows ingress of air when breathing in but closes when breathing out. In the latter situation, air finds its way to vocal cords to produce sound. It is used in long-term treatment of bilateral abductor paralysis or laryngeal stenosis. Digital closure of tracheostomy tube to speak is thus avoided.
+8. Tracheostomy with speaking valve. A valve is fitted at the outer end of tracheostomy tube. It allows ingress of air when breathing in but closes when breathing out. In the latter situation, air finds its way to vocal cords to produce sound. It is used in long-term treatment of bilateral abductor paralysis or laryngeal stenosis. Digital closure of tracheostomy tube to speak is thus avoided.
 
 Classification of tubes according to the material they are made of. A tracheostomy tube may be made of:
 
@@ -299,13 +297,13 @@ Obturator or
 
 Pilot
 
-Jackson's tracheostomy tube. Jt has three parts: outer tube, inner tube and an obturator. Outer tube is not split and inner tube can be fixed to the shield of the outer tube by a lock The obturator helps in the introduction of tube into the trachea.
+Jackson's tracheostomy tube. It has three parts: outer tube, inner tube and an obturator. Outer tube is not split and inner tube can be fixed to the shield of the outer tube by a lock. The obturator helps in the introduction of tube into the trachea.
 
 [p. 564]
 
 ![Page 564 picture (instrument drawings)](../../pages/p564.jpg)
 
-Cuffed tracheostomy tube. When cuff is inflated, it prevents aspiration of pharyngeal secretions into the trachea. It can also prevent air-leak. II is used when there is danger of aspiration of pharyngeal secretions as in unconscious patient or when patient is put on a respirator. Cuff should be deflated every 2 hours for 5 minutes to prevent ischaemia and damage to the trachea and cartilage necrosis. Nowadays, tubes with two cuffs are available and inflation of the cuff can be alternated to avoid cuff pressure at one site in trachea.
+Cuffed tracheostomy tube. When cuff is inflated, it prevents aspiration of pharyngeal secretions into the trachea. It can also prevent air-leak. It is used when there is danger of aspiration of pharyngeal secretions as in unconscious patient or when patient is put on a respirator. Cuff should be deflated every 2 hours for 5 minutes to prevent ischaemia and damage to the trachea and cartilage necrosis. Nowadays, tubes with two cuffs are available and inflation of the cuff can be alternated to avoid cuff pressure at one site in trachea.
 
 For inflating cuff
 
@@ -345,7 +343,7 @@ Size 4 for average adult woman
 
 Size 6 for large adult weighing more than 100 kg In the Indian population slightly smaller size of the mask is used.
 
-The cuff of mask is first deflated and positioned over the larynx and later inflated. It is used where face mask is ineß fective and intubation of the larynx difficult. Other advantages of LMA include:
+The cuff of mask is first deflated and positioned over the larynx and later inflated. It is used where face mask is ineffective and intubation of the larynx difficult. Other advantages of LMA include:
 
 - To intubate the patient with endotracheal tube (less than 6 mm inner diameter) directly or to first pass a stylet and then rail-road endotracheal tube.
 

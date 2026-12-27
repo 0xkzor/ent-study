@@ -122,8 +122,6 @@ extended along the upper pole to mucous membrane between the tonsil and posterio
 
 *(no picture cut out for this figure: see the page picture [pages/p504.jpg](../../pages/p504.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p504.jpg](../../pages/p504.jpg))*
-
 13 12
 
 10 fig. 942 Set of Instruments for tonsillectomy. (1) Knife in kidney tray, (2) and (3) toothed and nontoothed Waugh's forceps, (4) tonsil holding forceps. (5) tonsil dissector and anterior pillar retractor, (6) Luc's forceps, (7) scissor, (B) curved artery forceps, (9) Negus artery forceps' (10) tonsillars nares, (11) Boyle—Davis mouth gag with three sizes of tongue blades, (12) Doyen's mouth gag, (13) adenoid curette, (14) tonsil swabs' (15) nasopharyngeal pack and (16) towel clips.

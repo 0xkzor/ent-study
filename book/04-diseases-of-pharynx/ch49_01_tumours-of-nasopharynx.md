@@ -92,8 +92,6 @@ It is also observed that 75% of tumours show androgen receptors accounting for g
 
 *(no picture cut out for this figure: see the page picture [pages/p291.jpg](../../pages/p291.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p291.jpg](../../pages/p291.jpg))*
-
 [p. 292]
 
 Extensions of Nasopharyngeal Fibroma
@@ -159,8 +157,6 @@ Embolization of vessels can be done at this time to decrease bleeding at operati
 [p. 293]
 
 **Fig. 49.6 (A) Specimen of an extensive angiofibroma in a 32-year-old male. (B and C) CT scans of the same. Note destruction of bone and extension into pterygopalatine fossa.**
-
-*(no picture cut out for this figure: see the page picture [pages/p293.jpg](../../pages/p293.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p293.jpg](../../pages/p293.jpg))*
 

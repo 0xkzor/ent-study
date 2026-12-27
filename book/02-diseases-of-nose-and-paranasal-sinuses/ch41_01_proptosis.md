@@ -91,8 +91,6 @@ Some important diseases are described below:
 
 *(no picture cut out for this figure: see the page picture [pages/p247.jpg](../../pages/p247.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p247.jpg](../../pages/p247.jpg))*
-
 Labels in the figure: Proptosis and lateral displacement of eye allergic fungal.
 
 [p. 248]

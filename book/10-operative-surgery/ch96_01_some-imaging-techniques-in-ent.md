@@ -170,8 +170,6 @@ Structures seen are:
 
 *(no picture cut out for this figure: see the page picture [pages/p511.jpg](../../pages/p511.jpg))*
 
-*(no picture cut out for this figure: see the page picture [pages/p511.jpg](../../pages/p511.jpg))*
-
 (g) Foramen rotundum (inferolateral to superior orbital fissure).
 
 3. Lateral view: Lateral side of the skull lies against the film and X-ray beam is projected perpendicular from the other side. Structures seen are:
@@ -295,8 +293,6 @@ Labels in the figure: (j) Cervical spine..
 2. Anteroposterior view of neck (Fig. 96.14): This view is useful to differentiate a foreign body of larynx from that of oesophagus. It is also done to see any compression
 
 **Fig. 96.13 Soft tissue radiograph lateral neck showing tracheal compression due to thyroid mass (arrow).**
-
-*(no picture cut out for this figure: see the page picture [pages/p514.jpg](../../pages/p514.jpg))*
 
 *(no picture cut out for this figure: see the page picture [pages/p514.jpg](../../pages/p514.jpg))*
 

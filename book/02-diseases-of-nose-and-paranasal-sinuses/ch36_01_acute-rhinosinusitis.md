@@ -128,7 +128,7 @@ Clinical features depend on (i) severity of inflammatory process and (ii) effici
 
 Medical
 
-1. Antimicrobial drugs: Ampicillin and amoxicillin are quite effective and cover a wide range of organisms. Erythromycin or doxycycline or cotrimoxazole are equally effective and can be given to those who are sensitive to penicillin. ß-Lactamase-producing strains of H. influenzae and M. catarrhalis may necessitate the use of amoxicillin/clavulanic acid or cefuroxime axetil.
+1. Antimicrobial drugs: Ampicillin and amoxicillin are quite effective and cover a wide range of organisms. Erythromycin or doxycycline or cotrimoxazole are equally effective and can be given to those who are sensitive to penicillin. β-Lactamase-producing strains of H. influenzae and M. catarrhalis may necessitate the use of amoxicillin/clavulanic acid or cefuroxime axetil.
 
 2. Nasal decongestant drops: One per cent ephedrine or 0.1% xylo- or oxymetazoline is used as nasal drops or sprays to decongest sinus ostium and encourage drainage.
 
